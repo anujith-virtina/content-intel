@@ -1,0 +1,26 @@
+{
+  "post_id": 4234,
+  "link": "https://chatsku.com/?p=4234",
+  "media": {
+    "featured": {
+      "id": 4230,
+      "url": "https://chatsku.com/wp-content/uploads/2026/11/chatsku-vs-algolia-featured.jpg",
+      "alt": "Split panel: a plain search box with a results list beside a chat turning a part question into a quote draft"
+    },
+    "body1": {
+      "id": 4231,
+      "url": "https://chatsku.com/wp-content/uploads/2026/11/chatsku-vs-algolia-body1.jpg",
+      "alt": "Developer-assembled stack of parts labeled Secured keys and Search UI beside a single pasted script tag"
+    },
+    "body2": {
+      "id": 4232,
+      "url": "https://chatsku.com/wp-content/uploads/2026/11/chatsku-vs-algolia-body2.jpg",
+      "alt": "Catalog rows flowing into a chat conversation and then a quote draft waiting in a dashboard for review"
+    },
+    "body3": {
+      "id": 4233,
+      "url": "https://chatsku.com/wp-content/uploads/2026/11/chatsku-vs-algolia-body3.jpg",
+      "alt": "Three option cards labeled Algolia alone, ChatSKU alone and Both, each with a short list of when it fits"
+    }
+  }
+}

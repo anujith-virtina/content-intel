@@ -154,3 +154,12 @@ Virtina's hand-made posts have. If a scene image is supplied at
 - **Captions must add new value, never repeat the slide text.** The slides carry the points. The caption brings a
   scene, 2 to 3 surprising facts from deeper in the article, a "try this today" test, and a closing question.
 - The first version of the 43764 pack is kept as `order-emails-not-sending-2026-11-02.v1-posted.json`.
+
+
+## Standing rules from the user (2026-11-05)
+
+- **Every published Virtina blog gets a LinkedIn and an Instagram post, created and posted without being reminded.** This is the agent's job. Do it once the blog is live (a scheduled or draft blog is held and posted when it goes live).
+- **Alternate the format by day:** one day a carousel, the next day a single image. Check the last posted pack's `slides` count and do the other kind. Record the kind in the pack so the next one alternates.
+- **Content must be very, very attractive and creative. Avoid ordinary content.** No generic stat cards, no stock-photo posters, no repeat of last post's idea. Open with a sharp hook or a vivid, specific moment from the buyer's day, use a bold visual idea (expressive faces, a striking before/after, a surprising object), and give the reader something they did not know or can test today. If the first idea feels like something any agency would post, throw it away and find a stranger, sharper one.
+- **No ChatSKU in Virtina social posts** (see the no-ChatSKU-in-Virtina rule).
+- The image rules above still apply: ChatGPT-generated scenes, logo on every slide, every image checked at full size, the section's own content (no unrelated metaphors) for blog images; for social slides, faces and a strong visual idea are allowed.

@@ -1,0 +1,78 @@
+{
+ "client": "virtina",
+ "slug": "quick-order-form-line-checks",
+ "date": "2026-11-05",
+ "wp_post_id": 43753,
+ "canonical_url": "https://virtina.com/quick-order-form-line-checks/",
+ "title": "B2B quick order form: what to check on every line, and what each platform gives you",
+ "approved": true,
+ "concept": "The silent drop: a buyer pastes 40 part numbers and three lines vanish with no error. The hero is a clerk's face lit by the screen, frozen at the moment the cart looks complete but is not.",
+ "linkedin": {
+  "post": "A buyer pastes 40 part numbers into your order form.\nThree of them quietly disappear.\n\nNo error. No warning.\nThe cart looks complete, so the buyer moves on.\n\nPicture the three.\n\nOne part was retired.\nOne line asks for six units on a case of twelve.\nOne is the customer's own part number, not yours.\n\nA weak form drops all three without a word.\nThen someone phones your inside sales rep.\n\nTwo things most teams miss:\n\n1️⃣ Hyphens and spaces.\n\"ab-1200\" and \"AB 1200\" are one part to a person. A form can treat them as strangers.\n\n2️⃣ Saved reorder lists go stale.\nLast quarter's price is rarely this quarter's. Check price again each time a list loads.\n\nTry this today.\n\nPaste five bad lines into your own form. An unknown code. A quantity below the minimum. An off-pack quantity. An out-of-stock item. A price mismatch.\n\nDoes each one tell the buyer exactly what to fix?\n\nOr does one of them just vanish?",
+  "hashtags": [
+   "b2becommerce",
+   "ecommerce",
+   "b2bsales",
+   "orderentry",
+   "woocommerce"
+  ],
+  "first_comment": "The five checks every pasted line needs, plus what each platform gives you: https://virtina.com/quick-order-form-line-checks/"
+ },
+ "instagram": {
+  "caption": "🚨 You pasted 40 part numbers. Three vanished without a word.\n\nA weak order form drops bad lines in silence. Then your buyer phones your sales rep.\n\nHere are 5 questions every pasted line should pass:\n\n1️⃣ Does the code match?\nIt should not matter if the buyer types it in capitals, with spaces or with hyphens.\n\n2️⃣ Is the quantity valid?\nSix units on a case of twelve needs a clear fix, not a blank error.\n\n3️⃣ Is the price theirs?\nShow the buyer's own price, never the list price.\n\n4️⃣ Is it in stock?\nSay so on the line, not in one warning at the bottom.\n\n5️⃣ Does your back office know it?\nEvery line should map to an item number your order system uses.\n\n💡 Paste five bad lines into your own form today. Each one should say exactly what to fix.\n\n👉 Read the full article to see the line checks:\nhttps://virtina.com/quick-order-form-line-checks/",
+  "hashtags": [
+   "b2becommerce",
+   "ecommerce",
+   "b2bsales",
+   "orderentry",
+   "ecommercetips",
+   "onlinestore"
+  ]
+ },
+ "scene_prompt": "Cinematic photorealistic square 1:1 photograph. Close-up of a tired purchasing clerk in his forties at a desk in a dim warehouse office at dusk, face lit only by the cold glow of a monitor. His eyebrows are raised and his mouth is slightly open in quiet dread, eyes fixed on the screen. A printed list of part numbers lies on the desk, with three lines circled in red pen. Shallow depth of field, 85mm lens, realistic skin texture, moody blue and teal grade. The face sits in the upper two thirds of the frame. The bottom quarter of the image fades to a dark, calm, empty shadow area where text will be placed. No text, no logos, no readable screen content, no watermarks.",
+ "slides": [
+  {
+   "type": "poster",
+   "headline_top": "40 Part Numbers Went In.",
+   "headline_main": "Three Vanished Silently.",
+   "sub": "Five checks every pasted line needs",
+   "cards": [
+    {
+     "label": "Code match",
+     "detail": "Any case, space or hyphen"
+    },
+    {
+     "label": "Pack size",
+     "detail": "Case pack and minimum"
+    },
+    {
+     "label": "Contract price",
+     "detail": "The buyer's own price"
+    },
+    {
+     "label": "Stock",
+     "detail": "Shown on every line"
+    },
+    {
+     "label": "Back office key",
+     "detail": "Maps to the item number"
+    }
+   ],
+   "alt": "Worried purchasing clerk lit by a monitor, a printed part number list with three lines circled in red pen on the desk."
+  }
+ ],
+ "state": {
+  "linkedin": {
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7524084972480077825/",
+   "posted": "2026-11-05",
+   "format": "single image",
+   "first_comment": "posted"
+  },
+  "instagram": {
+   "url": "https://www.instagram.com/p/DfXCSG_hAAj/",
+   "posted": "2026-11-05",
+   "format": "single image",
+   "ai_label": true
+  }
+ }
+}

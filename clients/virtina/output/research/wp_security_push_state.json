@@ -1,0 +1,26 @@
+{
+ "media": {
+  "featured": {
+   "id": 43896,
+   "url": "https://virtina.com/wp-content/uploads/2026/11/virtina-wordpress-security-2026-preview-featured.jpg"
+  },
+  "body1": {
+   "id": 43897,
+   "url": "https://virtina.com/wp-content/uploads/2026/11/virtina-wordpress-security-2026-preview-body1.jpg"
+  },
+  "body2": {
+   "id": 43898,
+   "url": "https://virtina.com/wp-content/uploads/2026/11/virtina-wordpress-security-2026-preview-body2.jpg"
+  },
+  "body3": {
+   "id": 43899,
+   "url": "https://virtina.com/wp-content/uploads/2026/11/virtina-wordpress-security-2026-preview-body3.jpg"
+  }
+ },
+ "post_id": 43900,
+ "status": "draft",
+ "slug": "wordpress-security-2026-preview",
+ "link": "https://virtina.com/?p=43900",
+ "yoast_title_persisted": true,
+ "yoast_desc_persisted": true
+}

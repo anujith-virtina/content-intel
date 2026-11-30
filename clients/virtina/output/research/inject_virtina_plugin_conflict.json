@@ -1,0 +1,21 @@
+{
+ "folder": "C:\\content-intel\\clients\\virtina\\output\\images-plugin-conflict",
+ "slug": "woocommerce-plugin-conflict-fix",
+ "featured_ratio": 2.617,
+ "logo": false,
+ "alts": {
+  "featured": "Split-panel photo of a developer facing a red error and plugin list beside the same developer relieved at a working store page",
+  "body1": "Split-panel photo of a person on a live store banner looking nervous beside the same person calm on a staging site",
+  "body2": "Split-panel photo of a plugin list with every plugin on and an error beside plugins being switched off one by one",
+  "body3": "Split-panel photo of a developer who has found a plugin conflict beside the same developer with a green success tick after the fix"
+ },
+ "slots": {
+  "body1": "How do you test without breaking the live store?",
+  "body2": "What is the step-by-step method to find the culprit?",
+  "body3": "How do you fix a plugin conflict once you find it?"
+ },
+ "body_ratio": [
+  860,
+  452
+ ]
+}

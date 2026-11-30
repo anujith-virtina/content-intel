@@ -1,0 +1,148 @@
+{
+  "keywords": [
+    {
+      "keyword": "senior transportation options",
+      "source": "onsite (GSC), 28 days to Nov 25",
+      "kind": "short",
+      "intent": "informational",
+      "target_url": "https://eldercarematters.com/senior-transportation-options/",
+      "status": "tracking",
+      "baseline_position": null,
+      "history": [],
+      "actions": [
+        {
+          "date": "2026-11-27",
+          "what": "Top blog page: 31 clicks (+11%), 2.1K impressions (+62%). Baseline recorded. Next: read rank position, check the SERP, write an on-page fix for approval."
+        }
+      ]
+    },
+    {
+      "keyword": "assisted living referral agency",
+      "source": "onsite (GSC), 28 days to Nov 25",
+      "kind": "long",
+      "intent": "commercial",
+      "target_url": "https://eldercarematters.com/assisted-living/",
+      "status": "tracking",
+      "baseline_position": null,
+      "history": [],
+      "actions": [
+        {
+          "date": "2026-11-27",
+          "what": "3 clicks (new), 42 impressions (+425%). Target page to confirm. Baseline recorded. Next: read rank position, check the SERP, write an on-page fix for approval."
+        }
+      ]
+    },
+    {
+      "keyword": "paying for long-term care (cluster)",
+      "source": "onsite (GSC), 28 days to Nov 25",
+      "kind": "short",
+      "intent": "informational",
+      "target_url": null,
+      "status": "tracking",
+      "baseline_position": null,
+      "history": [],
+      "actions": [
+        {
+          "date": "2026-11-27",
+          "what": "Cluster impressions up 247% (4.6K), only 3 clicks. Candidate for a new guide if no page owns it. Baseline recorded. Next: read rank position, check the SERP, write an on-page fix for approval."
+        }
+      ]
+    }
+  ],
+  "recoveries": [
+    {
+      "keyword": "michael benoist",
+      "page": "https://eldercarematters.com/listing/michael-e-benoist-jr-attorney-at-law/",
+      "detected": "2026-11-27",
+      "from_position": 9.0,
+      "to_position": null,
+      "cause": "Provider-name search dropped out of ranking on Nov 3.",
+      "fix": "Check the listing is complete and indexed, and linked from its city page.",
+      "status": "tracking",
+      "history": []
+    },
+    {
+      "keyword": "anthony cavallo",
+      "page": "https://eldercarematters.com/listing/anthony-j-cavallo-esq-cpa-222539/",
+      "detected": "2026-11-27",
+      "from_position": null,
+      "to_position": null,
+      "cause": "Clicks down 45% (22 to 12). Likely the Nov 10-24 Google core update (dates match).",
+      "fix": "Check listing details and internal links from city and category pages.",
+      "status": "tracking",
+      "history": []
+    },
+    {
+      "keyword": "joanne leifheit",
+      "page": "https://eldercarematters.com/listing/attorney-joanne-leifheit-llc-2/",
+      "detected": "2026-11-27",
+      "from_position": null,
+      "to_position": null,
+      "cause": "Clicks down 58% (24 to 10). Likely the Nov 10-24 Google core update (dates match).",
+      "fix": "Same listing checks.",
+      "status": "tracking",
+      "history": []
+    },
+    {
+      "keyword": "yvette banker attorney / marita gray / pearce scott",
+      "page": "https://eldercarematters.com/listing/",
+      "detected": "2026-11-27",
+      "from_position": 1.0,
+      "to_position": null,
+      "cause": "Provider-name searches that ranked at #1 dropped out between Oct 29 and Nov 12.",
+      "fix": "Check each listing is indexed and complete. Provider names often move to the provider's own site, which is not fixable.",
+      "status": "tracking",
+      "history": []
+    }
+  ],
+  "content": [],
+  "tasks": [
+    {
+      "date": "2026-11-27",
+      "task": "Find the cause of the 75% bounce rate",
+      "page": "https://eldercarematters.com/",
+      "result": "GA4 sessions rose to 9.3K, but onsite lists only about 2K sessions across the top 250 landing pages. The rest have no real landing page, and 82% of all sessions are \"Direct\". That points to bot or broken-tracking sessions, not real readers.",
+      "status": "done"
+    },
+    {
+      "date": "2026-11-27",
+      "task": "Filter the bad traffic in GA4",
+      "page": "https://analytics.google.com/",
+      "result": "Needs GA4 admin: add a data filter or exclude the bot source, then re-check bounce. Your action, or give access.",
+      "status": "needs you"
+    },
+    {
+      "date": "2026-11-27",
+      "task": "Check falling attorney listings",
+      "page": "https://eldercarematters.com/listing/michael-e-benoist-jr-attorney-at-law/",
+      "result": "Checked 4 listings (Benoist, Cavallo, Leifheit, Friedmann): all return 200, are indexable and have a correct canonical. Name searches usually move to the provider's own site, which we cannot fix. Tracking only.",
+      "status": "done"
+    },
+    {
+      "date": "2026-11-27",
+      "task": "Ohio resources post: SEO title, meta and focus keyphrase",
+      "page": "https://eldercarematters.com/9-elder-care-resources-to-help-ohio-seniors/",
+      "result": "Position 11 for \"resources for aging adults\". New title and meta set through the editor in Chrome, live and checked; body unchanged.",
+      "status": "done"
+    },
+    {
+      "date": "2026-11-27",
+      "task": "Refresh the 2021 Ohio resources post",
+      "page": "https://eldercarematters.com/9-elder-care-resources-to-help-ohio-seniors/",
+      "result": "Needs a sourced 2026 refresh (YMYL). Draft for approval. Progress 30 Nov: researched (clients/eldercarematters/output/research/ohio-elder-care-resources-refresh-2026-11-30.md): all 5 old aging.ohio.gov links are dead, 2 items are misnamed; numbers verified from Ohio PDFs. Needs your OK to go past the 2-external-link cap, because a resource list needs about 8 links.",
+      "status": "in progress"
+    },
+    {
+      "date": "2026-11-30",
+      "monitor": false,
+      "impact_of": "ecm:2026-11-20:new-blog-parent-hearing-loss-help-post-284726-",
+      "type": "New blog",
+      "task": "Impact +7d: New blog: parent hearing loss help (post 284726)",
+      "page": "https://eldercarematters.com/parent-hearing-loss-help/",
+      "status": "in progress",
+      "result": "Showing in Google (position 6.2), no clicks yet. First 7 days: 0 clicks, 21 impressions, position 6.2",
+      "pos_before": "",
+      "pos_after": 6.2
+    }
+  ]
+}

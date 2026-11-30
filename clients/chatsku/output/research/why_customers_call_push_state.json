@@ -1,0 +1,26 @@
+{
+  "post_id": 4515,
+  "link": "https://chatsku.com/?p=4515",
+  "media": {
+    "featured": {
+      "id": 4511,
+      "url": "https://chatsku.com/wp-content/uploads/2026/11/why-b2b-customers-still-call-featured.jpg",
+      "alt": "Inside sales rep on a phone call at a distributor desk with a product catalog open and a notepad of tally marks"
+    },
+    "body1": {
+      "id": 4512,
+      "url": "https://chatsku.com/wp-content/uploads/2026/11/why-b2b-customers-still-call-body1.jpg",
+      "alt": "Account manager on the phone with a customer at a manufacturer's office, going over a printed spec sheet for a custom job"
+    },
+    "body2": {
+      "id": 4513,
+      "url": "https://chatsku.com/wp-content/uploads/2026/11/why-b2b-customers-still-call-body2.jpg",
+      "alt": "Sales ops lead and inside sales rep sorting printed call notes into three piles at a conference table in a distributor office"
+    },
+    "body3": {
+      "id": 4514,
+      "url": "https://chatsku.com/wp-content/uploads/2026/11/why-b2b-customers-still-call-body3.jpg",
+      "alt": "Order desk clerk at a wholesale distributor comparing a long emailed purchase order printout with an inventory screen"
+    }
+  }
+}

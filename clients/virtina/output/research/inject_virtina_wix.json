@@ -1,0 +1,22 @@
+{
+ "folder": "C:\\content-intel\\clients\\virtina\\output\\images-virtina-wix",
+ "slug": "wix-vs-shopify-vs-woocommerce",
+ "alts": {
+  "featured": "Three laptops side by side showing the same ceramic mug product page headed Wix, Shopify and WooCommerce",
+  "body1": "Split view of a Wix orders list beside a spreadsheet with the same rows being typed in by hand, captioned Copied by hand",
+  "body2": "Three cost cards for Wix Core, Shopify Basic and WooCommerce listing the monthly price and what adds to the 12-month cost",
+  "body3": "Wix product editor showing six options beside a Shopify import screen limited to three options"
+ },
+ "slots": {
+  "body1": "What are the signs you have outgrown Wix?",
+  "body2": "What does each platform really cost over 12 months?",
+  "body3": "What breaks when you migrate off Wix?"
+ },
+ "featured_ratio": 2.617,
+ "logo": true,
+ "body_ratio": [
+  860,
+  452
+ ],
+ "img_style": "aspect-ratio: auto 860 / 452;max-width:100%;"
+}

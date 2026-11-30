@@ -1,0 +1,26 @@
+{
+  "post_id": 4267,
+  "link": "https://chatsku.com/?p=4267",
+  "media": {
+    "featured": {
+      "id": 4263,
+      "url": "https://chatsku.com/wp-content/uploads/2026/11/chatsku-vs-coveo-featured.jpg",
+      "alt": "Operations manager comparing a thick multi-system binder with a thin catalog file for a B2B search and catalog assistant comparison"
+    },
+    "body1": {
+      "id": 4264,
+      "url": "https://chatsku.com/wp-content/uploads/2026/11/chatsku-vs-coveo-body1.jpg",
+      "alt": "Data lead at a desk with a screen reading ERP, PIM and Catalog for a large B2B catalog and tech stack"
+    },
+    "body2": {
+      "id": 4265,
+      "url": "https://chatsku.com/wp-content/uploads/2026/11/chatsku-vs-coveo-body2.jpg",
+      "alt": "Sales manager reviewing a quote request with quantity, price and note fields and Review, Adjust and Send buttons"
+    },
+    "body3": {
+      "id": 4266,
+      "url": "https://chatsku.com/wp-content/uploads/2026/11/chatsku-vs-coveo-body3.jpg",
+      "alt": "Business owner with a three-point checklist for catalog size, where buyers get stuck and project time"
+    }
+  }
+}

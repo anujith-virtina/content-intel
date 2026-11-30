@@ -1,0 +1,65 @@
+{
+  "client": "eldercarematters",
+  "slug": "long-distance-caregiving-social",
+  "date": "2026-11-27",
+  "wp_post_id": 284775,
+  "canonical_url": "https://eldercarematters.com/long-distance-caregiving-parent/",
+  "title": "How Do You Take Care of a Parent Who Lives in Another State?",
+  "approved": true,
+  "kind": "per-channel",
+  "concept": "IG: single square full-bleed photo poster, daughter on a video call with her mother, one headline at top, small logo. FB: single 4:5 image, son at his kitchen table with a phone list and calendar on top, cream panel below with a 'First 30 days' list of 3 short items. Different hook, scene and person per channel. Not the PACE layouts (IG cover + cream cards, FB maroon caption strip).",
+  "instagram": {
+    "kind": "single",
+    "headline": "Mom lives in another state. Now what?",
+    "caption": "Your mom or dad lives a plane ride away and sounds different on the phone.\n\nYou can't check the fridge from here. But you can run the setup that keeps your parent supported.\n\nStart with one call to the doctor's office. Ask what form they use for permission to share information with family.\n\nRead the full first-month plan:\nhttps://eldercarematters.com/long-distance-caregiving-parent/",
+    "hashtags": [
+      "ElderCare",
+      "FamilyCaregivers",
+      "SeniorCare",
+      "LongDistanceCaregiving"
+    ],
+    "alt": "A woman at her own kitchen table smiles at her older mother on a laptop video call, with a coffee and notepad beside her"
+  },
+  "facebook": {
+    "kind": "single",
+    "panel_title": "First 30 days",
+    "panel_items": [
+      "Talk with your parent first",
+      "Get a signed permission form",
+      "Name one local person"
+    ],
+    "post": "Who is the person on the ground for your parent?\n\nIf you live in another state, you can't do the hands-on work. But you can run the system, and most of it fits into the first month.\n\nOne piece families often miss is permission. HIPAA lets a provider share with family if your parent doesn't object, but it doesn't require them to. A signed release makes it much simpler, and it's far easier to get now than in an emergency.\n\nFor local help, the Eldercare Locator at 1-800-677-1116 can connect you with your parent's Area Agency on Aging.\n\nIf you're caring from a distance, what has helped most? And who nearby do you lean on?\n\nThe full first-month plan:\nhttps://eldercarematters.com/long-distance-caregiving-parent/",
+    "hashtags": [
+      "ElderCare",
+      "FamilyCaregivers",
+      "LongDistanceCaregiving"
+    ],
+    "alt": "A man at his kitchen table with a phone, a list titled Mom's local help and a wall calendar, writing notes while on a call"
+  },
+  "image_prompts": {
+    "instagram_poster": "Create a realistic, warm documentary-style photograph, square 1:1 (1080 x 1080), natural window daylight, soft warm tones. An adult daughter in her early 50s with shoulder-length brown hair, in a cream cardigan, sits at her own kitchen table in a bright modern apartment, a mug of coffee and a small notepad beside a laptop. On the laptop screen her mother, about 80, with short white hair and a floral blouse, sits in a sunny living room in another home and laughs warmly. The daughter is smiling softly and looking at the screen, relaxed and affectionate, natural unposed faces, both faces clearly visible, natural skin texture, no waxy skin, correct hands. The notepad page shows the exact handwritten words: Call Mom Sunday. No clinical imagery, no medical equipment, no scrubs. Keep the top third of the frame calm and uncluttered (soft wall and window light) so a headline can sit there. Leave the bottom-right corner clean for a small logo. Sharp focus, shallow depth of field, editorial photo quality.",
+    "facebook_photo": "Create a realistic, warm documentary-style photograph, portrait 4:5 (1080 x 1350), natural daylight from a kitchen window, soft warm tones. A man in his late 40s with short dark hair and a plaid shirt, sits at a wooden kitchen table in his own home, focused and calm, holding a phone to his ear with one hand and writing in a notebook with the other. On the table is a sheet of paper with the exact heading Mom's local help and three short handwritten lines under it: Neighbor, Dr. office, Pharmacy. Beside it, a wall calendar with a few days circled hangs on the wall behind him. A mug and a laptop sit to one side. Natural unposed expression, a hint of concern but steady, faces natural, natural skin texture, no waxy skin, correct hands. No clinical imagery, no medical equipment, no scrubs. Keep the lower 35 percent of the frame simple (the table surface and soft wall) because a cream text panel will cover the bottom. Sharp focus, shallow depth of field, editorial photo quality. This is a different person and different room from the daughter video-call scene."
+  },
+  "state": {
+    "instagram": {
+      "posted": true,
+      "url": "https://www.instagram.com/p/DgO7IA6hbd9/",
+      "at": "2026-11-27",
+      "route": "meta-business-suite"
+    },
+    "facebook": {
+      "posted": true,
+      "url": "https://www.facebook.com/eldercarematters/posts/pfbid02UNUt4RvTh9LW8yPuBCwWwnMu29NM1HC4Xxqp7KoSkFUbFkhNUKYzJ5PXQzyd8XwGl",
+      "at": "2026-11-27",
+      "route": "meta-business-suite"
+    },
+    "linkedin": {
+      "posted": true,
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531964725555834881/",
+      "at": "2026-11-27",
+      "route": "chrome",
+      "page": "144182225",
+      "creative": "6-slide text-led document carousel, social/build_ecm_linkedin_2026_11_27.py"
+    }
+  }
+}

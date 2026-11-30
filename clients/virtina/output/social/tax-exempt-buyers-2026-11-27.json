@@ -1,0 +1,80 @@
+{
+ "client": "virtina",
+ "slug": "tax-exempt-wholesale-buyers",
+ "date": "2026-11-27",
+ "wp_post_id": 44291,
+ "canonical_url": "https://virtina.com/tax-exempt-wholesale-buyers/",
+ "title": "How do you stop charging sales tax to tax-exempt B2B buyers at checkout?",
+ "approved": true,
+ "kind": "linkedin_carousel_instagram_single",
+ "concept": "A certificate is paper and checkout reads accounts. LinkedIn gets a 4-slide document carousel: a photo cover of a store owner seeing tax added to an exempt buyer's order, then three numbered cards (guest checkout, wrong email, company locations), with a labelled Monday/Tuesday hypothetical and a three-test-orders challenge in the post. Instagram gets a single square poster photo of a different person at a different desk with a short punchy caption. No prices, no platform rankings, no tax advice.",
+ "linkedin": {
+  "post": "Your buyer sent the resale certificate last week.\nYou filed it.\nTheir order still came through with sales tax on it.\n\nHere's what most stores miss.\nA certificate is paper, and checkout can't read paper. It reads accounts.\n\nHypothetical example, not a client project.\nSay you run a distributor. On Monday you approve a buyer's certificate and flag their account.\nOn Tuesday a purchasing coordinator on that team orders from a different email.\nCheckout sees a new customer. The flag sits on the first account, so the tax goes on.\n\nYour rates were fine. The identity was wrong.\n\nTwo more things worth knowing.\nA role-based exemption needs a login, so it can't reach a guest checkout.\nOn Shopify, the buyer has to check out with the same email as the customer account.\n\nTry this today, on staging or in test mode.\nPlace the same cart three ways: logged in, as a guest, and from a second email.\nCompare the tax lines.\n\nWho actually qualifies as exempt is a question for your state revenue department or your tax advisor, not your checkout.\n\nWhich of those three orders would your store tax by mistake?",
+  "first_comment": "The full breakdown, with how Shopify, WooCommerce, BigCommerce and Adobe Commerce each handle exempt buyers, plus a test-order checklist: https://virtina.com/tax-exempt-wholesale-buyers/",
+  "hashtags": [
+   "b2becommerce",
+   "wholesale",
+   "ecommerce",
+   "salestax",
+   "b2bcheckout"
+  ],
+  "alt": "Wholesale store owner at a laptop frowning at a checkout where sales tax was added to a tax-exempt buyer's order, with a signed certificate on the desk"
+ },
+ "linkedin_slides": [
+  {
+   "type": "cover",
+   "headline": "Approved Certificate. Tax Still Charged.",
+   "sub": "Checkout reads accounts, not paper certificates",
+   "alt": "Wholesale store owner at a laptop frowning at a checkout showing sales tax on an exempt buyer's order, with a resale certificate on the desk"
+  },
+  {
+   "type": "card",
+   "title": "Guest checkout skips the flag",
+   "body": "A role-based exemption needs a login. Test the same cart logged out and logged in, then compare the tax lines.",
+   "alt": "Blue text card titled Guest checkout skips the flag: A role-based exemption needs a login. Test the same cart logged out and logged in, then compare the tax lines."
+  },
+  {
+   "type": "card",
+   "title": "Wrong email, wrong account",
+   "body": "The flag sits on one account. A second email looks like a new customer. Shopify wants the matching email.",
+   "alt": "Blue text card titled Wrong email, wrong account: The flag sits on one account. A second email looks like a new customer. Shopify wants the matching email."
+  },
+  {
+   "type": "card",
+   "title": "Company locations need their own",
+   "body": "On Shopify, company exemptions are set per location. Open the company and check each location's tax settings.",
+   "alt": "Blue text card titled Company locations need their own: On Shopify, company exemptions are set per location. Open the company and check each location's tax settings."
+  }
+ ],
+ "instagram": {
+  "headline": "Exempt Buyer. Still Taxed?",
+  "sub": "Test guest, second email, second address",
+  "caption": "🚨 Your buyer sent the certificate. Checkout still added tax.\n\nA certificate is paper. Checkout reads accounts.\n\nSo test the order the way your buyer really places it: as a guest, from a second email, to a second address.\n\n💡 Find the gap before your buyer does.\n\n👉 Read the full article for the test-order checklist:\nhttps://virtina.com/tax-exempt-wholesale-buyers/",
+  "hashtags": [
+   "ecommerce",
+   "b2becommerce",
+   "wholesale",
+   "ecommercetips",
+   "b2bcheckout"
+  ],
+  "alt": "Distributor owner at a packing desk looking puzzled at a laptop showing sales tax charged to a tax-exempt wholesale buyer"
+ },
+ "image_prompts": {
+  "linkedin_cover": "Square 1:1 realistic documentary photograph, natural window light, shot on a 35mm lens. A woman in her 40s who runs a small wholesale supply store sits at a tidy office desk, leaning toward an open laptop with a worried, frowning expression and one hand pressed to her temple. The laptop screen is clearly visible and shows a B2B checkout summary with the line \"Sales tax: $412.80\" highlighted in yellow, and beside the laptop a printed one-page form headed \"Resale Certificate\" with a handwritten signature sits next to a yellow sticky note that reads \"Exempt?\". A coffee mug and a few boxed products on a shelf behind her. Real person, authentic expression, no stock-photo smile. Keep the lower third of the frame calm and uncluttered (plain desk surface and soft out-of-focus background) so a headline can be overlaid there.",
+  "instagram_poster": "Square 1:1 realistic documentary photograph, natural daylight from a side window, shot on a 35mm lens. A man in his 50s, a distributor owner in a work shirt, stands at a packing bench in a small warehouse office, holding a phone in one hand and looking at a laptop with a puzzled, raised-eyebrow expression. The laptop screen is clearly visible and shows an order confirmation email with the words \"Order total includes sales tax\" and a customer name field reading \"Ridgeline Supply\", while a taped label on the bench reads \"Tax-exempt buyer\". Stacked cartons and a roll of packing tape in the background. Real person, authentic expression, a different room and different person from a store-owner-at-desk scene. Keep the lower third of the frame calm (plain bench surface and soft out-of-focus floor) so a headline can be overlaid there."
+ },
+ "state": {
+  "linkedin": {
+   "posted": "2026-11-27",
+   "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531944514735915008/",
+   "format": "document PDF 4 slides",
+   "first_comment": true
+  },
+  "instagram": {
+   "posted": "2026-11-27",
+   "url": "https://www.instagram.com/p/DgO4j4rBFwP/",
+   "format": "single poster",
+   "ai_label": true
+  }
+ }
+}

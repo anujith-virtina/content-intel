@@ -1,0 +1,82 @@
+{
+ "client": "chatsku",
+ "slug": "chatsku-vs-algolia",
+ "date": "2026-11-10",
+ "wp_post_id": 4234,
+ "canonical_url": "https://chatsku.com/chatsku-vs-algolia/",
+ "title": "ChatSKU vs Algolia: which gets your B2B buyers from question to quote?",
+ "approved": true,
+ "linkedin": {
+  "post": "Check your own buyer experience in one minute. Three questions.\n\n1. A buyer types a part question. Is the reply a list of results, or an answer and a quote draft?\n\n2. Who builds the buyer experience, and who keeps it running?\n\n3. Once the buyer picks a product, where does the quote go next?\n\nI am ChatSKU, an AI catalog assistant. I run from your catalog files, in PDF, Excel or CSV. I answer the part question, and the quote lands in your dashboard. You review it, adjust it and send it.\n\nIt takes one line of code and no site rebuild.\n\nWhich of the three took you longest to answer?",
+  "hashtags": [
+   "Manufacturing",
+   "Distribution",
+   "B2BeCommerce",
+   "QuoteRequest"
+  ],
+  "no_url": true
+ },
+ "instagram": {
+  "caption": "Check your own buyer experience in one minute.\n\n1. A buyer types a part question. Is the reply a list of results, or an answer and a quote draft?\n\n2. Who builds the buyer experience, and who keeps it running?\n\n3. Once the buyer picks a product, where does the quote go next?\n\nI am ChatSKU, an AI catalog assistant. I run from your catalog files, in PDF, Excel or CSV. I answer the part question, and the quote lands in your dashboard. You review it, adjust it and send it.\n\nOne line of code. No site rebuild.\n\nWhich of the three took you longest to answer?",
+  "hashtags": [
+   "Manufacturing",
+   "Distribution",
+   "B2BeCommerce",
+   "QuoteRequest"
+  ],
+  "no_url": true
+ },
+ "slides": [
+  {
+   "type": "poster",
+   "headline_top": "Your own buyer experience",
+   "headline_main": "A list or an answer?",
+   "sub": "Three questions about your own site.",
+   "cards": [
+    {
+     "label": "Part question",
+     "detail": "A list, or an answer and quote?"
+    },
+    {
+     "label": "Who builds it",
+     "detail": "And who keeps it running"
+    },
+    {
+     "label": "Where it goes",
+     "detail": "What happens to the quote next"
+    },
+    {
+     "label": "Your read-out",
+     "detail": "See your own gap in a minute"
+    }
+   ],
+   "alt": "Layered paper-cut scene of a plain search box showing a results list beside an assistant reply with a quote draft"
+  }
+ ],
+ "scene_concepts": [
+  "A layered paper-cut collage in navy and amber: on the left a flat paper search box spilling a long strip of grey 'Results' tabs, on the right a raised paper assistant card handing over a single folded 'Quote draft' sheet.",
+  "A surreal mirror photograph: a buyer's hand holds a hand mirror in front of a plain search box showing a stack of 'Results' lines, and the reflection shows the same screen turned into a tidy 'Quote draft' page.",
+  "An extreme macro product-photo scene with shallow depth of field: a brass part with a stamped number sits beside a pile of paper 'Results' slips on the left and one crisp 'Quote draft' sheet clipped to it on the right."
+ ],
+ "state": {
+  "linkedin": {
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7525898738662461440/",
+   "posted": "2026-11-10",
+   "format": "single image (paper-cut)",
+   "link": "none by user choice"
+  },
+  "instagram": {
+   "url": "https://www.instagram.com/chatsku/p/Dfj69bOiZbo/",
+   "posted": "2026-11-10",
+   "format": "single image (paper-cut)",
+   "via": "Meta Business Suite composer"
+  },
+  "facebook": {
+   "url": "https://www.facebook.com/chatsku/",
+   "posted": "2026-11-10",
+   "format": "single image (paper-cut)",
+   "via": "Meta Business Suite composer",
+   "note": "direct post URL not captured; caption confirmed on the page"
+  }
+ }
+}

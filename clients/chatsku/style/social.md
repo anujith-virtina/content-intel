@@ -128,3 +128,7 @@ Never write a `state` key, the pipeline owns it.
 - A pack is only posted once its article is live. While the WordPress post is a draft the pack is held.
 - `auto_approve` is `true`: once the article is live and QA passes, the pack is posted with no approval step.
 - Each channel is posted at most once per pack. The result is recorded in the pack's `state`.
+
+## Channels (user, 2026-11-06)
+
+Post every ChatSKU pack to three channels: the ChatSKU LinkedIn page, Instagram @chatsku and the ChatSKU Facebook page. Instagram and Facebook go through the Meta Business Suite composer (https://business.facebook.com/latest/composer/?asset_id=924761930730115&business_id=811091478051969). Comparison posts never name the competitor and carry no link (pack flag `no_url`).

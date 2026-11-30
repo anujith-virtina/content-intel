@@ -1,0 +1,47 @@
+[
+  {
+    "site": "ChatSKU",
+    "impact": "High",
+    "url": "https://chatsku.com/chatsku-vs-intercom-fin/",
+    "keyword": "chatsku vs intercom fin",
+    "title": "Get the Intercom Fin comparison indexed",
+    "why": "Impact check +7 days: 0 impressions, not in Google 10 days after publishing. WordPress settings are fine (index/follow, canonical, in sitemap). Request indexing in Search Console and add links to it from the Zoovu and Tidio comparison posts.",
+    "status": "Suggested"
+  },
+  {
+    "site": "ECM",
+    "impact": "Medium",
+    "url": "https://eldercarematters.com/parent-hearing-loss-help/",
+    "keyword": "parent hearing loss",
+    "title": "Turn position 6 into clicks on the hearing loss post",
+    "why": "Impact check +7 days: already at position 6.2 with 21 impressions but 0 clicks. Rewrite the SEO title and meta around the exact queries it shows for.",
+    "status": "Suggested"
+  },
+  {
+    "site": "Virtina",
+    "impact": "Medium",
+    "url": "https://virtina.com/elogic-commerce-or-virtina/",
+    "keyword": "elogic commerce",
+    "title": "Push the eLogic comparison onto page 1",
+    "why": "Impact check +7 days: position 16.5, 8 impressions, 0 clicks. Add internal links from the other agency comparison posts (IWD, Codeable) and check the title matches the queries.",
+    "status": "Suggested"
+  },
+  {
+    "site": "Virtina",
+    "impact": "Medium",
+    "url": "https://virtina.com/ada-wcag-accessibility-audit/",
+    "keyword": "ada compliance audit",
+    "title": "Update the ADA audit service page stats with the post",
+    "why": "The ADA post refresh research found the service page repeats the same 4 old lawsuit stats. Both pages fell in the Nov core update; update them together so the numbers match.",
+    "status": "Suggested"
+  },
+  {
+    "site": "Virtina",
+    "impact": "Low",
+    "url": "",
+    "keyword": "",
+    "title": "Watch sitewide Google traffic and leads",
+    "why": "Impact monitor: in the week of 21-27 Nov, Virtina Google sessions fell 334 to 224 and form leads 3 to 0, across the whole site (not one task). Check again at the next weekly check before acting.",
+    "status": "Suggested"
+  }
+]

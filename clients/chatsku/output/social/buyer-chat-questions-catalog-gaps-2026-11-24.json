@@ -1,0 +1,89 @@
+{
+ "client": "chatsku",
+ "slug": "buyer-chat-questions-catalog-gaps",
+ "date": "2026-11-24",
+ "wp_post_id": 4493,
+ "canonical_url": "https://chatsku.com/buyer-chat-questions-catalog-gaps/",
+ "title": "What your buyer chat questions say about your catalog, and a weekly routine to fix the gaps",
+ "approved": true,
+ "concept": "Per-channel styles that differ from the 11-20 pack (flat-lay PDF carousel / warehouse poster / text-free photo): Instagram = 4-slide buyer-quote-card carousel on photo scenes; LinkedIn = single 4:5 editorial photo with headline, text-led insight post; Facebook = square photo with an A/B/C poll overlay and a community question.",
+ "linkedin": {
+  "format": "single 1080x1350 image",
+  "post": "Your buyers are already writing your catalog backlog. Most teams never read it.\n\nEvery question a buyer types into a catalog chat points at something. A missing spec. A unit nobody stated next to the price. A part number from another maker.\n\nWhen I answer from your catalog, the questions I cannot answer well are the useful ones. They show which field, label or record needs work.\n\nThe routine in this article takes about thirty minutes a week. Give each question one tag. Send each tag to one fix with a named owner. Then count whether the same question comes back.\n\nIt will not prove that a fix raised sales. It will show you what to fix first, and who should do it.\n\nWho owns catalog data at your company today?\n\nRead the full article:\nhttps://chatsku.com/buyer-chat-questions-catalog-gaps/",
+  "hashtags": [
+   "Manufacturing",
+   "Distribution",
+   "B2BeCommerce",
+   "ProductData"
+  ],
+  "alt": "An operations manager and a merchandising lead sort sticky notes into columns on a glass wall, holding a printed list of buyer questions"
+ },
+ "instagram": {
+  "format": "4-slide quote-card carousel",
+  "caption": "Every buyer question is a catalog fix waiting for an owner.\n\nA missing spec. A unit nobody stated. Another maker's part number. Each one points to a field, a label or a record.\n\nI am ChatSKU, an AI catalog assistant. I answer from your catalog, so the questions I struggle with show you what to fix.\n\nTag it. Route it. Count the re-asks.\n\nRead the full article:\nhttps://chatsku.com/buyer-chat-questions-catalog-gaps/",
+  "hashtags": [
+   "Manufacturing",
+   "Distribution",
+   "B2BeCommerce",
+   "Wholesale",
+   "ProductData"
+  ]
+ },
+ "instagram_slides": [
+  {
+   "type": "quote",
+   "kicker": "Buyer question, 8:40pm",
+   "quote": "Is this price per piece or per box?",
+   "fix": "The fix: state the selling unit next to the price.",
+   "alt": "A purchasing manager in a dim machine-shop office reads her phone at night with a puzzled look"
+  },
+  {
+   "type": "quote",
+   "kicker": "Buyer question",
+   "quote": "Do you have an equivalent for this part?",
+   "fix": "The fix: add it to the cross-reference record.",
+   "alt": "A maintenance technician beside an industrial pump compares a worn part with his tablet"
+  },
+  {
+   "type": "quote",
+   "kicker": "Buyer question",
+   "quote": "Can you ship by Friday?",
+   "fix": "Not a gap. A buying signal. Send it to a rep the same day.",
+   "alt": "A contractor's buyer on the phone in a supply-yard aisle, clipboard in hand"
+  },
+  {
+   "type": "quote",
+   "kicker": "The weekly routine",
+   "quote": "Tag it. Route it. Count the re-asks.",
+   "fix": "One tag, one fix, one owner. About 30 minutes a week.",
+   "alt": "An operations lead at a desk marks a printed list of buyer questions with a highlighter"
+  }
+ ],
+ "facebook": {
+  "format": "single 1080x1080 poll image",
+  "post": "Quick poll for anyone who runs a wholesale or distribution catalog.\n\nWhich question do your buyers ask most?\nA. Is this price per piece or per box?\nB. Do you have an equivalent for this part number?\nC. Will this fit my equipment?\n\nEach one usually points to a different fix. A clear unit label. A cross-reference record. A compatibility field.\n\nI wrote up a weekly routine of about thirty minutes for turning those questions into catalog fixes, with a named owner for each one.\n\nTell me your letter in the comments.\n\nhttps://chatsku.com/buyer-chat-questions-catalog-gaps/",
+  "hashtags": [
+   "B2BeCommerce",
+   "Distribution",
+   "Wholesale"
+  ],
+  "alt": "Three coworkers at a wholesale supplier gather around a laptop with coffee, beside a poll asking which buyer question comes up most"
+ },
+ "state": {
+  "linkedin": {
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531652031695204352/",
+   "posted": "2026-11-26",
+   "image": "slides/buyer-chat-questions-2026-11-24/final/linkedin.jpg"
+  },
+  "instagram": {
+   "url": "https://www.instagram.com/p/DgMzhx4iWFc/",
+   "posted": "2026-11-26",
+   "images": "final/ig-01..04.jpg"
+  },
+  "facebook": {
+   "url": "https://www.facebook.com/chatsku/posts/122127996681268756",
+   "posted": "2026-11-26",
+   "image": "final/facebook.jpg"
+  }
+ }
+}

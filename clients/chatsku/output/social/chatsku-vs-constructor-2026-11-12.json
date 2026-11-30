@@ -1,0 +1,97 @@
+{
+ "client": "chatsku",
+ "slug": "chatsku-vs-constructor",
+ "date": "2026-11-12",
+ "wp_post_id": 4251,
+ "canonical_url": "https://chatsku.com/chatsku-vs-constructor/",
+ "title": "One buyer sentence, two very different next steps",
+ "approved": true,
+ "linkedin": {
+  "post": "\"I need a 3/4-inch brass valve, 50 units, delivered next week.\"\n\nYour buyer types a sentence like that. What happens next depends on your catalog.\n\nWith a very large catalog tuned for finding products, the buyer gets a ranked list. They choose, then request a quote through your usual process.\n\nI am ChatSKU, an AI catalog assistant. I ask for the missing pressure rating, name the valves, and capture the 50 units as a quote.\n\nThe quote lands in your dashboard. You review it, adjust it and send it. It takes one line of code and no site rebuild.\n\nWhich costs you more deals today: choosing from a long list, or asking and waiting for a quote?",
+  "hashtags": [
+   "Manufacturing",
+   "Distribution",
+   "B2BeCommerce",
+   "BuyerQuestions"
+  ],
+  "no_url": true
+ },
+ "instagram": {
+  "caption": "One buyer sentence: \"3/4-inch brass valve, 50 units, next week.\"\n\nYour buyer types a sentence like that. What happens next depends on your catalog.\n\nWith a very large catalog tuned for finding products, the buyer gets a ranked list. They choose, then request a quote through your usual process.\n\nI am ChatSKU, an AI catalog assistant. I ask for the missing pressure rating, name the valves, and capture the 50 units as a quote.\n\nThe quote lands in your dashboard. You review it, adjust it and send it. One line of code. No site rebuild.\n\nWhich costs you more deals today: choosing from a long list, or asking and waiting for a quote?",
+  "hashtags": [
+   "Manufacturing",
+   "Distribution",
+   "B2BeCommerce",
+   "BuyerQuestions"
+  ],
+  "no_url": true
+ },
+ "slides": [
+  {
+   "type": "poster",
+   "headline_top": "One buyer sentence.",
+   "headline_main": "Two next steps.",
+   "sub": "Brass valve, 50 units, delivered next week.",
+   "cards": [
+    {
+     "label": "3/4-inch brass valve",
+     "detail": "For a high-pressure line"
+    },
+    {
+     "label": "50 units",
+     "detail": "The quantity the buyer needs"
+    },
+    {
+     "label": "Next week",
+     "detail": "The delivery date to meet"
+    }
+   ],
+   "alt": "Poster showing one buyer sentence about a brass valve, 50 units and next week delivery, as three cards"
+  },
+  {
+   "type": "point",
+   "headline": "A ranked list, then a form.",
+   "body": "In a very large catalog tuned for finding products, the buyer gets a ranked list. They choose, then request a quote through your usual process.",
+   "alt": "Buyer scrolling a long ranked list of brass valves on a screen before a quote request"
+  },
+  {
+   "type": "point",
+   "headline": "Asked, named, quoted.",
+   "body": "I ask for the missing pressure rating and name the valves. Then I capture 50 units as a quote for your team to review.",
+   "alt": "Hand sliding a quote card across a desk beside a brass valve with the quantity filled in"
+  },
+  {
+   "type": "point",
+   "headline": "Which step costs you more deals?",
+   "body": "Choosing from a long list, or asking and waiting for a quote. Check your own buyers before you decide.",
+   "alt": "Distributor counter with a handwritten request slip waiting beside a brass valve and a blank quote card"
+  }
+ ],
+ "scene_concepts": [
+  "Macro photo of a single brass valve on a navy workbench with a paper tag reading '3/4 in' and '50'. Shallow depth of field. Bottom 30 percent is plain dark bench.",
+  "Clean screen close-up of a long product list on a monitor, rows of near-identical valve entries, one hand resting on a mouse. No logos or readable names. Bottom 30 percent is dark desk.",
+  "A hand sliding a quote card across a wooden desk toward a buyer, a brass valve beside it, card marked 'Qty 50'. Bottom 30 percent is calm empty desk.",
+  "A distributor counter with a handwritten request slip and a pen, a brass valve on a scale beside it, warm shop light. Bottom 30 percent is plain counter surface."
+ ],
+ "state": {
+  "linkedin": {
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7526614025279889410/",
+   "posted": "2026-11-12",
+   "format": "document carousel (4 slides)",
+   "link": "none by user choice"
+  },
+  "instagram": {
+   "url": "https://www.instagram.com/chatsku/p/DfpAUHvIJ_C/",
+   "posted": "2026-11-12",
+   "format": "carousel (4 slides)",
+   "via": "Meta Business Suite composer"
+  },
+  "facebook": {
+   "url": "https://www.facebook.com/chatsku/",
+   "posted": "2026-11-12",
+   "format": "carousel (4 slides)",
+   "via": "Meta Business Suite composer",
+   "note": "direct post URL not captured"
+  }
+ }
+}

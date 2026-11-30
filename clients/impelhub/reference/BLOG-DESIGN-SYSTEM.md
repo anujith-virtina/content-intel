@@ -20,8 +20,12 @@ every one had `content_width: "full"`.
 Do NOT copy `content_width: "full"` from post 12433. It renders at 860px there for other reasons and
 does not transfer.
 
-**DEAD END, never retry:** the WP Admin classic "Post Settings" metabox Layout control
-(Inherit / Layout 1 / Layout 2) **reverts to "Inherit" on save and never persists** on this theme.
+**Post Settings > Layout MUST be "Layout 2"** (`post_option[single_post_layout]=layout-2`).
+Every live post uses it. Layout 2 is what prints the H1 post title, author/date meta and share bar; with
+"Inherit" the page renders with NO H1 (found live on 12561, 2026-11-27). It is not REST-exposed: in WP Admin
+classic editor, select Layout 2 in the Post Settings metabox and click Save Draft / Update. Verified
+2026-11-27 that this DOES persist (the old "reverts to Inherit" note was wrong for this field). Check the
+live page has `single-post-layout-2` and one `<h1 class="post-title">`.
 
 **Verification:** body text must start at the same left x-position as a published reference post,
 **~337px**, in every section. Check this before declaring done.
@@ -31,6 +35,18 @@ does not transfer.
 Reference 12433 has none, so I deleted all 17 arrows. That was wrong. The user restored them.
 - **TL;DR** uses arrow bullet formatting.
 - **TOC** is the pink/lavender box **AND** arrow-style links. Both, not either/or.
+
+### Observed 2026-11-26 in the user-repaired 12478 `_elementor_data` (clone this, not section 6b)
+- Containers carry NO `content_width` key (boxed is Elementor's default) plus `boxed_width` 860,
+  padding 0, margin-top 35, and `_element_id` = the section anchor. The H2 widget also has `css_id`.
+- The nested-accordion title is **15px / weight 600 / line-height 1em**, with
+  `normal_title_color`, `hover_title_color`, `active_title_color` and the three icon colours all
+  **`#E8508C`** (the `#FD9ED0` hover/active keys are still present). FAQ answer panes use a
+  text-editor at **15px**, lh 1.8em, `text_color #333333`. This differs from section 2 / 6b
+  (20px / 400 / `#fd9ed0`). The repaired post is the newer evidence, so builders clone 12478's
+  settings live (see `output/research/build_competitor_copied_post.py`). Confirm visually.
+- Post 12511 (published 2026-09-24) has EMPTY `_elementor_data` and was built in the classic
+  editor. Do not use it as a build reference.
 
 ### Other corrections
 - **FAQ heading is TITLE CASE**: "Frequently Asked Questions". Not sentence case.

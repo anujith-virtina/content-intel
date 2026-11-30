@@ -1,0 +1,117 @@
+{
+ "client": "virtina",
+ "slug": "woocommerce-plugin-conflict-fix",
+ "date": "2026-11-16",
+ "wp_post_id": 44145,
+ "canonical_url": "https://virtina.com/woocommerce-plugin-conflict-fix/",
+ "title": "WooCommerce Plugin Conflict: How to Find and Fix It Step by Step",
+ "approved": true,
+ "concept": "The suspect lineup: a broken store is a case, every plugin is a suspect, and the owner questions them in halves. Carousel, so it alternates after the Codeable single image.",
+ "linkedin": {
+  "post": "The Monday after an update, the order button does nothing.\nYou click it three times. Still nothing.\n\nHere is the part that fools people.\nSometimes the store works for you as the owner and fails for guests.\n\nSo you think it is fine. Your shoppers know it is not.\n\nTreat it like a lineup of suspects.\n\n1️⃣ Read the clue\nA red error often names the folder of the guilty plugin.\n\n2️⃣ Test in private\nA free troubleshooting mode changes the site for your login only. Visitors see the normal store.\n\n3️⃣ Strip it back\nPlain theme, shop only. If the fault vanishes, a plugin did it.\n\n4️⃣ Split in halves\n32 plugins take about five rounds. Not 32.\n\nOne twist. Some faults need two plugins together.\nEach one looks innocent alone.\n\nTry this today.\nWrite down when the trouble started and what changed that day.\nThe update history often points straight at the suspect.\n\nAfter any fix near checkout, place a real test order.\n\nWhen did your store last update, and did anyone test the cart afterwards?",
+  "hashtags": [
+   "woocommerce",
+   "wordpress",
+   "ecommerce",
+   "storeowner",
+   "troubleshooting"
+  ],
+  "first_comment": "The steps in order, with what to record before you change anything:\nhttps://virtina.com/woocommerce-plugin-conflict-fix/",
+  "no_url": true
+ },
+ "instagram": {
+  "caption": "🚨 Your order button died after an update. Who did it?\n\nThe store worked yesterday. Now the cart won't budge. Odds are one plugin is the culprit.\n\nHere are 4 steps to catch it:\n\n1️⃣ Read the clue\nA red error often names the folder of the guilty plugin.\n\n2️⃣ Test in private\nUse a copy or a private mode. Shoppers never see it.\n\n3️⃣ Strip it back\nPlain theme, shop only. Does the fault vanish?\n\n4️⃣ Split in halves\n32 plugins take about five rounds, not 32.\n\n💡 Quick test: write down when the trouble started and what changed that day. When did your store last update?\n\n👉 Read the full article to learn the steps in order:\nhttps://virtina.com/woocommerce-plugin-conflict-fix/",
+  "hashtags": [
+   "woocommerce",
+   "wordpress",
+   "ecommerce",
+   "ecommercetips",
+   "storeowner",
+   "webmaintenance"
+  ]
+ },
+ "slides": [
+  {
+   "type": "poster",
+   "headline_top": "Broke After An Update?",
+   "headline_main": "Line Up The Suspects.",
+   "sub": "4 safe steps to find the plugin behind it",
+   "cards": [
+    {
+     "label": "Read the clue",
+     "detail": "The error names the culprit"
+    },
+    {
+     "label": "Test in private",
+     "detail": "Customers never see it"
+    },
+    {
+     "label": "Strip it back",
+     "detail": "Plain theme, shop only"
+    },
+    {
+     "label": "Split in halves",
+     "detail": "32 suspects, about 5 rounds"
+    }
+   ],
+   "alt": "Alarmed store owner staring at a laptop where the order button does nothing, teal and amber cinematic photo"
+  },
+  {
+   "type": "point",
+   "headline": "Read The Error First",
+   "body": "Before you switch anything off, look at what the page is telling you. A red error that names a plugin folder is a strong clue. Write down when it started.",
+   "alt": "Close-up of a squinting owner reading a red error on a laptop, notepad and pen beside the keyboard"
+  },
+  {
+   "type": "point",
+   "headline": "Test Where Shoppers Can't See",
+   "body": "Never test on the live store at trading hours. Take a full backup first. Use a private copy, or a mode that changes the site only for your own login.",
+   "alt": "Owner on a phone call glancing at a busy shop page on a second screen while a test copy sits on the laptop"
+  },
+  {
+   "type": "point",
+   "headline": "Strip It Back To Plain",
+   "body": "Switch to a plain default theme. Then turn off everything except the shop itself. If the fault vanishes, a plugin is the cause. If it stays, look at your host.",
+   "alt": "Split-panel photo of a cluttered laptop store page beside the same page stripped to plain, an owner's eyebrow raised"
+  },
+  {
+   "type": "point",
+   "headline": "Split The Suspects In Halves",
+   "body": "Turn half back on and test. If it breaks, the culprit is in that half. Split again. A store with 32 plugins takes about five rounds. When did your last update land?",
+   "alt": "Relieved owner with a small smile as the cart works again on a laptop, a handwritten list of plugins crossed out"
+  }
+ ],
+ "scene_concepts": [
+  {
+   "slide": 1,
+   "concept": "Extreme close-up of a store owner's face on a Monday morning, eyes wide and jaw tight, the laptop glow on skin showing a frozen order button, a cold coffee beside it, teal and amber grade, calm dark lower third."
+  },
+  {
+   "slide": 2,
+   "concept": "Close-up of an owner squinting at a laptop screen full of red error lines, one finger pointing at a single line, notepad and pen ready beside the keyboard, warm side light, calm dark lower third."
+  },
+  {
+   "slide": 3,
+   "concept": "Split-panel: left a laptop showing a busy store with shoppers' orders arriving on a phone, right the owner calmly working on a separate test copy on a second laptop with a backup drive on the desk, calm dark lower third."
+  },
+  {
+   "slide": 4,
+   "concept": "Before and after split: left a crowded, glitchy store page on a laptop with a frowning owner, right the same page bare and plain with the owner's eyebrow raised in surprise, teal shadows and amber highlights, calm dark lower third."
+  },
+  {
+   "slide": 5,
+   "concept": "Extreme close-up of an owner breathing out in relief with a small smile, the cart page on the laptop working behind, a handwritten list of plugin names blurred and half crossed out on the desk, golden amber glow, calm dark lower third."
+  }
+ ],
+ "kind": "carousel",
+ "state": {
+  "linkedin": {
+   "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7528035698071875584/",
+   "posted": "2026-11-16"
+  },
+  "instagram": {
+   "url": "https://www.instagram.com/p/DfzGzQ6k5XL/",
+   "posted": "2026-11-16"
+  }
+ }
+}

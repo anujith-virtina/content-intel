@@ -1,0 +1,267 @@
+{
+ "client": "chatsku",
+ "geo": "US",
+ "timeframe": "today 12-m",
+ "date": "2026-11-06",
+ "seeds": [
+  {
+   "seed": "rfq software",
+   "top": [
+    {
+     "query": "rfq management software",
+     "value": 100
+    }
+   ],
+   "rising": [],
+   "momentum": {
+    "recent4w": 11.5,
+    "prior8w": 0.0,
+    "change_pct": null
+   },
+   "error": null
+  },
+  {
+   "seed": "request for quote",
+   "top": [
+    {
+     "query": "request for quote form",
+     "value": 100
+    },
+    {
+     "query": "request for quote template",
+     "value": 42
+    },
+    {
+     "query": "rfq request for quote",
+     "value": 29
+    },
+    {
+     "query": "schools",
+     "value": 24
+    },
+    {
+     "query": "fishing",
+     "value": 9
+    },
+    {
+     "query": "walmart near me",
+     "value": 7
+    },
+    {
+     "query": "swimming",
+     "value": 5
+    },
+    {
+     "query": "museums",
+     "value": 4
+    }
+   ],
+   "rising": [
+    {
+     "query": "museums",
+     "value": 24750
+    },
+    {
+     "query": "best laptop for work",
+     "value": 14400
+    },
+    {
+     "query": "hc andersen født",
+     "value": 650
+    },
+    {
+     "query": "walmart near me",
+     "value": 180
+    },
+    {
+     "query": "fishing",
+     "value": 110
+    },
+    {
+     "query": "schools",
+     "value": 80
+    }
+   ],
+   "momentum": {
+    "recent4w": 31.5,
+    "prior8w": 27.0,
+    "change_pct": 16.7
+   },
+   "error": null
+  },
+  {
+   "seed": "b2b ordering",
+   "top": [
+    {
+     "query": "b2b ordering platform",
+     "value": 100
+    }
+   ],
+   "rising": [],
+   "momentum": {
+    "recent4w": 12.8,
+    "prior8w": 0.0,
+    "change_pct": null
+   },
+   "error": null
+  },
+  {
+   "seed": "product catalog software",
+   "top": [],
+   "rising": [],
+   "momentum": {
+    "recent4w": 7.5,
+    "prior8w": 5.9,
+    "change_pct": 27.7
+   },
+   "error": null
+  },
+  {
+   "seed": "ai catalog chatbot",
+   "top": [],
+   "rising": [],
+   "momentum": null,
+   "error": null
+  },
+  {
+   "seed": "b2b quote software",
+   "top": [],
+   "rising": [],
+   "momentum": {
+    "recent4w": 0.0,
+    "prior8w": 0.0,
+    "change_pct": null
+   },
+   "error": null
+  },
+  {
+   "seed": "quote request form",
+   "top": [
+    {
+     "query": "request for quote form",
+     "value": 100
+    }
+   ],
+   "rising": [],
+   "momentum": {
+    "recent4w": 7.2,
+    "prior8w": 4.0,
+    "change_pct": 81.2
+   },
+   "error": null
+  },
+  {
+   "seed": "b2b ecommerce chatbot",
+   "top": [],
+   "rising": [],
+   "momentum": null,
+   "error": null
+  },
+  {
+   "seed": "ai product search",
+   "top": [
+    {
+     "query": "ai news",
+     "value": 100
+    },
+    {
+     "query": "ai image search",
+     "value": 48
+    },
+    {
+     "query": "ai news today",
+     "value": 27
+    },
+    {
+     "query": "google search news",
+     "value": 27
+    },
+    {
+     "query": "google ai news",
+     "value": 27
+    },
+    {
+     "query": "events",
+     "value": 20
+    },
+    {
+     "query": "careers",
+     "value": 13
+    },
+    {
+     "query": "books",
+     "value": 12
+    }
+   ],
+   "rising": [
+    {
+     "query": "research dossier for target company",
+     "value": 29500
+    },
+    {
+     "query": "best pizza near me",
+     "value": 16400
+    },
+    {
+     "query": "which of the following tasks is a good candidate for research mode? reformatting a pdf file conducting comprehensive market analysis brainstorming product codenames redlining legal documents",
+     "value": 13550
+    },
+    {
+     "query": "if claude's response is too generic, what should you try? add more details about your audience, role, or constraints ask claude to search the web for better answers switch to a different ai model start a new conversation and ask the same question",
+     "value": 13100
+    },
+    {
+     "query": "how to bake a cake",
+     "value": 10800
+    },
+    {
+     "query": "best time to visit maldives",
+     "value": 9200
+    },
+    {
+     "query": "cheapest flights to tokyo",
+     "value": 4600
+    },
+    {
+     "query": "which claude product is best suited for navigating an unfamiliar codebase and automating development tasks? claude code claude for chrome claude in slack claude for excel",
+     "value": 4450
+    }
+   ],
+   "momentum": {
+    "recent4w": 13.5,
+    "prior8w": 12.4,
+    "change_pct": 9.1
+   },
+   "error": null
+  },
+  {
+   "seed": "catalog chatbot",
+   "top": [],
+   "rising": [],
+   "momentum": {
+    "recent4w": 1.5,
+    "prior8w": 0.0,
+    "change_pct": null
+   },
+   "error": null
+  },
+  {
+   "seed": "b2b sales chatbot",
+   "top": [],
+   "rising": [],
+   "momentum": null,
+   "error": null
+  },
+  {
+   "seed": "pdf catalog to website",
+   "top": [],
+   "rising": [],
+   "momentum": {
+    "recent4w": 0.0,
+    "prior8w": 0.0,
+    "change_pct": null
+   },
+   "error": null
+  }
+ ]
+}

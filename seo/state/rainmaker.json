@@ -1,0 +1,82 @@
+{
+  "keywords": [
+    {
+      "keyword": "ai seo for ecommerce",
+      "source": "onsite (GSC), 28 days to Nov 25: 42 impressions",
+      "kind": "short",
+      "intent": "informational",
+      "target_url": "https://rainmaker.uno/ai-seo-for-ecommerce/",
+      "status": "live",
+      "baseline_position": null,
+      "history": [],
+      "secondary": [
+        "how do ecommerce businesses use ai for seo",
+        "ai-powered seo content creation for ecommerce",
+        "ai seo strategy for ecommerce brands",
+        "how do i do ai seo for ecommerce",
+        "what is ai seo for e-commerce",
+        "ai seo for ecommerce websites"
+      ],
+      "actions": [
+        {
+          "date": "2026-11-27",
+          "what": "Draft post 2152 created (awaiting approval). Track until top 10 once live. Later: re-scope post 1939 to in-store AI so it does not compete."
+        },
+        {
+          "date": "2026-11-27",
+          "what": "Published post 2152 and posted on LinkedIn. Track position every run until top 10."
+        }
+      ]
+    }
+  ],
+  "recoveries": [],
+  "content": [
+    {
+      "date": "2026-11-27",
+      "action": "New blog (draft)",
+      "title": "AI SEO for eCommerce: How to Use AI Without Losing Rankings",
+      "url": "https://rainmaker.uno/ai-seo-for-ecommerce/",
+      "status": "live",
+      "wp_id": 2152
+    }
+  ],
+  "tasks": [
+    {
+      "date": "2026-11-27",
+      "task": "Add rainmaker.uno to the agent",
+      "page": "https://rainmaker.uno/",
+      "result": "Added: onsite data (571 impressions, 0 clicks, position 22.6) is in this report. Fixes and content start when its WordPress login is added.",
+      "status": "done"
+    },
+    {
+      "date": "2026-11-30",
+      "task": "Home page SEO audit",
+      "page": "https://rainmaker.uno/",
+      "result": "Checked 2026-11-30. The live home page (H1 \"Be discovered. Be the answer. Grow.\") is not page 181 in WordPress (that page still holds an old \"Google 1st Page Rankings\" layout), so it comes from a custom theme template that REST cannot edit. robots.txt is a physical file with \"Crawl-delay: 10\" twice (Bing obeys it and slows crawling; Google ignores it). Needs hosting/file access or wp-admin: remove both Crawl-delay lines, add the service words to the H1 (for example \"AI search and SEO growth agency\" as an eyebrow line), and add og:image.",
+      "status": "needs you",
+      "changed": "2026-11-30"
+    },
+    {
+      "date": "2026-11-27",
+      "task": "New blog: AI SEO for eCommerce",
+      "page": "https://rainmaker.uno/ai-seo-for-ecommerce/",
+      "result": "Published post 2152 after all QA gates passed; LinkedIn post live on the Rainmaker.Uno page.",
+      "status": "done"
+    },
+    {
+      "date": "2026-11-27",
+      "task": "Theme strips JSON-LD and microdata from post content, and has no og:image",
+      "page": "https://rainmaker.uno/ai-seo-for-ecommerce/",
+      "result": "FAQ schema cannot be added from post content. Fix needs a small site snippet (for example WPCode) or a theme change; also the theme title shows \"post title | RainMaker.uno\", not the Yoast SEO title.",
+      "status": "needs you"
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Bounce fix",
+      "task": "External links in blogs open in a new tab",
+      "page": "https://rainmaker.uno/blog/",
+      "status": "done",
+      "result": "187 external links across all 39 published posts now have target=_blank and rel=noopener noreferrer (post content and Elementor data, cache cleared). Live check: 0 missing."
+    }
+  ]
+}

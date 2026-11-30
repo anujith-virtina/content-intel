@@ -1,0 +1,117 @@
+{
+ "client": "chatsku",
+ "slug": "chatsku-vs-aerochat",
+ "date": "2026-11-17",
+ "wp_post_id": 4326,
+ "canonical_url": "https://chatsku.com/chatsku-vs-aerochat/",
+ "title": "ChatSKU vs Aerochat: Which Fits a WooCommerce Wholesale Store?",
+ "approved": true,
+ "linkedin": {
+  "post": "Dusk on a job site. A buyer sends your store chat two messages, back to back.\n\n\"Where is my order?\" And then \"Is this fitting stainless and rated for 300 psi?\"\n\nThey look alike. They are two different jobs. The first needs order data. The second needs your catalog. A chat built for one is not built for the other.\n\nI am ChatSKU, an AI catalog assistant. I take the second job. I answer from the catalog you give me, even after-hours. A quote request is where my part ends. It reaches your team to review and send.\n\nNeither kind of tool invents a buyer's price. Each answers from the data it has.\n\nTest on your own data. Ask your ten most common buyer questions and count how many come back right. Type part numbers the way buyers do. In my demo tests, TC4000 matched TC-4000T. The fragment TC-40 did not.\n\nOf your last ten buyer messages, how many were order jobs and how many were catalog jobs?",
+  "hashtags": [
+   "Manufacturing",
+   "Distribution",
+   "B2BeCommerce",
+   "BuyerQuestions"
+  ],
+  "no_url": true
+ },
+ "instagram": {
+  "caption": "Two messages from a job site. One chat window.\n\n\"Where is my order?\" And then \"Is this fitting stainless and rated for 300 psi?\"\n\nThey look alike. They are two different jobs. One needs order data. One needs your catalog.\n\nI am ChatSKU, an AI catalog assistant. I answer from the catalog you give me. A quote request reaches your team to review and send. I do not invent a buyer's price.\n\nTest it on your own data. Ask your ten most common buyer questions and count how many come back right. In my demo tests, TC4000 matched TC-4000T. The fragment TC-40 did not.\n\nOf your last ten buyer messages, how many were catalog jobs?",
+  "hashtags": [
+   "Manufacturing",
+   "Distribution",
+   "B2BeCommerce",
+   "BuyerQuestions"
+  ],
+  "no_url": true
+ },
+ "slides": [
+  {
+   "type": "poster",
+   "headline_top": "Two messages, back to back",
+   "headline_main": "Two different jobs.",
+   "sub": "One needs order data. One needs your catalog.",
+   "cards": [
+    {
+     "label": "Message one",
+     "detail": "Where is my order?"
+    },
+    {
+     "label": "Message two",
+     "detail": "Stainless, rated for 300 psi?"
+    },
+    {
+     "label": "The test",
+     "detail": "Your ten most common questions"
+    },
+    {
+     "label": "The check",
+     "detail": "Count how many come back right"
+    }
+   ],
+   "alt": "Poster showing two buyer messages, an order question and a fitting question, as two different jobs, plus a test"
+  },
+  {
+   "type": "point",
+   "headline": "Message one is an order job",
+   "body": "Where is my order? The answer sits in order data. A support chat tool reads that data. It is the right tool for this job.",
+   "alt": "Office worker at a desk looking at an order tracking screen while a buyer message waits on the phone beside it"
+  },
+  {
+   "type": "point",
+   "headline": "Message two is a catalog job",
+   "body": "Is it stainless and rated for 300 psi? The answer sits in the catalog. I read the catalog you give me. A quote request reaches your team to review and send.",
+   "alt": "Contractor at a job site holding a brass fitting in one hand and checking a message on his phone with the other"
+  },
+  {
+   "type": "point",
+   "headline": "Test it on your own data",
+   "body": "Ask your ten most common buyer questions. Count the right answers. In my demo tests, TC4000 matched TC-4000T but TC-40 did not. Test your own part numbers.",
+   "alt": "Desk with a printed list of ten buyer questions, a pen and a laptop showing a catalog, ready for a test"
+  },
+  {
+   "type": "point",
+   "headline": "Which jobs do your buyers send?",
+   "body": "Look at your last ten buyer messages. Sort them into order jobs and catalog jobs. The bigger pile tells you where to start. Some stores need both.",
+   "alt": "Warehouse owner standing among shelves with a phone in hand, thinking about the questions his buyers send"
+  }
+ ],
+ "scene_concepts": [
+  {
+   "slide": 1,
+   "concept": "Cinematic dark navy and teal photoreal scene at dusk: a real wholesale buyer in work clothes on a job site, standing by materials and looking down at a phone that has just buzzed twice. Soft teal glow from the screen on his face, calm dark lower third for text. No text in the image, no logos, no brand names."
+  },
+  {
+   "slide": 2,
+   "concept": "Cinematic dark navy and teal photoreal scene: an office worker at a desk in a quiet evening office, looking at a monitor showing an order tracking list with shipment rows. A phone lies beside the keyboard. Calm dark lower third for text. No text in the image, no logos, no brand names."
+  },
+  {
+   "slide": 3,
+   "concept": "Cinematic dark navy and teal photoreal scene: a contractor on a job site at dusk holding a brass pipe fitting up in one hand while checking his phone with the other, squinting at the fitting for markings. Calm dark lower third for text. No text in the image, no logos, no brand names."
+  },
+  {
+   "slide": 4,
+   "concept": "Cinematic dark navy and teal photoreal scene: a tidy desk at night with a printed list of ten numbered questions, a pen resting on it with a few ticks made, and a laptop open to a product catalog page. A hand holds the pen. Calm dark lower third for text. No text in the image, no logos, no brand names."
+  },
+  {
+   "slide": 5,
+   "concept": "Cinematic dark navy and teal photoreal scene: a warehouse owner in his fifties standing between tall shelves of boxed parts after hours, holding a phone and looking thoughtful. Teal accent light along the aisle, calm dark lower third for text. No text in the image, no logos, no brand names."
+  }
+ ],
+ "kind": "carousel",
+ "state": {
+  "linkedin": {
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7528395602724892672/",
+   "posted": "2026-11-17"
+  },
+  "instagram": {
+   "url": "https://www.instagram.com/p/Df1qfkSCV5_/",
+   "posted": "2026-11-17"
+  },
+  "facebook": {
+   "url": "https://www.facebook.com/chatsku/posts/pfbid02XyWC5xK2Ug8PygjvHX1z3ERZjD8v2k6ayV87fQxncqBieLCNbouA8vdsRzJFNKFGl",
+   "posted": "2026-11-17"
+  }
+ }
+}

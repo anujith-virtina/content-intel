@@ -1,0 +1,96 @@
+{
+  "client": "chatsku",
+  "slug": "why-b2b-customers-still-call",
+  "date": "2026-11-27",
+  "wp_post_id": 4515,
+  "canonical_url": "https://chatsku.com/why-b2b-customers-still-call/",
+  "title": "Why do your B2B customers still call instead of ordering online?",
+  "approved": true,
+  "concept": "Per-channel styles that differ from the 11-24 pack (IG quote-card carousel / LinkedIn single editorial photo / FB poll image): LinkedIn = 4-slide document carousel (photo cover + KEEP / MOVE / FIX cards); Instagram = single square photo poster with a bold headline and one verified Sana stat line; Facebook = single text-free 4:5 photo with a community question about which calls you get most.",
+  "linkedin": {
+    "format": "4-slide document carousel, 1080x1080",
+    "post": "Your phone is the cheapest survey you own. Most teams never read it.\n\nWhen a buyer calls, something usually went unanswered on the site. A price that looked wrong. A stock level nobody trusted. A spec that was not in a field.\n\nIn a 2024 survey of 1,000 professional buyers, reported by Digital Commerce 360, 31% named inaccurate delivery times as a reason not to order online. 29% named pricing. 28% named stock levels, and 28% named missing product information. Sana, a B2B software vendor, ran it, so read it as one vendor's view.\n\nNot every call is a failure. Gartner found 69% of buyers prefer to validate AI-generated insights with a rep. Those calls are worth keeping.\n\nThe article sorts every call three ways. Keep it with a person. Move it online. Or fix the data behind it. Two weeks of your own call log is enough to start.\n\nWhich pile would your last ten calls land in?\n\nhttps://chatsku.com/why-b2b-customers-still-call/",
+    "hashtags": [
+      "Manufacturing",
+      "Distribution",
+      "B2BeCommerce",
+      "SalesOps"
+    ],
+    "alt": "Four-slide carousel: a sales rep on the phone, then cards for calls to keep, calls to move online and data to fix"
+  },
+  "linkedin_slides": [
+    {
+      "type": "cover",
+      "headline": "Why buyers still pick up the phone",
+      "sub": "Sort your calls into keep, move or fix",
+      "alt": "Inside sales rep at a distributor desk holds a phone to her ear, catalog open on a second monitor, looking puzzled"
+    },
+    {
+      "type": "card",
+      "tag": "KEEP",
+      "title": "Calls that need a person",
+      "body": "Confirmations, new accounts and custom jobs. The buyer wants judgment or a relationship. Protect these calls.",
+      "alt": "Card titled KEEP: calls that need a person, such as confirmations, new accounts and custom jobs"
+    },
+    {
+      "type": "card",
+      "tag": "MOVE",
+      "title": "Answers already in your data",
+      "body": "Price for that account, fit, and the start of a quote. If the answer exists in your data, it belongs online.",
+      "alt": "Card titled MOVE: answers already in your data, such as account price, fit and starting a quote"
+    },
+    {
+      "type": "card",
+      "tag": "FIX",
+      "title": "Missing or wrong data",
+      "body": "Stock, ship dates, long order entry. Whoever picks up, the cause stays until you fix the source.",
+      "alt": "Card titled FIX: missing or wrong data such as stock, ship dates and long order entry"
+    }
+  ],
+  "instagram": {
+    "format": "single 1080x1080 photo poster",
+    "headline": "Why buyers still phone you",
+    "stat": "31% name inaccurate delivery times. Source: Sana survey, 2024",
+    "caption": "Your buyer didn't call to chat. The site couldn't settle one answer.\n\nPrice. Stock. Ship date. Fit. When the page can't confirm it, a person gets the call.\n\nSort your calls into keep, move or fix. I can take the move pile, because those answers already live in your catalog.\n\nWhich question did you answer by phone today?\n\nRead the full article:\nhttps://chatsku.com/why-b2b-customers-still-call/",
+    "hashtags": [
+      "Manufacturing",
+      "Distribution",
+      "B2BeCommerce",
+      "Wholesale",
+      "SalesOps"
+    ],
+    "alt": "Order desk clerk at a wholesale distributor holds a phone and frowns at an inventory screen, with the headline Why buyers still phone you"
+  },
+  "facebook": {
+    "format": "single 1080x1350 (4:5) text-free photo",
+    "post": "If you sell wholesale, you know the phone rings all day.\n\nSome of those calls are a buyer who wants to hear a person confirm something. Those are good calls. Others are the same question again and again, because the website couldn't settle it.\n\nI wrote up a simple way to sort them. Keep the calls that need a person. Move the ones whose answers are already in your catalog. Fix the ones where the data or the order form is wrong.\n\nSo what calls do you get most? Price for a specific customer? Stock and ship date? Does it fit? Someone reading out a long order?\n\nTell me in the comments. I'm curious which one wins.\n\nhttps://chatsku.com/why-b2b-customers-still-call/",
+    "hashtags": [
+      "B2BeCommerce",
+      "Distribution",
+      "Wholesale"
+    ],
+    "alt": "Two coworkers at a wholesale supplier's office, one on the phone and one checking a printed order against a screen, both mid-conversation"
+  },
+  "image_prompts": {
+    "linkedin_cover": "Realistic documentary photo, 1:1 square. An inside sales rep at a plumbing and HVAC parts distributor, a woman in her 30s in a casual company polo, sits at her desk with a desk phone receiver at her ear and a puzzled, slightly raised-eyebrow expression. A product catalog page is open on her second monitor. On a yellow notepad beside her keyboard, handwritten in blue pen: \"Box of 25 or 50? Contract price?\". Natural window light from the left, shallow depth of field, real office clutter. Keep the lower third of the frame calm and uncluttered (desk surface and soft shadow only) so headline text can be added later. Single frame, no collage.",
+    "instagram_poster": "Realistic documentary photo, 1:1 square. An order desk clerk at a wholesale distributor, a man in his 40s with a short beard and a work shirt, holds a phone to his ear with one hand and frowns at an inventory screen. The monitor shows a table with the column headers \"SKU\", \"On hand\" and \"Ship date\", with one row highlighted. A mug and a stack of printed order sheets sit beside him. Soft natural daylight from a window, candid mid-call moment, clear tired-but-focused expression. Subject in the upper two thirds of the frame, lower third calm desk surface and soft blur for a headline and stat line. Single frame.",
+    "facebook_photo": "Realistic documentary photo, 4:5 vertical. Two coworkers at a small manufacturer's front office. A woman in her 50s, an account manager, stands leaning on a counter holding a cordless phone and laughing mid-call. Her colleague, a younger man in a fleece vest, sits beside her at a desk checking a long printed purchase order against a laptop. A paper sticky note on the laptop reads \"Is this in stock in Dallas?\". Warm natural light from a side window, relaxed and friendly faces, real office details. No overlay, no added graphics, no captions. Single frame."
+  },
+  "state": {
+    "linkedin": {
+      "posted": true,
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531946662085361664/",
+      "at": "2026-11-27"
+    },
+    "instagram": {
+      "posted": true,
+      "url": "https://www.instagram.com/p/DgO5qDHI2ae/",
+      "at": "2026-11-27"
+    },
+    "facebook": {
+      "posted": true,
+      "url": "https://www.facebook.com/chatsku/posts/pfbid02K7w2LiuicToGNiTtB2KzLGpSQX4LqVqpTj2jmbRLhadXuhAtKEsj4S3457AVfbxzl",
+      "at": "2026-11-27"
+    }
+  }
+}

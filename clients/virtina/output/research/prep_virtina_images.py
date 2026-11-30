@@ -1,4 +1,4 @@
-"""Prepare Virtina blog images: bodies 1340x704 (correct crop for any source ratio, never pads), featured with the logo pill.
+"""Prepare Virtina blog images: bodies cropped to 860:452 at native resolution (no resize) (correct crop for any source ratio, never pads), featured with the logo pill.
 Usage: python prep_virtina_images.py <folder> [body1-raw.png body2-raw.png body3-raw.png featured-raw.png names]"""
 import sys, os
 from PIL import Image, ImageDraw, ImageFilter
@@ -7,13 +7,15 @@ folder = sys.argv[1]
 src = {'body1': 'body1-raw.png', 'body2': sys.argv[2] if len(sys.argv) > 2 else 'body2-raw.png', 'body3': 'body3-raw.png', 'featured': 'featured-raw.png'}
 for slot in ('body1', 'body2', 'body3'):
     im = Image.open(os.path.join(folder, src[slot])).convert('RGB'); w, h = im.size
-    ratio = 1340 / 704
+    ratio = 860 / 452
     if w / h > ratio:  # too wide: trim sides
         nw = round(h * ratio); l = (w - nw) // 2; im = im.crop((l, 0, l + nw, h))
     else:              # too tall: trim top and bottom
         nh = round(w / ratio); t = (h - nh) // 2; im = im.crop((0, t, w, t + nh))
     assert im.size[0] >= 1340 or True
-    im.resize((1340, 704), Image.LANCZOS).save(os.path.join(folder, 'final_%s.jpg' % slot), quality=93, subsampling=0)
+    # crop only, never resize: native pixels stay untouched (reference page serves 1720x904 for an 860x452 slot)
+    print(slot, 'final size', im.size, 'density vs 860 slot: %.2fx' % (im.size[0]/860))
+    im.save(os.path.join(folder, 'final_%s.jpg' % slot), quality=95, subsampling=0, optimize=True)
 im = Image.open(os.path.join(folder, src['featured'])).convert('RGB'); w, h = im.size
 th = round(w / 2.617)
 if th <= h:

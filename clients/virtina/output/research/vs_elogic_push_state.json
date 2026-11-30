@@ -1,0 +1,26 @@
+{
+ "media": {
+  "featured": {
+   "id": 44250,
+   "url": "https://virtina.com/wp-content/uploads/2026/11/virtina-elogic-commerce-or-virtina-featured.jpg"
+  },
+  "body1": {
+   "id": 44251,
+   "url": "https://virtina.com/wp-content/uploads/2026/11/virtina-elogic-commerce-or-virtina-body1.jpg"
+  },
+  "body2": {
+   "id": 44252,
+   "url": "https://virtina.com/wp-content/uploads/2026/11/virtina-elogic-commerce-or-virtina-body2.jpg"
+  },
+  "body3": {
+   "id": 44253,
+   "url": "https://virtina.com/wp-content/uploads/2026/11/virtina-elogic-commerce-or-virtina-body3.jpg"
+  }
+ },
+ "post_id": 44254,
+ "status": "draft",
+ "slug": "elogic-commerce-or-virtina",
+ "link": "https://virtina.com/?p=44254",
+ "yoast_title_persisted": true,
+ "yoast_desc_persisted": true
+}

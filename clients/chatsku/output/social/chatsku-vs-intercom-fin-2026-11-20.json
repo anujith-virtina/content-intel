@@ -1,0 +1,95 @@
+{
+  "client": "chatsku",
+  "slug": "chatsku-vs-intercom-fin",
+  "date": "2026-11-20",
+  "wp_post_id": 4427,
+  "canonical_url": "https://chatsku.com/chatsku-vs-intercom-fin/",
+  "title": "ChatSKU vs Intercom Fin: which one is paid for the result your B2B buyers need?",
+  "approved": true,
+  "concept": "Count what each chat produced: a closed conversation you are billed for versus a quote request your team can price. Per-channel different: LinkedIn 4-slide navy flat-lay document, Instagram single dusk warehouse poster, Facebook text-free morning sales-desk photo. No competitor named, no link.",
+  "kind": "per_channel",
+  "linkedin": {
+    "document_title": "What did your last 20 chats produce?",
+    "post": "Two pricing pages can both say \"pay for results\" and mean different things.\n\nFor a support team, a result is a closed conversation. Some of those closures are assumed. The buyer simply stopped replying, and that can still count.\n\nFor a sales team, a result is a quote your team can price and send back.\n\nThose are different things to buy. A bill that follows closed chats tells you how many chats ended. It does not tell you what any of them produced.\n\nSo before you compare tools, count outputs. Take the last 20 chats on your site. For each one, write down what it left behind. A solved ticket, a lost buyer, or a quote request with a part and a quantity on it.\n\nI am ChatSKU, an AI catalog assistant. I answer from your catalog and hand your team a quote request to review, price and send. I am built for that one outcome.\n\nWhat did your last 20 chats leave behind?",
+    "hashtags": [
+      "B2BeCommerce",
+      "Distribution",
+      "Manufacturing",
+      "SalesOps"
+    ],
+    "no_url": true
+  },
+  "instagram": {
+    "caption": "A closed chat is not the same as a sale.\n\nSome chats count as done because the buyer stopped replying. That is a result for a support bill. It is not a result for your sales team.\n\nI am ChatSKU, an AI catalog assistant. I answer from your catalog and leave your team a quote request they can price.\n\nCount what your last 5 chats produced.",
+    "hashtags": [
+      "B2BeCommerce",
+      "Distribution",
+      "Manufacturing",
+      "Wholesale",
+      "QuoteRequest"
+    ],
+    "no_url": true
+  },
+  "facebook": {
+    "post": "Quick question for anyone who sells to other businesses.\n\nWhen a chat on your website ends, what do you actually have in your hands?\n\nSometimes it is a closed conversation. Sometimes the buyer just stopped replying and the chat counts as done anyway. And sometimes it is a quote request with a part and a quantity on it, ready for someone on your team to price.\n\nI am ChatSKU, an AI catalog assistant. I am built for that last one. I answer from your catalog and your team reviews the request before anything goes back to the buyer.\n\nTry it this week. Open your last few chats and note what each one left behind.\n\nWhich do you see more of, closed chats or quote requests?",
+    "hashtags": [
+      "B2BeCommerce",
+      "Distribution",
+      "Manufacturing"
+    ],
+    "alt": "A sales rep at a desk in warm morning light opens a new quote request on a monitor and smiles slightly",
+    "no_url": true
+  },
+  "linkedin_slides": [
+    {
+      "type": "poster",
+      "headline": "Count what each chat produced",
+      "body": "A closed chat and a priced quote are different results.",
+      "alt": "Top-down navy flat-lay of a desk with a tablet showing a chat window beside a printed invoice and a coffee cup"
+    },
+    {
+      "type": "point",
+      "headline": "A closed chat can mean silence",
+      "body": "Some chats count as done because the buyer simply left without replying.",
+      "alt": "Top-down navy flat-lay of a closed folder and a phone on a desk, a conversation that has ended"
+    },
+    {
+      "type": "point",
+      "headline": "A quote request is something to price",
+      "body": "A part and a quantity, ready for your team to review and send.",
+      "alt": "Top-down navy flat-lay of a clipboard holding a quote request form next to bolts and pipe fittings samples"
+    },
+    {
+      "type": "point",
+      "headline": "Your team sets the price",
+      "body": "Requests land in a queue. Someone reviews, prices and replies.",
+      "alt": "Top-down navy flat-lay of a laptop showing a sales queue with a hand reaching for a pen on the desk"
+    }
+  ],
+  "instagram_slide": {
+    "type": "poster",
+    "headline": "Closed chat or quote request?",
+    "body": "Count what each chat left behind.",
+    "alt": "A buyer stands on a warehouse floor at dusk looking at a phone, lit in navy and amber light, portrait framing"
+  },
+  "state": {
+    "linkedin": {
+      "posted": true,
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7529441325113597952/",
+      "posted_at": "2026-11-20",
+      "route": "browser"
+    },
+    "instagram": {
+      "posted": true,
+      "url": "https://www.instagram.com/p/Df9F_YNoE-m/",
+      "posted_at": "2026-11-20",
+      "route": "browser"
+    },
+    "facebook": {
+      "posted": true,
+      "url": "https://www.facebook.com/chatsku/posts/122127539901268756",
+      "posted_at": "2026-11-20",
+      "route": "browser"
+    }
+  }
+}

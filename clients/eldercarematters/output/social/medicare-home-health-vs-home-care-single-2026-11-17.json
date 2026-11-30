@@ -1,0 +1,23 @@
+{
+ "client": "eldercarematters",
+ "slug": "medicare-home-health-vs-home-care-single",
+ "date": "2026-11-17",
+ "wp_post_id": 284596,
+ "canonical_url": "https://eldercarematters.com/medicare-home-health-vs-home-care/",
+ "title": "Does Medicare Cover Home Health Care?",
+ "approved": true,
+ "slides": [
+  {
+   "headline": "Two kinds of help. One confusing name.",
+   "body": "Home health is not the same as home care. Know which one you are asking about.",
+   "alt": "A daughter holds her elderly mother's hand at a kitchen table beside a phone and a cup of tea"
+  }
+ ],
+ "kind": "single",
+ "facebook": {
+  "post": "It is late. You are holding a phone in one hand and your mother's hand in the other. (full caption posted 2026-11-18, see Facebook)"
+ },
+ "state": {
+  "deleted": "2026-11-18, replaced by the v2 pack"
+ }
+}

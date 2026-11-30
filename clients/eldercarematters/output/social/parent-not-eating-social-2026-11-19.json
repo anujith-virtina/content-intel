@@ -1,0 +1,68 @@
+{
+ "client": "eldercarematters",
+ "slug": "parent-not-eating-social",
+ "date": "2026-11-19",
+ "wp_post_id": 284721,
+ "canonical_url": "https://eldercarematters.com/parent-not-eating-much/",
+ "title": "My Parent Is Not Eating Much: When to Worry and Who to Call",
+ "approved": true,
+ "kind": "per-channel",
+ "concept": "Instagram: 4-slide maroon-band carousel, notice -> write it down -> call. Facebook: one 4:5 documentary photo with no text, conversational copy about meals and company, plus a community question.",
+ "instagram": {
+  "kind": "carousel",
+  "caption": "Half a sandwich at lunch. Tea instead of dinner. It is easy to miss.\n\nMedlinePlus gives one common rule of thumb: tell the doctor about a loss of about 10 pounds, or 5% of body weight, in 6 to 12 months without a known reason.\n\nThe doctor may want to hear sooner. You do not need to wait for a number.\n\nA simple habit helps. Keep a week of notes on meals, drinks and any new medicines. Bring them to the appointment.\n\nHas your family noticed a change like this?\n\nhttps://eldercarematters.com/parent-not-eating-much/",
+  "hashtags": [
+   "ElderCare",
+   "FamilyCaregivers",
+   "AgingParents",
+   "SeniorNutrition",
+   "Caregiving"
+  ]
+ },
+ "facebook": {
+  "kind": "single",
+  "post": "Sometimes the problem is not the food. It is eating alone.\n\nLoneliness can lower an older person's interest in eating. Trouble shopping or cooking can play a part too.\n\nHelp often exists close to home. Older Americans Act programs offer group meals and home-delivered meals for people 60 and over. To find what runs near your parent, call the Eldercare Locator at 1-800-677-1116.\n\nOur new guide covers what to notice, what to write down for the doctor, and who to call first.\n\nWhat got your parent eating again? A neighbor, a lunch club, a standing Sunday dinner?\n\nhttps://eldercarematters.com/parent-not-eating-much/",
+  "hashtags": [
+   "ElderCare",
+   "FamilyCaregivers",
+   "AgingParents",
+   "MealsOnWheels"
+  ],
+  "alt": "An adult grandson and his grandmother laugh together as they cook soup side by side in a bright kitchen"
+ },
+ "slides": [
+  {
+   "headline": "Is your parent eating less?",
+   "body": "What to notice, and who to call.",
+   "alt": "An adult daughter rests her hand on her elderly father's arm as he looks down at a full plate he has barely touched"
+  },
+  {
+   "headline": "Notice",
+   "body": "Skipped meals, an empty fridge, clothes that fit loosely.",
+   "alt": "An adult son looks into a nearly empty refrigerator and glances back at his elderly mother in a loose cardigan"
+  },
+  {
+   "headline": "Write it down",
+   "body": "Meals, drinks, weight changes and any new medicines.",
+   "alt": "A woman writes notes in a small notebook at the kitchen table while her elderly mother talks"
+  },
+  {
+   "headline": "Call",
+   "body": "Start with their doctor. Then ask about meal programs nearby.",
+   "alt": "An adult son makes a phone call by a window, holding a small notebook"
+  }
+ ],
+ "state": {
+  "instagram": {
+   "url": "https://www.instagram.com/eldercarematters/p/Df7A5rqJVHJ/",
+   "posted": "2026-11-19 5:20 PM IST",
+   "kind": "4-slide carousel"
+  },
+  "facebook": {
+   "url": "https://www.facebook.com/eldercarematters/posts/pfbid0XDiHvNqmK1xDmwkvP2xepy9MjfHTMT3Wc3QP8ZpNN9qiZESikAVxkngmzEMmB1DJl",
+   "posted": "2026-11-19 5:22 PM IST",
+   "kind": "single 4:5 photo"
+  },
+  "via": "Meta Business Suite, separate posts per channel"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "folder": "C:\\content-intel\\clients\\virtina\\output\\images-checkout-not-working",
+ "slug": "woocommerce-checkout-not-working-fix",
+ "featured_ratio": 2.617,
+ "logo": false,
+ "alts": {
+  "featured": "Split-panel photo of a store owner facing a failed checkout banner beside the same owner smiling at an order confirmed screen",
+  "body1": "Split-panel photo of a developer with an error and active plugins beside the same laptop with plugins off and checkout working",
+  "body2": "Split-panel photo of a shop owner facing a payment declined screen beside a payment gateway settings screen showing connected",
+  "body3": "Split-panel photo of an overwhelmed store owner with a task list beside an expert developer pointing at the owner's laptop"
+ },
+ "slots": {
+  "body1": "Is a plugin or theme conflict the cause?",
+  "body2": "Is the payment gateway misconfigured?",
+  "body3": "When should you call an expert?"
+ },
+ "body_ratio": [
+  860,
+  452
+ ]
+}

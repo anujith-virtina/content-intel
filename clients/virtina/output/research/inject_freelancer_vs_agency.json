@@ -1,0 +1,21 @@
+{
+ "folder": "C:\\content-intel\\clients\\virtina\\output\\images-freelancer-vs-agency",
+ "slug": "freelancer-vs-agency-woocommerce",
+ "featured_ratio": 2.617,
+ "logo": true,
+ "alts": {
+  "featured": "Split-panel photo of one freelancer alone at a laptop beside a full team of four colleagues gathered around a large monitor",
+  "body1": "Split-panel photo of one stretched developer juggling code, design and email beside three specialists at separate desks on code, design and testing",
+  "body2": "Split-panel photo of a store owner reading an hourly timesheet beside a clock and the same owner reading a project scope checklist",
+  "body3": "Split-panel photo of a store owner facing a red error alert with the developer away beside a colleague taking over the fix"
+ },
+ "slots": {
+  "body1": "What is the real difference between a freelancer and an agency for WooCommerce?",
+  "body2": "How do freelancer and agency costs really compare?",
+  "body3": "What happens when something breaks or your developer is unavailable?"
+ },
+ "body_ratio": [
+  860,
+  452
+ ]
+}

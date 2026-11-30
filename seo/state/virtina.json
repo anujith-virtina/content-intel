@@ -1,0 +1,155 @@
+{
+  "keywords": [
+    {
+      "keyword": "hire shopify developer",
+      "source": "onsite (GSC), 28 days to Nov 25",
+      "kind": "short",
+      "intent": "commercial",
+      "target_url": "https://virtina.com/hire-the-best-shopify-developers/",
+      "status": "tracking",
+      "baseline_position": null,
+      "history": [],
+      "actions": [
+        {
+          "date": "2026-11-27",
+          "what": "19 clicks (new), 1.2K impressions. Baseline recorded. Next: read rank position, check the SERP, write an on-page fix for approval."
+        }
+      ]
+    },
+    {
+      "keyword": "magento 2 migration services",
+      "source": "onsite (GSC), 28 days to Nov 25",
+      "kind": "long",
+      "intent": "commercial",
+      "target_url": "https://virtina.com/magento-migration-services/",
+      "status": "tracking",
+      "baseline_position": null,
+      "history": [],
+      "actions": [
+        {
+          "date": "2026-11-27",
+          "what": "10 clicks (new), 127 impressions; page clicks up from 1 to 65. Baseline recorded. Next: read rank position, check the SERP, write an on-page fix for approval."
+        }
+      ]
+    },
+    {
+      "keyword": "high risk payment processors",
+      "source": "onsite (GSC), 28 days to Nov 25",
+      "kind": "short",
+      "intent": "commercial",
+      "target_url": "https://virtina.com/high-risk-payment-processing-ecommerce-businesses/",
+      "status": "tracking",
+      "baseline_position": null,
+      "history": [],
+      "actions": [
+        {
+          "date": "2026-11-27",
+          "what": "10 clicks (+400%), 894 impressions. Baseline recorded. Next: read rank position, check the SERP, write an on-page fix for approval."
+        }
+      ]
+    }
+  ],
+  "recoveries": [
+    {
+      "keyword": "gun store ecommerce platforms",
+      "page": "https://virtina.com/gun-store-ecommerce-platforms-comparison/",
+      "detected": "2026-11-27",
+      "from_position": 10.7,
+      "to_position": null,
+      "cause": "Clicks down 71% while impressions rose 50%: the listing is shown but not chosen. Likely the Nov 10-24 Google core update (dates match).",
+      "fix": "Title and meta rewritten 2026-11-27 (done). Next: add alternatives section.",
+      "status": "fixing",
+      "history": [
+        {
+          "date": "2026-11-27",
+          "position": 10.2
+        }
+      ]
+    },
+    {
+      "keyword": "ecommerce ada compliance",
+      "page": "https://virtina.com/ecommerce-ada-compliance/",
+      "detected": "2026-11-27",
+      "from_position": 7.3,
+      "to_position": null,
+      "cause": "Position 7.3 to 17.2; the audit service page dropped too, so not cannibalisation. Matches the Nov 10-24 core update.",
+      "fix": "Evidence refresh queued for next run.",
+      "status": "open",
+      "history": [
+        {
+          "date": "2026-11-27",
+          "position": 17.2
+        }
+      ]
+    },
+    {
+      "keyword": "best shop website / online shopping sites (5 lost queries)",
+      "page": "https://virtina.com/best-ecommerce-websites/",
+      "detected": "2026-11-27",
+      "from_position": 1.0,
+      "to_position": null,
+      "cause": "Consumer queries that ranked 1-9 dropped out between Nov 4 and 17. Likely the Nov 10-24 Google core update (dates match).",
+      "fix": "Low business value for an agency. Do not chase. Protect the page's main queries only.",
+      "status": "open",
+      "history": []
+    }
+  ],
+  "content": [],
+  "tasks": [
+    {
+      "date": "2026-11-27",
+      "task": "Fix low CTR: rewrite SEO title and meta",
+      "page": "https://virtina.com/gun-store-ecommerce-platforms-comparison/",
+      "result": "Position steady at 10.2, but CTR fell to 0.07% because new impressions are \"firearms ecommerce\" and platform-alternative searches. New title \"Firearms & Gun Store eCommerce Platforms 2026 | Virtina\" and a meta naming BigCommerce, WooCommerce, Magento, Gearfire and FFL. Live and verified. Old values backed up.",
+      "status": "done"
+    },
+    {
+      "date": "2026-11-27",
+      "task": "Add a section on 2A Commerce, RocketFFL and TheGunZone alternatives",
+      "page": "https://virtina.com/gun-store-ecommerce-platforms-comparison/",
+      "result": "\"2a commerce alternatives\" (234 impr.), \"rocketffl alternatives\" and \"thegunzone.com alternatives\" are new searches the page does not cover. Needs researched, sourced facts first (master manual). Queued for the next run. Progress 30 Nov: researched and drafted (clients/virtina/output/drafts/gun-store-alternatives-section-2026-11-30.md). The post is a Thrive page, so the section goes in through the Thrive editor next.",
+      "status": "in progress"
+    },
+    {
+      "date": "2026-11-27",
+      "task": "Diagnose ADA post drop",
+      "page": "https://virtina.com/ecommerce-ada-compliance/",
+      "result": "Position fell from 7.3 to 17.2. Not cannibalised: the ADA audit service page fell too (17.1 to 67.0). Page is indexed and canonical is fine. Both drops match the Nov 10-24 core update.",
+      "status": "done"
+    },
+    {
+      "date": "2026-11-27",
+      "task": "Refresh ADA post with current evidence",
+      "page": "https://virtina.com/ecommerce-ada-compliance/",
+      "result": "Needs a sourced refresh: 2026 lawsuit numbers, DOJ rule dates, platform-specific sections (BigCommerce, Magento and Shopify searches are rising). Queued for the next run. Progress 30 Nov: researched and drafted (clients/virtina/output/drafts/ecommerce-ada-refresh-2026-11-30.md): new 2025 lawsuit numbers, DOJ rule now April 2027/2028, new platform section. Waiting on 2 choices from you: reviewer name (or none) and reply time in the CTA.",
+      "status": "in progress"
+    },
+    {
+      "date": "2026-11-27",
+      "task": "Hyva guide: SEO title and meta",
+      "page": "https://virtina.com/magento-2-hyva-theme-guide/",
+      "result": "Position 12.5. New title and 154-character meta, live and checked.",
+      "status": "done"
+    },
+    {
+      "date": "2026-11-30",
+      "task": "Link the Hyva guide to the Hyva development service page",
+      "page": "https://virtina.com/magento-hyva-theme-development/",
+      "result": "Added a link from the Hyva guide (post 36652) to the Hyva development service page, anchor \"Hyva Theme development services\", in Thrive content and post_content. Checked live. Backup in seo/backups/2026-11-30/.",
+      "status": "done",
+      "changed": "2026-11-30"
+    },
+    {
+      "date": "2026-11-30",
+      "monitor": false,
+      "impact_of": "virtina:2026-11-20:new-blog-elogic-commerce-or-virtina-post-44254-",
+      "type": "New blog",
+      "task": "Impact +7d: New blog: eLogic Commerce or Virtina (post 44254)",
+      "page": "https://virtina.com/elogic-commerce-or-virtina/",
+      "status": "in progress",
+      "result": "Showing in Google (position 16.5), no clicks yet. First 7 days: 0 clicks, 8 impressions, position 16.5",
+      "pos_before": "",
+      "pos_after": 16.5
+    }
+  ]
+}

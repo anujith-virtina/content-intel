@@ -103,7 +103,7 @@ For standard explanatory articles (most "how to / why / what" topics), use this 
 4. Summary block (Template A)
 5. Introduction block (Template B)
 6. Table of Contents (Template C with H3 heading) — use `clients/virtina/reference/toc-working-template.html` as the exact source. **NEVER use Thrive Architect `thrv-styled_list` class-based markup** — it depends on Thrive CSS that is not always loaded and breaks arrow rendering. The inline SVG approach in toc-working-template.html is the only approved pattern.
-7. Body sections — H2 with id (Template D), paragraphs (Template E), bullet lists (Template F), section images at 670×352 (Template G)
+7. Body sections — H2 with id (Template D), paragraphs (Template E), bullet lists (Template F), section images at 860×452 (Template G)
 8. People Also Ask block (Template H)
 9. Conclusion block (Template I)
 10. FAQ accordion (Template J)
@@ -132,9 +132,9 @@ Openverse usage: use `source=stocksnap` filter and short 3-4 word queries matchi
 - Strategy / planning: `business meeting whiteboard`, `team strategy planning office`
 
 ### Required count and dimensions
-- 1 featured image displayed at 1309×500 px (same 2.618:1 ratio). Upload the file at about 1895×724 or larger, never smaller than 1309×500
-- 2–3 body images displayed at 670×352 px each (up to 5 for pillar guides over 2500 words). Upload the file at 1340×704 (2x retina) with width=670 height=352 set in the HTML
-- Image quality is never traded for file size: JPEG quality 90 or higher, 4:4:4 subsampling, source at least as large as the uploaded file (no upscaling). Typical result is 250–450 KB. Keep under 600 KB; resize down before lowering quality. Visually check at 100% before upload. Photos must be realistic scenes of a person in the section's exact situation (see feedback in memory)
+- 1 featured image displayed at 1340×512 px (2.617:1, as on the reference page). Upload the native crop at 2.617:1, at least 1895 px wide (about 2000 px from ChatGPT), never resized or upscaled
+- 2–3 body images displayed at 860×452 px each (up to 5 for pillar guides over 2500 words). Upload the file at the native crop of about 1720×904 (about 2x; never upscale, never resize, crop only to the 860:452 ratio) with width=860 height=452 set in the HTML
+- Image quality is never traded for file size: JPEG quality 90 or higher, 4:4:4 subsampling, source at least as large as the uploaded file (no upscaling). File size is not a target: never resize or recompress to hit a size, clarity comes first. Visually check at 100% before upload. Photos must be realistic scenes of a person in the section's exact situation (see feedback in memory)
 - All body images same dimensions
 
 ### Required attributes
@@ -380,7 +380,7 @@ The publisher runs every item before any PUT call. If any item fails, fix and re
 - [ ] Featured image displayed 1309×500, file ≥1895×724, JPEG q≥90
 - [ ] Featured image alt 80–150 chars
 - [ ] Body image count: 2–3 (up to 5 for pillar guides)
-- [ ] All body images displayed 670×352, files 1340×704, JPEG q≥90, no visible softness or compression artifacts
+- [ ] All body images displayed 860×452 (the standard on /reasons-to-choose-a-specialized-woocommerce-agency/), files at native resolution cropped to 860:452 (about 1688 to 1720 px wide), JPEG q≥94, 4:4:4, no resizing, no loss of clarity, no visible softness or compression artifacts
 - [ ] All body images have unique 80–150 char alt text
 - [ ] Every image `src` begins with `https://virtina.com/wp-content/uploads/`
 - [ ] Every image visually relevant to article topic (no nature on B2B articles)

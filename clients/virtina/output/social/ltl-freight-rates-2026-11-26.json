@@ -1,0 +1,73 @@
+{
+ "client": "virtina",
+ "slug": "ltl-freight-rates-heavy-orders",
+ "date": "2026-11-26",
+ "wp_post_id": 44283,
+ "canonical_url": "https://virtina.com/ltl-freight-rates-heavy-orders/",
+ "title": "How do you show LTL freight rates at checkout on a B2B store?",
+ "approved": true,
+ "kind": "single_linkedin_carousel_instagram",
+ "concept": "The freight quote did what its data told it to. The data was wrong. LinkedIn gets one editorial photo of a warehouse manager checking a pallet, with a hypothetical catalog-vs-real-pallet example and a try-this-today test. Instagram gets a 4-slide carousel: photo cover, then three type cards (check product data, stale freight classes, live rate or quote request). No prices, no plugin names.",
+ "linkedin": {
+  "headline": "Your Checkout Freight Quote May Be Wrong",
+  "sub": "Check the pallet data behind the number",
+  "post": "Your checkout quoted the freight.\nThe carrier invoice says otherwise.\n\nOften the quote did what its data told it to.\nThe data was wrong.\n\nHere is a hypothetical example, not a client project.\nA catalog lists a pallet at 800 lb and 36 inches high. That is 20 lb per cubic foot.\nThe pallet actually shipped is 48 inches high. Now it is about 15 lb per cubic foot.\nA carrier measuring the real pallet may rate it differently.\n\nTwo more facts worth knowing.\nPer one carrier's summary, about 2,000 commodity items moved to density-based classes on 2025-07-19. Classes set before that date deserve a recheck.\nOn Shopify, a rate request that times out gets a backup rate. There is no retry.\n\nTry this today.\nPick one freight product.\nCompare its weight, dimensions and class with the pallet on your dock.\n\nIf your class data is unreliable, quote first and fix the data second.\n\nWhen did your team last check freight classes against a real pallet?",
+  "first_comment": "The full breakdown, with how each platform gets LTL rates to checkout and a pre-launch test list: https://virtina.com/ltl-freight-rates-heavy-orders/",
+  "hashtags": [
+   "b2becommerce",
+   "ltlfreight",
+   "ecommerce",
+   "ecommerceoperations",
+   "wholesale"
+  ],
+  "alt": "Ecommerce director holding a tablet while a shipping supervisor in a hi-vis vest points at a wrapped pallet on a forklift"
+ },
+ "instagram": {
+  "caption": "🚨 Your freight quote was right. Your data was not.\n\nA pallet as shipped can differ from the catalog. The quote follows the catalog.\n\nHere are 3 checks to run first:\n\n1️⃣ Product data\n2️⃣ Freight classes\n3️⃣ Live rate or quote\n\n💡 If your class data is shaky, quote first and fix the data second.\n\n👉 Read the full article for the checklist:\nhttps://virtina.com/ltl-freight-rates-heavy-orders/",
+  "hashtags": [
+   "ecommerce",
+   "b2becommerce",
+   "ltlfreight",
+   "ecommercetips",
+   "ecommerceshipping"
+  ]
+ },
+ "instagram_slides": [
+  {
+   "type": "cover",
+   "headline": "Is Your Freight Quote Guessing?",
+   "sub": "How to show LTL rates at B2B checkout",
+   "alt": "Store owner in a bright parts warehouse looking surprised at her phone beside a large shrink-wrapped pallet on a packing table"
+  },
+  {
+   "type": "card",
+   "title": "Check your product data first",
+   "body": "Every freight product needs weight, dimensions and a class. Missing data can still show a price, built on a guess.",
+   "alt": "Blue text card titled Check your product data first: Every freight product needs weight, dimensions and a class. Missing data can still show a price, built on a guess."
+  },
+  {
+   "type": "card",
+   "title": "Freight classes may be stale",
+   "body": "About 2,000 items moved to density-based classes on 2025-07-19. Recheck classes you set before that date.",
+   "alt": "Blue text card titled Freight classes may be stale: About 2,000 items moved to density-based classes on 2025-07-19. Recheck classes you set before that date."
+  },
+  {
+   "type": "card",
+   "title": "Live rate or quote request?",
+   "body": "Clean data and supported carriers: show live rates. Custom, crated or multi-stop freight: ask for a quote.",
+   "alt": "Blue text card titled Live rate or quote request?: Clean data and supported carriers: show live rates. Custom, crated or multi-stop freight: ask for a quote."
+  }
+ ],
+ "state": {
+  "linkedin": {
+   "posted": "2026-11-26",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531662312722731008/",
+   "first_comment": true
+  },
+  "instagram": {
+   "posted": "2026-11-26",
+   "url": "https://www.instagram.com/p/DgM4Cc5k-pA/",
+   "ai_label": true
+  }
+ }
+}

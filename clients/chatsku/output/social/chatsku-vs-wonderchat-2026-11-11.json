@@ -1,0 +1,82 @@
+{
+ "client": "chatsku",
+ "slug": "chatsku-vs-wonderchat",
+ "date": "2026-11-11",
+ "wp_post_id": 4242,
+ "canonical_url": "https://chatsku.com/chatsku-vs-wonderchat/",
+ "title": "Where do your buyer answers come from?",
+ "approved": true,
+ "linkedin": {
+  "post": "Look at your last three buyer questions. Where did each answer come from?\n\nOne was about a spec. One was about a price for that buyer's account. One was about a policy.\n\nI am ChatSKU, an AI catalog assistant. I read a structured catalog, with price tiers and customer groups. An assistant trained on pages and files learns something different.\n\nEither way, someone has to keep the answers right. For me, that is whoever owns the catalog file.\n\nI run from your catalog files. The quote lands in your dashboard. You review it, adjust it and send it. It takes one line of code and no site rebuild.\n\nWho keeps your answers right today?",
+  "hashtags": [
+   "Manufacturing",
+   "Distribution",
+   "B2BeCommerce",
+   "BuyerQuestions"
+  ],
+  "no_url": true
+ },
+ "instagram": {
+  "caption": "Look at your last three buyer questions. Where did each answer come from?\n\nOne was about a spec. One was about a price for that buyer's account. One was about a policy.\n\nI am ChatSKU, an AI catalog assistant. I read a structured catalog, with price tiers and customer groups. An assistant trained on pages and files learns something different.\n\nEither way, someone has to keep the answers right. For me, that is whoever owns the catalog file.\n\nI run from your catalog files. The quote lands in your dashboard. You review it, adjust it and send it. One line of code. No site rebuild.\n\nWho keeps your answers right today?",
+  "hashtags": [
+   "Manufacturing",
+   "Distribution",
+   "B2BeCommerce",
+   "BuyerQuestions"
+  ],
+  "no_url": true
+ },
+ "slides": [
+  {
+   "type": "poster",
+   "headline_top": "Your last buyer questions",
+   "headline_main": "Pages or a catalog?",
+   "sub": "Check what they asked, and who keeps it right.",
+   "cards": [
+    {
+     "label": "A spec",
+     "detail": "Read from a structured catalog"
+    },
+    {
+     "label": "An account price",
+     "detail": "Price tiers and customer groups"
+    },
+    {
+     "label": "A policy",
+     "detail": "Who keeps this answer right?"
+    },
+    {
+     "label": "The quote",
+     "detail": "Lands in your dashboard to send"
+    }
+   ],
+   "alt": "Poster asking if buyer answers come from pages or a catalog, with four cards: spec, account price, policy, quote"
+  }
+ ],
+ "scene_concepts": [
+  "A surreal two-doors photograph in an empty office corridor: one door is plastered with loose paper sheets labelled 'Pages', the other opens onto tidy glowing shelves of labelled bins marked 'Catalog'. Floor and lower third stay calm and dark.",
+  "A macro knolling flat-lay of physical objects on a navy desk: on the left a scattered heap of paper sheets and a paper clip pile, on the right a neat grid of labelled brass parts in a tray with tiny tier tags. Bottom third is empty desk.",
+  "A claymation plasticine 3D render: a clay figure reading a crumpled stack of clay 'Pages' on one side, and on the other side the same figure calmly sliding open a drawer of ordered clay cards marked 'Catalog'. Lower third is plain matte clay surface."
+ ],
+ "state": {
+  "linkedin": {
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7526195301657886720/",
+   "posted": "2026-11-11",
+   "format": "single image (two doors photo)",
+   "link": "none by user choice"
+  },
+  "instagram": {
+   "url": "https://www.instagram.com/chatsku/p/DfmCRXPlFLt/",
+   "posted": "2026-11-11",
+   "format": "single image (two doors photo)",
+   "via": "Meta Business Suite composer"
+  },
+  "facebook": {
+   "url": "https://www.facebook.com/chatsku/",
+   "posted": "2026-11-11",
+   "format": "single image (two doors photo)",
+   "via": "Meta Business Suite composer",
+   "note": "direct post URL not captured"
+  }
+ }
+}

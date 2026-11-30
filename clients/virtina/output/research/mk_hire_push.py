@@ -1,0 +1,11 @@
+import re
+p=open('push_vs_iwd.py',encoding='utf-8').read()
+p=p.replace('virtina-vs-iwd-2026-11-09','hire-shopify-developers-refresh-2026-11-10').replace('vs_iwd_push_state.json','hire_shopify_push_state.json').replace('vs_iwd_alts.json','hire_shopify_alts.json')
+p=re.sub(r'TITLE = ".*"','TITLE = "Hire Shopify developers: 10 questions to ask, costs and red flags"',p,count=1)
+p=re.sub(r'SLUG = ".*"','SLUG = "hire-shopify-developers-preview"',p,count=1)
+p=re.sub(r'YOAST_TITLE = ".*"','YOAST_TITLE = "Hire Shopify Developers: Questions and Costs | Virtina"',p,count=1)
+p=re.sub(r'YOAST_DESC = ".*"','YOAST_DESC = "Hire Shopify developers with confidence. Ten questions to ask, what drives the price, real Virtina Shopify projects, red flags and a free store review."',p,count=1)
+p=re.sub(r'CATS = \[.*?\]','CATS = [99]',p,count=1)
+p=re.sub(r'RELATED = \[.*?\]','RELATED = [37177, 22258, 41866, 31360, 43907]',p,count=1)
+open('push_hire_shopify.py','w',encoding='utf-8').write(p)
+print(len("Hire Shopify developers with confidence. Ten questions to ask, what drives the price, real Virtina Shopify projects, red flags and a free store review."))

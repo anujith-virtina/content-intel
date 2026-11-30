@@ -6,7 +6,8 @@ for line in open(r'C:\content-intel\.env', encoding='utf-8'):
     if '=' in line and not line.startswith('#'):
         k, v = line.strip().split('=', 1); ENV[k] = v.strip().strip('"').strip("'")
 SITES = {'ecm': ('https://eldercarematters.com', 'ECM_WP'), 'virtina': ('https://virtina.com', 'WP'),
-         'chatsku': ('https://chatsku.com', 'CHATSKU_WP'), 'impelhub': ('https://impelhub.com', 'IMPELHUB_WP')}
+         'chatsku': ('https://chatsku.com', 'CHATSKU_WP'), 'impelhub': ('https://impelhub.com', 'IMPELHUB_WP'),
+         'rainmaker': ('https://rainmaker.uno', 'RAINMAKER_WP')}
 site, method, path = sys.argv[1:4]
 base, pre = SITES[site]
 auth = base64.b64encode(f"{ENV[pre+'_USERNAME']}:{ENV[pre+'_APP_PASSWORD']}".encode()).decode()

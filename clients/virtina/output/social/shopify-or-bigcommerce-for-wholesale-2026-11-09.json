@@ -1,0 +1,72 @@
+{
+ "client": "virtina",
+ "slug": "shopify-or-bigcommerce-for-wholesale",
+ "date": "2026-11-09",
+ "wp_post_id": 43907,
+ "canonical_url": "https://virtina.com/shopify-or-bigcommerce-for-wholesale/",
+ "title": "BigCommerce vs Shopify for B2B: which handles quotes, price lists and company accounts?",
+ "approved": true,
+ "concept": "Compare yourself: a hand-built paper-craft scene of two tidy diorama warehouses side by side, one a single sturdy loading dock with a few parcels, the other a tall stepped office tower of branches. A giant tick-box checklist stands between them. The reader ticks three statements about their own buyers and reads the result.",
+ "linkedin": {
+  "post": "Your buyer asks for a quote.\nDoes your platform have a quote button?\n\nBefore you pick Shopify or BigCommerce, check your own buyers.\nNot the feature list.\n\nTick what is true today:\n\n1️⃣ Each buyer is one company with a few ship-to addresses.\n\n2️⃣ Some buyers are parent companies with branches under them.\n\n3️⃣ Buyers ask for quotes themselves.\n\nMostly 1? That points to Shopify.\nMostly 2 or 3? That points to BigCommerce B2B Edition.\n\nTwo facts can change your answer.\n\nShopify B2B is no longer Plus-only. It is on Basic, Grow, Advanced and Plus, per Shopify's Help Center, read 2026-11-09.\n\nBut Shopify has no native quote object. Your rep builds a draft order and sends the invoice.\n\nBigCommerce B2B Edition has quotes with seven statuses and up to five hierarchy layers.\n\nIllustrative moment: a buyer at a branch asks for a price on Monday.\nBy Friday, who owns that quote?\nWhich screen shows it?\n\nTry this today.\nName your three biggest buyers.\nTick the statements for each one.\n\nWhich pattern do most of your buyers fit?",
+  "hashtags": [
+   "b2becommerce",
+   "shopify",
+   "bigcommerce",
+   "wholesale"
+  ],
+  "first_comment": "The full side-by-side on quotes, price lists, company accounts and ERP, with the date each fact was read: https://virtina.com/shopify-or-bigcommerce-for-wholesale/"
+ },
+ "instagram": {
+  "caption": "🚨 Shopify or BigCommerce? Check your own buyers first.\n\nThe right platform depends on who orders from you, not on a feature list.\n\nHere are 3 statements to tick about your business:\n\n1️⃣ One company, a few ship-tos\nEach buyer is a single company with a few delivery locations.\n\n2️⃣ Branches under a parent\nYour buyers are parent companies with branches beneath them.\n\n3️⃣ Buyers ask for quotes\nThey request a quote themselves and expect a clear answer.\n\n💡 Mostly 1 points to Shopify. Mostly 2 or 3 points to BigCommerce B2B Edition. And Shopify B2B is no longer Plus-only.\n\n👉 Read the full article for the side-by-side:\nhttps://virtina.com/shopify-or-bigcommerce-for-wholesale/",
+  "hashtags": [
+   "b2becommerce",
+   "shopify",
+   "bigcommerce",
+   "wholesale",
+   "ecommercetips"
+  ]
+ },
+ "scene_prompt": "Striking handcrafted paper-craft diorama photographed as a square 1:1 image, soft studio light, shallow depth of field. On the left a small sturdy cardboard loading dock with a few parcels. On the right a tall stepped cardboard office tower with small branch buildings connected beneath it by paper strings. Between them a giant hand-drawn tick-box checklist card with three empty boxes and a pencil resting on it. Blue and warm cream palette with a little yellow. Subject sits in the upper two thirds of the frame. The bottom quarter fades to a calm, dark blue empty area where text will be placed. No text, no letters, no logos, no readable screen content, no watermarks.",
+ "slides": [
+  {
+   "type": "poster",
+   "headline_top": "Tick 3 boxes about your buyers.",
+   "headline_main": "Which platform fits?",
+   "sub": "Shopify or BigCommerce? Check your own buyers",
+   "cards": [
+    {
+     "label": "One company",
+     "detail": "A few ship-to locations"
+    },
+    {
+     "label": "Branches",
+     "detail": "Under a parent company"
+    },
+    {
+     "label": "Buyer-led quotes",
+     "detail": "Buyers request them"
+    },
+    {
+     "label": "The Plus myth",
+     "detail": "Shopify B2B is on 4 plans"
+    }
+   ],
+   "alt": "Wholesaler thinking beside a glass card showing a parent company with three branches and a quote with status chips",
+   "image_note": "scene scenes-sb/v2-C.png; the flat cartoon scene B.png was rejected and its posts deleted"
+  }
+ ],
+ "state": {
+  "linkedin": {
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7525488520715468800/",
+   "posted": "2026-11-09",
+   "format": "single image (cinematic wholesaler + glass card), replaced earlier cartoon post (deleted)",
+   "first_comment": "posted"
+  },
+  "instagram": {
+   "url": "https://www.instagram.com/p/DfhAikovuab/",
+   "posted": "2026-11-09",
+   "format": "single image (cinematic wholesaler + glass card), AI label on; replaced earlier cartoon post Dfg8Q9ZRc02 (deleted)"
+  }
+ }
+}

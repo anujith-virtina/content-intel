@@ -1,0 +1,975 @@
+{
+ "client": "virtina",
+ "geo": "US",
+ "timeframe": "today 12-m",
+ "date": "2026-11-12",
+ "seeds": [
+  {
+   "seed": "woocommerce",
+   "top": [
+    {
+     "query": "what is woocommerce",
+     "value": 100
+    },
+    {
+     "query": "shopify",
+     "value": 82
+    },
+    {
+     "query": "woocommerce wordpress",
+     "value": 79
+    },
+    {
+     "query": "wordpress",
+     "value": 76
+    },
+    {
+     "query": "woocommerce store",
+     "value": 62
+    },
+    {
+     "query": "woocommerce news",
+     "value": 61
+    },
+    {
+     "query": "woocommerce shipping",
+     "value": 49
+    },
+    {
+     "query": "woocommerce cost",
+     "value": 48
+    }
+   ],
+   "rising": [
+    {
+     "query": "shoplc",
+     "value": 9450
+    },
+    {
+     "query": "walmart near me",
+     "value": 6300
+    },
+    {
+     "query": "shop lc live",
+     "value": 5150
+    },
+    {
+     "query": "lidl near me",
+     "value": 5000
+    },
+    {
+     "query": "how to bake a cake",
+     "value": 3550
+    },
+    {
+     "query": "data science projects",
+     "value": 3250
+    },
+    {
+     "query": "top tourist attractions in paris",
+     "value": 3200
+    },
+    {
+     "query": "woocommerce news",
+     "value": 200
+    }
+   ],
+   "momentum": {
+    "recent4w": 16.8,
+    "prior8w": 25.2,
+    "change_pct": -33.7
+   },
+   "error": null
+  },
+  {
+   "seed": "woocommerce b2b",
+   "top": [],
+   "rising": [],
+   "momentum": {
+    "recent4w": 3.2,
+    "prior8w": 0.0,
+    "change_pct": null
+   },
+   "error": null
+  },
+  {
+   "seed": "woocommerce wholesale",
+   "top": [
+    {
+     "query": "woocommerce wholesale prices",
+     "value": 100
+    }
+   ],
+   "rising": [],
+   "momentum": {
+    "recent4w": 3.5,
+    "prior8w": 0.0,
+    "change_pct": null
+   },
+   "error": null
+  },
+  {
+   "seed": "woocommerce checkout",
+   "top": [
+    {
+     "query": "woocommerce checkout page",
+     "value": 100
+    },
+    {
+     "query": "woocommerce checkout plugin",
+     "value": 81
+    },
+    {
+     "query": "woocommerce checkout shortcode",
+     "value": 13
+    },
+    {
+     "query": "woocommerce checkout field editor",
+     "value": 12
+    },
+    {
+     "query": "woocommerce one page checkout",
+     "value": 12
+    },
+    {
+     "query": "woocommerce edit checkout page",
+     "value": 6
+    },
+    {
+     "query": "checkout field editor for woocommerce",
+     "value": 3
+    },
+    {
+     "query": "woocommerce checkout field editor pro",
+     "value": 2
+    }
+   ],
+   "rising": [],
+   "momentum": {
+    "recent4w": 6.5,
+    "prior8w": 5.8,
+    "change_pct": 13.0
+   },
+   "error": null
+  },
+  {
+   "seed": "woocommerce subscription",
+   "top": [
+    {
+     "query": "woocommerce subscription plugin",
+     "value": 100
+    }
+   ],
+   "rising": [],
+   "momentum": {
+    "recent4w": 4.8,
+    "prior8w": 0.0,
+    "change_pct": null
+   },
+   "error": null
+  },
+  {
+   "seed": "woocommerce migration",
+   "top": [
+    {
+     "query": "magento to woocommerce migration",
+     "value": 100
+    }
+   ],
+   "rising": [],
+   "momentum": {
+    "recent4w": 4.8,
+    "prior8w": 0.0,
+    "change_pct": null
+   },
+   "error": null
+  },
+  {
+   "seed": "woocommerce speed",
+   "top": [],
+   "rising": [],
+   "momentum": {
+    "recent4w": 2.8,
+    "prior8w": 0.0,
+    "change_pct": null
+   },
+   "error": null
+  },
+  {
+   "seed": "woocommerce hpos",
+   "top": [],
+   "rising": [],
+   "momentum": {
+    "recent4w": 0.0,
+    "prior8w": 0.0,
+    "change_pct": null
+   },
+   "error": null
+  },
+  {
+   "seed": "woocommerce payment gateway",
+   "top": [],
+   "rising": [],
+   "momentum": {
+    "recent4w": 4.8,
+    "prior8w": 0.0,
+    "change_pct": null
+   },
+   "error": null
+  },
+  {
+   "seed": "woocommerce quote",
+   "top": [],
+   "rising": [],
+   "momentum": {
+    "recent4w": 0.8,
+    "prior8w": 0.0,
+    "change_pct": null
+   },
+   "error": null
+  },
+  {
+   "seed": "magento migration",
+   "top": [
+    {
+     "query": "magento migration services",
+     "value": 100
+    },
+    {
+     "query": "magento 1 to magento 2 migration",
+     "value": 71
+    }
+   ],
+   "rising": [],
+   "momentum": {
+    "recent4w": 12.2,
+    "prior8w": 0.0,
+    "change_pct": null
+   },
+   "error": null
+  },
+  {
+   "seed": "magento 2",
+   "top": [
+    {
+     "query": "magento 2 support",
+     "value": 100
+    },
+    {
+     "query": "magento 2 github",
+     "value": 91
+    },
+    {
+     "query": "magento 2 development",
+     "value": 83
+    },
+    {
+     "query": "magento 2 migration",
+     "value": 44
+    },
+    {
+     "query": "magento 2 agency",
+     "value": 36
+    },
+    {
+     "query": "magento 2 extensions",
+     "value": 23
+    },
+    {
+     "query": "magento 2 upgrade",
+     "value": 23
+    },
+    {
+     "query": "magento 2 hosting",
+     "value": 20
+    }
+   ],
+   "rising": [
+    {
+     "query": "magento 2 out of stock notification",
+     "value": 250
+    },
+    {
+     "query": "magento 2 github",
+     "value": 250
+    },
+    {
+     "query": "magento 2 support",
+     "value": 200
+    },
+    {
+     "query": "magento 2 agency",
+     "value": 60
+    },
+    {
+     "query": "magento 2 extensions",
+     "value": 60
+    }
+   ],
+   "momentum": {
+    "recent4w": 10.0,
+    "prior8w": 15.5,
+    "change_pct": -35.5
+   },
+   "error": null
+  },
+  {
+   "seed": "adobe commerce",
+   "top": [
+    {
+     "query": "adobe commerce magento",
+     "value": 100
+    },
+    {
+     "query": "adobe commerce cloud",
+     "value": 58
+    },
+    {
+     "query": "adobe commerce pricing",
+     "value": 29
+    },
+    {
+     "query": "adobe commerce development",
+     "value": 25
+    },
+    {
+     "query": "adobe commerce agency",
+     "value": 15
+    },
+    {
+     "query": "adobe commerce partner",
+     "value": 11
+    },
+    {
+     "query": "adobe commerce marketplace",
+     "value": 10
+    },
+    {
+     "query": "adobe commerce partners",
+     "value": 7
+    }
+   ],
+   "rising": [
+    {
+     "query": "embody",
+     "value": 100900
+    },
+    {
+     "query": "how to disable adobe updater",
+     "value": 42900
+    },
+    {
+     "query": "shoplc live",
+     "value": 27800
+    },
+    {
+     "query": "nordvpn discount code",
+     "value": 20450
+    },
+    {
+     "query": "quad ed",
+     "value": 1100
+    },
+    {
+     "query": "adobe commerce magento",
+     "value": 70
+    },
+    {
+     "query": "adobe commerce pricing",
+     "value": 70
+    },
+    {
+     "query": "adobe commerce storefront",
+     "value": 70
+    }
+   ],
+   "momentum": {
+    "recent4w": 12.8,
+    "prior8w": 41.8,
+    "change_pct": -69.5
+   },
+   "error": null
+  },
+  {
+   "seed": "bigcommerce",
+   "top": [
+    {
+     "query": "shopify",
+     "value": 100
+    },
+    {
+     "query": "woocommerce",
+     "value": 33
+    },
+    {
+     "query": "what is bigcommerce",
+     "value": 31
+    },
+    {
+     "query": "bigcommerce vs shopify",
+     "value": 29
+    },
+    {
+     "query": "bigcommerce login",
+     "value": 28
+    },
+    {
+     "query": "bigcommerce api",
+     "value": 23
+    },
+    {
+     "query": "bigcommerce shipping",
+     "value": 22
+    },
+    {
+     "query": "bigcommerce pricing",
+     "value": 19
+    }
+   ],
+   "rising": [
+    {
+     "query": "walmart near me",
+     "value": 119850
+    },
+    {
+     "query": "quad ed",
+     "value": 58800
+    },
+    {
+     "query": "shop lc",
+     "value": 58650
+    },
+    {
+     "query": "medvi reviews",
+     "value": 41450
+    },
+    {
+     "query": "shoplc",
+     "value": 31800
+    },
+    {
+     "query": "embody reviews",
+     "value": 30600
+    },
+    {
+     "query": "medvi quad reviews",
+     "value": 25000
+    },
+    {
+     "query": "hosting.com",
+     "value": 23500
+    }
+   ],
+   "momentum": {
+    "recent4w": 11.8,
+    "prior8w": 18.6,
+    "change_pct": -36.9
+   },
+   "error": null
+  },
+  {
+   "seed": "bigcommerce b2b",
+   "top": [],
+   "rising": [],
+   "momentum": {
+    "recent4w": 9.5,
+    "prior8w": 0.0,
+    "change_pct": null
+   },
+   "error": null
+  },
+  {
+   "seed": "shopify plus",
+   "top": [
+    {
+     "query": "shopify plus pricing",
+     "value": 100
+    },
+    {
+     "query": "shopify pricing",
+     "value": 100
+    },
+    {
+     "query": "shopify plus cost",
+     "value": 96
+    },
+    {
+     "query": "shopify news",
+     "value": 78
+    },
+    {
+     "query": "shopify website",
+     "value": 74
+    },
+    {
+     "query": "shopify plus support",
+     "value": 60
+    },
+    {
+     "query": "shopify plus plan",
+     "value": 55
+    },
+    {
+     "query": "shopify plus agency",
+     "value": 43
+    }
+   ],
+   "rising": [
+    {
+     "query": "medvi",
+     "value": 284350
+    },
+    {
+     "query": "embody",
+     "value": 202950
+    },
+    {
+     "query": "shop lc",
+     "value": 179500
+    },
+    {
+     "query": "medvi reviews",
+     "value": 155250
+    },
+    {
+     "query": "quad ed",
+     "value": 151750
+    },
+    {
+     "query": "medvi quad",
+     "value": 142550
+    },
+    {
+     "query": "embody reviews",
+     "value": 122150
+    },
+    {
+     "query": "tommy bahama",
+     "value": 114300
+    }
+   ],
+   "momentum": {
+    "recent4w": 19.5,
+    "prior8w": 59.5,
+    "change_pct": -67.2
+   },
+   "error": null
+  },
+  {
+   "seed": "shopify migration",
+   "top": [
+    {
+     "query": "shopify migration services",
+     "value": 100
+    },
+    {
+     "query": "shopify migration service",
+     "value": 87
+    },
+    {
+     "query": "shopify plan",
+     "value": 48
+    },
+    {
+     "query": "wordpress to shopify migration",
+     "value": 44
+    },
+    {
+     "query": "shopify news today",
+     "value": 28
+    },
+    {
+     "query": "walmart near me",
+     "value": 10
+    },
+    {
+     "query": "squarespace to shopify migration",
+     "value": 8
+    },
+    {
+     "query": "shopify migration experts",
+     "value": 6
+    }
+   ],
+   "rising": [
+    {
+     "query": "walmart near me",
+     "value": 93500
+    },
+    {
+     "query": "shopify news today",
+     "value": 60
+    },
+    {
+     "query": "shopify plan",
+     "value": 50
+    },
+    {
+     "query": "wordpress to shopify migration",
+     "value": 40
+    }
+   ],
+   "momentum": {
+    "recent4w": 5.5,
+    "prior8w": 6.9,
+    "change_pct": -20.0
+   },
+   "error": null
+  },
+  {
+   "seed": "ecommerce website redesign",
+   "top": [],
+   "rising": [],
+   "momentum": {
+    "recent4w": 2.0,
+    "prior8w": 12.5,
+    "change_pct": -84.0
+   },
+   "error": null
+  },
+  {
+   "seed": "headless commerce",
+   "top": [
+    {
+     "query": "what is headless commerce",
+     "value": 100
+    },
+    {
+     "query": "headless commerce platform",
+     "value": 62
+    },
+    {
+     "query": "headless commerce platforms",
+     "value": 52
+    },
+    {
+     "query": "headless commerce architecture",
+     "value": 35
+    },
+    {
+     "query": "headless commerce solutions",
+     "value": 30
+    },
+    {
+     "query": "salesforce headless commerce",
+     "value": 29
+    },
+    {
+     "query": "enterprise headless commerce",
+     "value": 27
+    },
+    {
+     "query": "headless commerce meaning",
+     "value": 23
+    }
+   ],
+   "rising": [
+    {
+     "query": "medvi reviews",
+     "value": 169050
+    },
+    {
+     "query": "quad ed",
+     "value": 149700
+    },
+    {
+     "query": "shoplc",
+     "value": 110200
+    },
+    {
+     "query": "medvi weight loss",
+     "value": 103100
+    },
+    {
+     "query": "shop lc live",
+     "value": 78650
+    },
+    {
+     "query": "nordvpn review",
+     "value": 46600
+    },
+    {
+     "query": "jobs",
+     "value": 300
+    },
+    {
+     "query": "loqbox",
+     "value": 250
+    }
+   ],
+   "momentum": {
+    "recent4w": 8.8,
+    "prior8w": 44.6,
+    "change_pct": -80.4
+   },
+   "error": null
+  },
+  {
+   "seed": "b2b ecommerce platform",
+   "top": [
+    {
+     "query": "ecommerce platform for b2b",
+     "value": 100
+    },
+    {
+     "query": "best b2b ecommerce platform",
+     "value": 78
+    },
+    {
+     "query": "best ecommerce platform for b2b",
+     "value": 50
+    },
+    {
+     "query": "b2b ecommerce platform comparison",
+     "value": 12
+    },
+    {
+     "query": "embody",
+     "value": 12
+    },
+    {
+     "query": "shop lc",
+     "value": 9
+    },
+    {
+     "query": "quad ed",
+     "value": 9
+    },
+    {
+     "query": "elixamd",
+     "value": 9
+    }
+   ],
+   "rising": [
+    {
+     "query": "embody",
+     "value": 453100
+    },
+    {
+     "query": "shop lc",
+     "value": 341400
+    },
+    {
+     "query": "quad ed",
+     "value": 336350
+    },
+    {
+     "query": "elixamd",
+     "value": 335500
+    },
+    {
+     "query": "medvi quad",
+     "value": 329750
+    },
+    {
+     "query": "embody glp-1",
+     "value": 164550
+    },
+    {
+     "query": "medvi weight loss",
+     "value": 138450
+    },
+    {
+     "query": "draftkings promo code",
+     "value": 119500
+    }
+   ],
+   "momentum": {
+    "recent4w": 7.8,
+    "prior8w": 53.8,
+    "change_pct": -85.6
+   },
+   "error": null
+  },
+  {
+   "seed": "ecommerce platform comparison",
+   "top": [
+    {
+     "query": "b2b ecommerce platform comparison",
+     "value": 100
+    }
+   ],
+   "rising": [],
+   "momentum": {
+    "recent4w": 0.8,
+    "prior8w": 53.8,
+    "change_pct": -98.6
+   },
+   "error": null
+  },
+  {
+   "seed": "ecommerce seo",
+   "top": [
+    {
+     "query": "seo for ecommerce",
+     "value": 100
+    },
+    {
+     "query": "best seo ecommerce",
+     "value": 69
+    },
+    {
+     "query": "seo in ecommerce",
+     "value": 52
+    },
+    {
+     "query": "ecommerce and seo",
+     "value": 49
+    },
+    {
+     "query": "best ecommerce for seo",
+     "value": 39
+    },
+    {
+     "query": "ecommerce seo services",
+     "value": 33
+    },
+    {
+     "query": "ecommerce seo company",
+     "value": 29
+    },
+    {
+     "query": "ecommerce website seo",
+     "value": 25
+    }
+   ],
+   "rising": [
+    {
+     "query": "best time to visit maldives",
+     "value": 12750
+    },
+    {
+     "query": "hc andersen født",
+     "value": 4550
+    },
+    {
+     "query": "ecommerce seo case study",
+     "value": 300
+    },
+    {
+     "query": "ecommerce seo best practices",
+     "value": 190
+    },
+    {
+     "query": "ecommerce news",
+     "value": 150
+    },
+    {
+     "query": "meditation",
+     "value": 140
+    },
+    {
+     "query": "ecommerce seo guide",
+     "value": 140
+    },
+    {
+     "query": "ecommerce seo pricing",
+     "value": 120
+    }
+   ],
+   "momentum": {
+    "recent4w": 22.8,
+    "prior8w": 31.2,
+    "change_pct": -27.2
+   },
+   "error": null
+  },
+  {
+   "seed": "ecommerce website cost",
+   "top": [],
+   "rising": [],
+   "momentum": {
+    "recent4w": 4.8,
+    "prior8w": 27.5,
+    "change_pct": -82.7
+   },
+   "error": null
+  },
+  {
+   "seed": "magento to woocommerce",
+   "top": [
+    {
+     "query": "magento to woocommerce migration",
+     "value": 100
+    }
+   ],
+   "rising": [],
+   "momentum": {
+    "recent4w": 0.0,
+    "prior8w": 0.0,
+    "change_pct": null
+   },
+   "error": null
+  },
+  {
+   "seed": "shopify plus vs bigcommerce enterprise",
+   "top": [],
+   "rising": [],
+   "momentum": null,
+   "error": null
+  },
+  {
+   "seed": "bigcommerce vs shopify b2b",
+   "top": [],
+   "rising": [],
+   "momentum": null,
+   "error": null
+  },
+  {
+   "seed": "woocommerce b2b plugin",
+   "top": [],
+   "rising": [],
+   "momentum": null,
+   "error": null
+  },
+  {
+   "seed": "shopify b2b",
+   "top": [
+    {
+     "query": "shopify plus b2b",
+     "value": 100
+    },
+    {
+     "query": "shopify plus",
+     "value": 99
+    },
+    {
+     "query": "shopify news",
+     "value": 77
+    },
+    {
+     "query": "b2b ecommerce platform",
+     "value": 18
+    },
+    {
+     "query": "shopify plans",
+     "value": 17
+    },
+    {
+     "query": "research dossier for target company",
+     "value": 5
+    }
+   ],
+   "rising": [
+    {
+     "query": "research dossier for target company",
+     "value": 51950
+    },
+    {
+     "query": "shopify news",
+     "value": 90
+    },
+    {
+     "query": "b2b ecommerce platform",
+     "value": 80
+    }
+   ],
+   "momentum": {
+    "recent4w": 16.8,
+    "prior8w": 15.4,
+    "change_pct": 8.9
+   },
+   "error": null
+  }
+ ]
+}

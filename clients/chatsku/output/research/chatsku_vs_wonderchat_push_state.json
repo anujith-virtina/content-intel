@@ -1,0 +1,26 @@
+{
+  "post_id": 4242,
+  "link": "https://chatsku.com/?p=4242",
+  "media": {
+    "featured": {
+      "id": 4238,
+      "url": "https://chatsku.com/wp-content/uploads/2026/11/chatsku-vs-wonderchat-featured.jpg",
+      "alt": "Split screen of a document source list beside a catalog spreadsheet with SKU, price and group columns for a B2B AI assistant comparison"
+    },
+    "body1": {
+      "id": 4239,
+      "url": "https://chatsku.com/wp-content/uploads/2026/11/chatsku-vs-wonderchat-body1.jpg",
+      "alt": "Add source panel with a web address field beside a CSV column mapping screen for a B2B catalog assistant setup"
+    },
+    "body2": {
+      "id": 4240,
+      "url": "https://chatsku.com/wp-content/uploads/2026/11/chatsku-vs-wonderchat-body2.jpg",
+      "alt": "Review inbox of unanswered questions beside a catalog dashboard row with Edit product and Upload CSV buttons for keeping answers right"
+    },
+    "body3": {
+      "id": 4241,
+      "url": "https://chatsku.com/wp-content/uploads/2026/11/chatsku-vs-wonderchat-body3.jpg",
+      "alt": "Structured request form with quantity, material and specs beside a quote request with Review, Adjust and Send buttons in a B2B dashboard"
+    }
+  }
+}

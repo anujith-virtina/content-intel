@@ -1,0 +1,59 @@
+{
+  "client": "eldercarematters",
+  "slug": "parent-hearing-loss-social",
+  "date": "2026-11-20",
+  "wp_post_id": 284726,
+  "canonical_url": "https://eldercarematters.com/parent-hearing-loss-help/",
+  "title": "My Parent Seems to Be Losing Their Hearing: Where Do We Start?",
+  "approved": true,
+  "kind": "per-channel",
+  "concept": "Instagram: one full-bleed quote-card poster, a daughter speaking clearly face to face with her father at a kitchen table. Facebook: one 4:5 documentary photo with no text, a mother and her adult son with a notebook in a clinic waiting room, practical copy about who to see first and what to write down, plus a community question.",
+  "instagram": {
+    "kind": "single",
+    "caption": "A louder voice is not always a clearer one.\n\nNIDCD suggests facing your parent and speaking more clearly or more slowly, not louder. It also helps to turn off background noise like the TV.\n\nThere is a short self-check for older adults too. It asks about following the TV, enjoying parties and talking with family. Two or more yes answers suggest a hearing check.\n\nIt is a prompt to ask a professional, not a test.\n\nWhat helps your family talk at the table?\n\nhttps://eldercarematters.com/parent-hearing-loss-help/",
+    "hashtags": [
+      "ElderCare",
+      "FamilyCaregivers",
+      "AgingParents",
+      "HearingLoss",
+      "Caregiving"
+    ]
+  },
+  "instagram_slide": {
+    "headline": "Face me, and say it slowly.",
+    "body": "Clearer, not louder. Turn the TV off.",
+    "alt": "An adult daughter sits face to face with her elderly father at a kitchen table, speaking clearly as he leans in and smiles"
+  },
+  "facebook": {
+    "kind": "single",
+    "post": "Mom keeps asking what you said. Where do you even start?\n\nOne place is her primary care provider. NIDCD says a primary care provider, an ENT doctor or an audiologist can each help. Starting with the doctor is our own routing advice. They can check for common causes such as earwax or infection, and refer her on.\n\nSome changes should see a doctor before any hearing aid. The FDA lists a sudden change in hearing, ear pain, or trouble in only one ear.\n\nBefore the visit, write down what you have noticed and when it began, one ear or both, and every medicine she takes. Bring your questions too.\n\nOne cost note. NIDCD says Original Medicare does not cover hearing aids for adults, and rules can change, so confirm with Medicare.\n\nWho went to the first hearing appointment with your parent, and what do you wish you had brought?\n\nhttps://eldercarematters.com/parent-hearing-loss-help/",
+    "hashtags": [
+      "ElderCare",
+      "FamilyCaregivers",
+      "AgingParents",
+      "HearingHealth"
+    ],
+    "alt": "An elderly mother sits beside her adult son in a bright clinic waiting room as he holds a small notebook, both calm and hopeful"
+  },
+  "slides": [
+    {
+      "headline": "Face me, and say it slowly.",
+      "body": "Clearer, not louder. Turn the TV off.",
+      "alt": "An adult daughter sits face to face with her elderly father at a kitchen table, speaking clearly as he leans in and smiles"
+    }
+  ],
+  "state": {
+    "instagram": {
+      "posted": true,
+      "url": "https://www.instagram.com/p/Df9GpCShdgy/",
+      "posted_at": "2026-11-20",
+      "route": "browser"
+    },
+    "facebook": {
+      "posted": true,
+      "url": "https://www.facebook.com/100028486698990/posts/1935674067392131",
+      "posted_at": "2026-11-20",
+      "route": "browser"
+    }
+  }
+}

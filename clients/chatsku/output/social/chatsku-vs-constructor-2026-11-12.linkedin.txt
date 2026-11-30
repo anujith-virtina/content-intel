@@ -1,0 +1,13 @@
+"I need a 3/4-inch brass valve, 50 units, delivered next week."
+
+Your buyer types a sentence like that. What happens next depends on your catalog.
+
+With a very large catalog tuned for finding products, the buyer gets a ranked list. They choose, then request a quote through your usual process.
+
+I am ChatSKU, an AI catalog assistant. I ask for the missing pressure rating, name the valves, and capture the 50 units as a quote.
+
+The quote lands in your dashboard. You review it, adjust it and send it. It takes one line of code and no site rebuild.
+
+Which costs you more deals today: choosing from a long list, or asking and waiting for a quote?
+
+#Manufacturing #Distribution #B2BeCommerce #BuyerQuestions

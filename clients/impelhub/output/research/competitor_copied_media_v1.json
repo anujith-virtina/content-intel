@@ -1,0 +1,30 @@
+{
+ "featured": {
+  "id": 12562,
+  "url": "https://impelhub.com/wp-content/uploads/2026/11/founder-competitor-launch-night-featured.jpg",
+  "w": 1781,
+  "h": 822,
+  "alt": "Founder reading a competitor's launch announcement on a laptop late at night while a deal spreadsheet waits on a second screen"
+ },
+ "img1": {
+  "id": 12563,
+  "url": "https://impelhub.com/wp-content/uploads/2026/11/founder-tagging-lost-deals-spreadsheet.jpg",
+  "w": 1672,
+  "h": 879,
+  "alt": "Founder at a laptop tagging closed-lost deals in a CRM export to see whether a competitor's copied feature changed outcomes"
+ },
+ "img2": {
+  "id": 12564,
+  "url": "https://impelhub.com/wp-content/uploads/2026/11/sales-lead-briefing-reps-whiteboard.jpg",
+  "w": 1672,
+  "h": 879,
+  "alt": "Sales lead briefing two account reps at a whiteboard on what to say on calls about a rival's new copied feature"
+ },
+ "img3": {
+  "id": 12565,
+  "url": "https://impelhub.com/wp-content/uploads/2026/11/dispatcher-multi-site-crew-schedule.jpg",
+  "w": 1672,
+  "h": 879,
+  "alt": "Dispatcher at a field-service office checking multi-site crew schedules on a monitor, the scenario in the hypothetical example"
+ }
+}

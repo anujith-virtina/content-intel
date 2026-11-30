@@ -1,0 +1,78 @@
+{
+  "client": "virtina",
+  "slug": "outgrow-platform-which-limit",
+  "date": "2026-11-19",
+  "wp_post_id": 44243,
+  "canonical_url": "https://virtina.com/outgrow-platform-which-limit/",
+  "title": "Shopify Plus vs BigCommerce Enterprise vs Custom WooCommerce: What to Choose When You Outgrow Your Platform",
+  "approved": true,
+  "kind": "single",
+  "concept": "Name your wall first. The reader picks the one limit they actually hit (checkout, API, catalog, ownership) before picking a platform. Single photoreal poster in the new real-business-photo style, alternating after the 2026-11-18 carousel.",
+  "linkedin": {
+    "post": "Orders are coming in.\nThe store can't keep up.\n\nMost owners start shopping for a new platform right there.\nBrand first, problem second.\n\nFlip it.\nName the one wall you hit, then pick the path that removes it.\n\n1️⃣ Checkout\nYou can't change a rule at checkout. Advanced checkout customisation is a Plus-only feature on Shopify.\n\n2️⃣ API\nYour sync lags behind your orders. Shopify's GraphQL limit is 100 points a second on standard plans, and 1,000 on Plus.\n\n3️⃣ Catalog\nA product needs more variants than the plan allows. Shopify caps a product at 2,048.\n\n4️⃣ Ownership\nYou need the code and the data to be yours. WooCommerce core is free, and you pay for hosting, extensions and developers instead.\n\nOne thing most comparisons skip.\nThe price shapes differ, not just the totals.\nShopify Plus lists $2,300 to $2,500 a month. BigCommerce does not publish its top-tier price.\n\nTry this before you call anyone.\nWrite down the one thing your store can't do today.\nThen ask if a plugin, better hosting or cleanup would fix it.\nIf yes, you may not need to move at all.\n\nWhich wall did your store hit first?",
+    "hashtags": [
+      "ecommerce",
+      "shopifyplus",
+      "bigcommerce",
+      "woocommerce",
+      "replatforming"
+    ],
+    "first_comment": "The full comparison, with a side-by-side table and a five-step decision: https://virtina.com/outgrow-platform-which-limit/"
+  },
+  "instagram": {
+    "caption": "🚨 Outgrown your store? Name the wall before you pick a platform.\n\nMost owners shop by brand. The better question is which limit stopped you.\n\nHere are 4 walls stores hit:\n\n1️⃣ Checkout\nA rule you can't change. Advanced checkout control is Plus-only on Shopify.\n\n2️⃣ API\nSync lags behind orders. Shopify allows 100 points a second on standard plans, 1,000 on Plus.\n\n3️⃣ Catalog\nToo many variants. Shopify caps a product at 2,048.\n\n4️⃣ Ownership\nYou want the code. WooCommerce core is free, you pay for hosting and developers.\n\n💡 Quick test: if a plugin or better hosting fixes it, you may not need to move. Which wall did you hit?\n\n👉 Read the full comparison:\nhttps://virtina.com/outgrow-platform-which-limit/",
+    "hashtags": [
+      "ecommerce",
+      "shopifyplus",
+      "bigcommerce",
+      "woocommerce",
+      "replatforming",
+      "ecommercetips",
+      "onlinestore"
+    ]
+  },
+  "scene_concepts": [
+    "TRUE PHOTOGRAPH, square 1:1, bright natural daylight, premium editorial business photo. Close-up of a store founder (40s) in a bright warehouse office, both hands on his head in exasperated disbelief, staring at a laptop whose screen shows a big red banner reading 'PLAN LIMIT REACHED'. Behind him, out of focus, stacked shipping boxes and a busy packing team. Expressive, tack-sharp eyes, warm light, white and soft blue tones. Subject in the top 65 percent, calm softly blurred bottom 35 percent for text. No logos."
+  ],
+  "slides": [
+    {
+      "type": "poster",
+      "headline_top": "Outgrown Your Store?",
+      "headline_main": "Name The Wall First.",
+      "sub": "Checkout, API, catalog or ownership",
+      "cards": [
+        {
+          "label": "Checkout",
+          "detail": "A rule you can't change"
+        },
+        {
+          "label": "API",
+          "detail": "Sync lags behind orders"
+        },
+        {
+          "label": "Catalog",
+          "detail": "Too many variants"
+        },
+        {
+          "label": "Ownership",
+          "detail": "You want the code"
+        }
+      ],
+      "alt": "Store founder holds his head staring at a laptop showing Plan Limit Reached in a busy bright warehouse office"
+    }
+  ],
+  "state": {
+    "linkedin": {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7529105167980572672/",
+      "first_comment": true,
+      "posted": "2026-11-19",
+      "via": "browser"
+    },
+    "instagram": {
+      "url": "https://www.instagram.com/p/Df6tNaLBkxS/",
+      "ai_label": true,
+      "posted": "2026-11-19",
+      "via": "browser"
+    }
+  }
+}

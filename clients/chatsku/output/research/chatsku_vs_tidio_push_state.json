@@ -1,0 +1,26 @@
+{
+  "post_id": 4421,
+  "link": "https://chatsku.com/?p=4421",
+  "media": {
+    "featured": {
+      "id": 4417,
+      "url": "https://chatsku.com/wp-content/uploads/2026/11/chatsku-vs-tidio-featured.jpg",
+      "alt": "Sales manager reading two chats on one screen, a support question about an order and a buyer asking a price for 500 units"
+    },
+    "body1": {
+      "id": 4418,
+      "url": "https://chatsku.com/wp-content/uploads/2026/11/chatsku-vs-tidio-body1.jpg",
+      "alt": "Shopper on a sofa at night using a store support chat that offers Track order and Start a return after asking where her order is"
+    },
+    "body2": {
+      "id": 4419,
+      "url": "https://chatsku.com/wp-content/uploads/2026/11/chatsku-vs-tidio-body2.jpg",
+      "alt": "Contractor sends a quote request from a warehouse aisle at 9 pm and a sales manager reads the new 500-unit request the next morning"
+    },
+    "body3": {
+      "id": 4420,
+      "url": "https://chatsku.com/wp-content/uploads/2026/11/chatsku-vs-tidio-body3.jpg",
+      "alt": "Two desk trays labelled Support and Quote Requests in front of a support agent and a sales rep working side by side"
+    }
+  }
+}

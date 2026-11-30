@@ -1,0 +1,26 @@
+{
+  "post_id": 4175,
+  "link": "https://chatsku.com/?p=4175",
+  "media": {
+    "featured": {
+      "id": 4171,
+      "url": "https://chatsku.com/wp-content/uploads/2026/11/chatsku-vs-distro-featured.jpg",
+      "alt": "Distributor owner at a laptop weighing a rep desk quoting tool against a website catalog assistant, ChatSKU vs Distro"
+    },
+    "body1": {
+      "id": 4172,
+      "url": "https://chatsku.com/wp-content/uploads/2026/11/chatsku-vs-distro-body1.jpg",
+      "alt": "Inside sales rep at a laptop facing a long emailed parts list RFQ that must be retyped into the ERP, the rep-side quoting job"
+    },
+    "body2": {
+      "id": 4173,
+      "url": "https://chatsku.com/wp-content/uploads/2026/11/chatsku-vs-distro-body2.jpg",
+      "alt": "Contractor buyer at a laptop asking a distributor website catalog assistant a product question and adding items to a quote"
+    },
+    "body3": {
+      "id": 4174,
+      "url": "https://chatsku.com/wp-content/uploads/2026/11/chatsku-vs-distro-body3.jpg",
+      "alt": "Operations manager at a laptop ticking a checklist of needs such as emailed RFQs, live ERP prices and bills of materials"
+    }
+  }
+}

@@ -793,7 +793,7 @@ def qa(pack, cfg, source):
         allowed = HOUSE_EMOJI.sub('', text) if mode == 'house' else NUM_EMOJI.sub('', text) if mode == 'numbers' else text
         need(not EMOJI.search(allowed), '%s: emoji not allowed here' % label)
         in_comment = label.startswith('linkedin') and pack['canonical_url'] in (pack['linkedin'].get('first_comment') or '')
-        ig_no_url = label.startswith('instagram') and pack['instagram'].get('no_url')
+        ig_no_url = (label.startswith('instagram') and pack['instagram'].get('no_url')) or (label.startswith('linkedin') and pack['linkedin'].get('no_url'))  # user may ask for a post with no link
         need(pack['canonical_url'] in text or in_comment or ig_no_url, '%s: article URL missing' % label)
         if in_comment or ig_no_url:
             need(pack['canonical_url'] not in text, '%s: URL must not be in the caption body' % label)

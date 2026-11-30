@@ -1,0 +1,11 @@
+{
+ "client": "chatsku",
+ "slug": "chatsku-vs-intercom-fin-ig",
+ "slides": [
+  {
+   "type": "cover",
+   "headline": "Closed chat or quote request?",
+   "body": "Count what each chat left behind."
+  }
+ ]
+}

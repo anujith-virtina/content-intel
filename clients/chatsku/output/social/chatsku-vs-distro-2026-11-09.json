@@ -1,0 +1,76 @@
+{
+ "client": "chatsku",
+ "slug": "chatsku-vs-distro",
+ "date": "2026-11-09",
+ "wp_post_id": 4175,
+ "canonical_url": "https://chatsku.com/chatsku-vs-distro/",
+ "title": "ChatSKU vs Distro: which AI quoting tool fits your distributor?",
+ "approved": true,
+ "linkedin": {
+  "post": "Where does your quote get stuck?\nYou can find out in about a minute.\n\nPicture a distributor. This is an illustration, not a case study. It is mid-morning. A long parts list sits in an inbox, the phone is ringing, and the website is quiet.\n\nTick the statements that sound like your last week:\n\n1. Someone on my team retyped a request that came in by email.\n2. A quote waited while a person looked up items and checked prices.\n3. Buyers browsed my catalog pages and left without asking anything.\n\nHow to read it. Mostly 1 and 2 means the bottleneck is inside your team, at the quote desk and the ERP. That work sits behind your desk, and I am not built for it.\n\nMostly 3 means it is at your front door. That is my job. I answer buyers from your catalog files and take the quote request in chat. Your team reviews it and sends it back.\n\nMost teams can be live in about a day, with one line of code and no site rebuild.\n\nWhich statement did you tick first?",
+  "hashtags": [
+   "Manufacturing",
+   "Distribution",
+   "B2BeCommerce",
+   "QuoteRequest"
+  ],
+  "no_url": true
+ },
+ "instagram": {
+  "caption": "Where does your quote get stuck? A one-minute self-check.\n\nTick the statements that sound like your last week:\n\n1. Someone on my team retyped a request that came in by email.\n2. A quote waited while a person looked up items and checked prices.\n3. Buyers browsed my catalog pages and left without asking anything.\n\nMostly 1 and 2: the bottleneck is inside your team, at the quote desk and the ERP. I am not built for that work.\n\nMostly 3: it is at your front door, where buyers cannot get an answer. That is my job.\n\nI answer from your catalog files and take the quote request in chat. Your team reviews it and sends it back. Live in about a day, with one line of code and no site rebuild.\n\nWhich statement did you tick first?",
+  "hashtags": [
+   "Manufacturing",
+   "Distribution",
+   "B2BeCommerce",
+   "QuoteRequest"
+  ],
+  "no_url": true
+ },
+ "slides": [
+  {
+   "type": "poster",
+   "headline_top": "Where does your quote get stuck?",
+   "headline_main": "Check it in a minute",
+   "sub": "Three statements. Tick the ones that are true.",
+   "cards": [
+    {
+     "label": "Inside your team",
+     "detail": "Requests retyped by hand"
+    },
+    {
+     "label": "Quote desk and ERP",
+     "detail": "Items and prices checked by hand"
+    },
+    {
+     "label": "Website front door",
+     "detail": "Buyers leave without answers"
+    },
+    {
+     "label": "Your read-out",
+     "detail": "Mostly one pattern wins"
+    }
+   ],
+   "alt": "Miniature model of a distributor building with a quote desk and a front door, lit like a crafted diorama"
+  }
+ ],
+ "state": {
+  "linkedin": {
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7525453348670668800/",
+   "posted": "2026-11-09",
+   "format": "single image (diorama)",
+   "link": "none by user choice"
+  },
+  "instagram": {
+   "url": "https://www.instagram.com/p/DfgwbUzIJd0/",
+   "posted": "2026-11-09",
+   "format": "single image (diorama)",
+   "via": "Meta Business Suite composer"
+  },
+  "facebook": {
+   "url": "https://www.facebook.com/photo?fbid=122126689563268756",
+   "posted": "2026-11-09",
+   "format": "single image (diorama)",
+   "via": "Meta Business Suite composer"
+  }
+ }
+}

@@ -1,0 +1,115 @@
+{
+  "_note": "SEO research agent config. Set up 2026-11-27 from the user's brief. Runbook: .claude/commands/seo-run.md",
+  "report_doc": "https://docs.google.com/document/d/1jAOnZ2Y04ulDPnHYndfRfwM8UtniiW19i0JCvClS9KY/edit",
+  "cadence_days": 1,
+  "publish_mode": "publish_after_qa",
+  "_publish_mode": "User 2026-11-27: \"do same as other, why you need my approval\" -> new blogs are PUBLISHED once every QA gate passes (master manual stop gates, links 200, meta, schema, uniqueness), then social for that client. No approval wait.",
+  "limits": {
+    "new_content_per_full_site_per_run": 1,
+    "new_keywords_per_full_site_per_run": 2,
+    "serp_checks_per_site_per_run": 5,
+    "_limits": "Keeps each daily run to a size that finishes reliably. The user can raise these.",
+    "_note": "User 2026-11-27 (corrected): about 10 tasks per SITE per run as a guide, not compulsory. Go above or below as the site needs. Never skip a Needs Attention item. No fixed quotas for new keywords or content. Goal: every site neat, clear, optimized, ranking higher, missed opportunities fixed.",
+    "tasks_per_site_per_run_guide": 10,
+    "_new_keywords": "User 2026-11-27: never skip new keyword research. Every run, every full site: research new keywords (verified data, source named), pick ones that fit the product and that no existing page owns, write a blog draft for the best one (no duplication), then track its position every run until it ranks in the top 10. Report progress on every tracked new keyword to the user."
+  },
+  "thresholds": {
+    "bounce_rate_pct": 70,
+    "_bounce": "GA4 has no bounce rate column in onsite; bounce = 100 - engagement rate. Flag a page when bounce > 70 (engagement < 30%) AND it has >= 30 sessions in the window.",
+    "min_sessions_for_bounce_flag": 30,
+    "clicks_drop_pct": 30,
+    "impressions_drop_pct": 30,
+    "min_base_clicks": 10,
+    "min_base_impressions": 300,
+    "position_drop": 3,
+    "_drops": "Compare the last 28 days with the previous 28 (onsite default). A drop needs the base to clear the minimum so tiny numbers are not flagged."
+  },
+  "sources": {
+    "onsite": "Primary. https://onsite.so/sites/{slug} (Overview, GA4, Insights, Rank tracking, Indexing, Alerts). Signed in through the user's Chrome.",
+    "gsc": "Search Console data comes through onsite. The Chrome Google account on search.google.com only has vestisboutique, so do not use the GSC UI for these sites.",
+    "ahrefs": "Optional. app.ahrefs.com is NOT signed in (2026-11-27). Use it only if a session exists. Never type a password. Say in the report when Ahrefs data was unavailable."
+  },
+  "sites": [
+    {
+      "key": "virtina",
+      "domain": "virtina.com",
+      "onsite_slug": "virtina-com-4",
+      "mode": "full",
+      "client": "virtina",
+      "wp": "virtina"
+    },
+    {
+      "key": "chatsku",
+      "domain": "chatsku.com",
+      "onsite_slug": "chatsku-com",
+      "mode": "full",
+      "client": "chatsku",
+      "wp": "chatsku"
+    },
+    {
+      "key": "ecm",
+      "domain": "eldercarematters.com",
+      "onsite_slug": "eldercarematters-com",
+      "mode": "full",
+      "client": "eldercarematters",
+      "wp": "ecm"
+    },
+    {
+      "key": "rainmaker",
+      "domain": "rainmaker.uno",
+      "onsite_slug": "rainmaker-uno",
+      "mode": "full",
+      "client": null,
+      "wp": "rainmaker",
+      "_mode": "User 2026-11-27 sent a WP application password (in .env as RAINMAKER_WP_*, admin user 2). Fixes run now. New blog content needs a clients/rainmaker folder (style, audience, rules) first; build it from the live site."
+    },
+    {
+      "key": "eldercareguild",
+      "domain": "eldercareguild.com",
+      "onsite_slug": "eldercareguild-com",
+      "mode": "hold",
+      "client": null,
+      "wp": null,
+      "_mode": "User 2026-11-27: ON HOLD until their WordPress logins arrive. Skip all collection and work; the report shows them as on hold."
+    },
+    {
+      "key": "tribelistings",
+      "domain": "tribelistings.com",
+      "onsite_slug": "tribelistings-com-2",
+      "mode": "hold",
+      "client": null,
+      "wp": null,
+      "_mode": "User 2026-11-27: ON HOLD until their WordPress logins arrive. Skip all collection and work; the report shows them as on hold."
+    }
+  ],
+  "_duplicate_onsite_entries": "onsite also has virtina-com, virtina-com-2 (http, empty), virtina-com-3 (https prefix), chatsku-com-2 (http, empty), tribelistings-com (https prefix). Use the slugs above (domain property where one exists).",
+  "_cadence": "User 2026-11-27: run DAILY (changed from every 2 days).",
+  "task_dashboard": {
+    "url": "https://seo-dashboard-e8hw.onrender.com/",
+    "auth": "Chrome session (already signed in; never type a password)",
+    "site_names": {
+      "virtina": "Virtina",
+      "chatsku": "ChatSKU",
+      "ecm": "ECM",
+      "eldercareguild": "Elder Care Guild",
+      "tribelistings": "Tribe Listings",
+      "rainmaker": "Rainmaker"
+    },
+    "types": [
+      "New blog",
+      "New page",
+      "Supporting content",
+      "Keyword recovery",
+      "Bounce fix",
+      "Alert"
+    ],
+    "statuses": [
+      "Planned",
+      "In progress",
+      "Draft ready",
+      "Done",
+      "Open",
+      "Resolved"
+    ]
+  }
+}

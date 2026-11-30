@@ -149,7 +149,7 @@ Rules:
 ## Template G — Body image block
 
 ```html
-<span style="display:block;margin:20px 0;"><img alt="{{ALT_TEXT}}" data-id="{{MEDIA_ID}}" width="670" data-init-width="670" height="352" data-init-height="352" title="" loading="lazy" src="{{IMAGE_URL}}" data-width="670" data-height="352" style="aspect-ratio: auto 670 / 352;max-width:100%;"></span>
+<span style="display:block;margin:20px 0;"><img alt="{{ALT_TEXT}}" data-id="{{MEDIA_ID}}" width="860" data-init-width="860" height="452" data-init-height="452" title="" loading="lazy" src="{{IMAGE_URL}}" data-width="860" data-height="452" style="aspect-ratio: auto 860 / 452;max-width:100%;"></span>
 ```
 
 Rules:

@@ -1,0 +1,106 @@
+{
+ "site": "virtina",
+ "window": {
+  "current": "Oct 29 - Nov 25, 2026 (GSC) / Oct 30 - Nov 26 (GA4)",
+  "previous": "Oct 1 - Oct 28, 2026"
+ },
+ "totals": {
+  "clicks": 1700,
+  "clicks_prev": 1400,
+  "impressions": 461800,
+  "impressions_prev": 398100,
+  "ctr": 0.37,
+  "ctr_prev": 0.36,
+  "position": 18.4,
+  "position_prev": 15.7
+ },
+ "ga4": {
+  "sessions": 2600,
+  "sessions_prev": 2000,
+  "engagement_rate": 44.2,
+  "engagement_rate_prev": 60.9
+ },
+ "pages": [
+  {
+   "url": "https://virtina.com/best-ecommerce-websites/",
+   "clicks": 1000,
+   "clicks_prev": 1087,
+   "impressions": 144000,
+   "impressions_prev": 167442
+  },
+  {
+   "url": "https://virtina.com/high-risk-payment-processing-ecommerce-businesses/",
+   "clicks": 88,
+   "clicks_prev": 48,
+   "impressions": 26200,
+   "impressions_prev": 16273
+  },
+  {
+   "url": "https://virtina.com/magento-migration-services/",
+   "clicks": 65,
+   "clicks_prev": 1,
+   "impressions": 9800,
+   "impressions_prev": 5600
+  },
+  {
+   "url": "https://virtina.com/",
+   "clicks": 29,
+   "clicks_prev": 31,
+   "impressions": 9500,
+   "impressions_prev": 7724
+  },
+  {
+   "url": "https://virtina.com/hire-the-best-shopify-developers/",
+   "clicks": 21,
+   "clicks_prev": 1,
+   "impressions": 7400,
+   "impressions_prev": 6116
+  },
+  {
+   "url": "https://virtina.com/gun-store-ecommerce-platforms-comparison/",
+   "clicks": 4,
+   "clicks_prev": 14,
+   "impressions": 5700,
+   "impressions_prev": 3800,
+   "fix": "Impressions up 50% but clicks down 71%: the title and meta no longer win the click. Rewrite the title and description around the query and check who now ranks above. Falls inside the Google November 2026 core update (Nov 10-24, shown in onsite)."
+  },
+  {
+   "url": "https://virtina.com/ecommerce-ada-compliance/",
+   "clicks": 0,
+   "clicks_prev": null,
+   "impressions": 869,
+   "impressions_prev": 2172,
+   "fix": "Impressions down 60% and no clicks. Check the page is still indexed, refresh it with current ADA and WCAG specifics, and add internal links from service pages. Falls inside the Google November 2026 core update (Nov 10-24, shown in onsite)."
+  },
+  {
+   "url": "https://virtina.com/shopify-vape-store-woocommerce-migration/",
+   "clicks": 23,
+   "clicks_prev": 32,
+   "impressions": 1200,
+   "impressions_prev": 1143
+  }
+ ],
+ "keywords": [],
+ "ai": {
+  "ai_overview": [],
+  "citations": [
+   {
+    "query": "AI assistants (GA4)",
+    "feature": "Visits from AI answers",
+    "result": "10 sessions, 0.4% of all (ChatGPT 9, Gemini 1). Top landing: home 6, /ecommerce-website-redesign-cost/ 2",
+    "checked": "2026-11-27 onsite"
+   }
+  ],
+  "paa": []
+ },
+ "sources": {
+  "onsite (GSC + GA4)": true,
+  "Ahrefs": false,
+  "Google SERP check": false
+ },
+ "notes": [
+  "Avg. position went from 15.7 to 18.4 while clicks rose 19%. About 9K keywords stopped ranking (vs about 5.9K before), mostly consumer \"online shopping sites\" queries on /best-ecommerce-websites/, which are low value for an agency. Falls inside the Google November 2026 core update (Nov 10-24, shown in onsite).",
+  "Bounce rate rose from 39.1% to 55.8% and engagement time fell 51%. Still under the 70% limit.",
+  "onsite shows bounce for the whole site only, not per page, so per-page bounce flags are not possible yet."
+ ]
+}

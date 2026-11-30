@@ -1,0 +1,73 @@
+{
+ "client": "eldercarematters",
+ "slug": "pace-program-social",
+ "date": "2026-11-26",
+ "wp_post_id": 284765,
+ "canonical_url": "https://eldercarematters.com/pace-program-for-parent-at-home/",
+ "title": "What Is PACE, and Could It Help Your Parent Stay at Home?",
+ "approved": false,
+ "kind": "per-channel",
+ "concept": "IG: photo cover with maroon label + 2 cream checklist cards (new layout, not the maroon band or quote card used before). FB: 4:5 porch photo with a maroon caption strip (previous FB posts were text-free photos).",
+ "instagram": {
+  "kind": "carousel",
+  "caption": "Your parent needs daily help and says they are not moving.\n\nThere is an in-between option many families never hear about. It is called PACE, and it is not offered everywhere.\n\nThe first job is finding out if it exists near your parent. Swipe for the questions to ask on that first call.\n\nRead the full guide:\nhttps://eldercarematters.com/pace-program-for-parent-at-home/",
+  "hashtags": [
+   "ElderCare",
+   "FamilyCaregivers",
+   "SeniorCare",
+   "AgingParents",
+   "AgingInPlace"
+  ]
+ },
+ "instagram_slides": [
+  {
+   "type": "cover",
+   "headline": "Wants to stay home? Ask about PACE.",
+   "sub": "One call can tell you if it is offered nearby.",
+   "alt": "An older man with a coffee mug smiles out his front window at home while his adult daughter sits close beside him"
+  },
+  {
+   "type": "checklist",
+   "title": "Ask on the first call",
+   "bullets": [
+    "Is my parent's address in your service area?",
+    "What are the eligibility conditions here?",
+    "What is covered?"
+   ],
+   "alt": "Checklist card titled Ask on the first call, listing three questions to ask a PACE organization"
+  },
+  {
+   "type": "checklist",
+   "title": "Is one call worth it?",
+   "bullets": [
+    "Your parent is 55 or older",
+    "Your parent needs a lot of daily help",
+    "They could live safely at home with support"
+   ],
+   "alt": "Checklist card titled Is one call worth it, listing three points to consider before calling about PACE"
+  }
+ ],
+ "facebook": {
+  "kind": "single",
+  "strip": "Could PACE help your parent stay home?",
+  "post": "Has anyone here looked into PACE?\n\nIt is a Medicare and Medicaid program for adults 55 and older who qualify for nursing home level care but can live safely at home. A care team coordinates their medical and daily-living care, and much of it happens at a day center.\n\nThe catch is that PACE is not offered everywhere. Your parent's address has to fall inside a PACE organization's service area, and states and organizations can add their own conditions.\n\nSo the first step is a simple call. Ask the Eldercare Locator at 1-800-677-1116, or your state Medicaid agency, whether PACE serves your parent's address.\n\nOnly an assessment can say whether your parent qualifies.\n\nDid anyone in your family find this option, or hear about it too late? What would you ask on that first call?\n\nhttps://eldercarematters.com/pace-program-for-parent-at-home/",
+  "hashtags": [
+   "ElderCare",
+   "FamilyCaregivers",
+   "AgingInPlace"
+  ],
+  "alt": "An older woman in a porch chair laughs with her granddaughter sitting on the step beside her at home"
+ },
+ "state": {
+  "instagram": {
+   "posted": "2026-11-26",
+   "url": "https://www.instagram.com/p/DgM3H9AJtoy/",
+   "route": "meta-business-suite"
+  },
+  "facebook": {
+   "posted": "2026-11-26",
+   "url": "https://www.facebook.com/100028486698990/posts/1942673130025558",
+   "route": "meta-business-suite"
+  }
+ }
+}

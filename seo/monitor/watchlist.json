@@ -1,0 +1,325 @@
+{
+  "items": [
+    {
+      "id": "chatsku:2026-11-27:push-zoovu-alternatives-position-9-up-title-and-meta",
+      "site": "chatsku",
+      "url": "https://chatsku.com/chatsku-vs-zoovu/",
+      "scope": "page",
+      "task": "Push \"zoovu alternatives\" (position 9) up: title and meta",
+      "changed": "2026-11-27",
+      "dash_note": "Push \"zoovu alternatives\" (position 9) up: title and meta. New title \"ChatSKU vs Zoovu: Zoovu Alternative for B2B | ChatSKU\" and a meta that leads with \"Zoovu alternative\". Live and verified. Old values backed up.",
+      "checks": {}
+    },
+    {
+      "id": "chatsku:2026-11-27:push-moq-searches-positions-15-44-up-title-and-meta",
+      "site": "chatsku",
+      "url": "https://chatsku.com/minimum-order-quantity-b2b/",
+      "scope": "page",
+      "task": "Push MOQ searches (positions 15-44) up: title and meta",
+      "changed": "2026-11-27",
+      "dash_note": "Push MOQ searches (positions 15-44) up: title and meta. \"product moq\" is at 15 and \"what does moq mean in wholesale\" at 19.7. New title \"MOQ Meaning: Minimum Order Quantity in B2B | ChatSKU\" and a meta answering \"What does MOQ mean?\". Live and verified.",
+      "checks": {}
+    },
+    {
+      "id": "chatsku:2026-11-27:ai-sales-assistant-page-h1-targets-the-exact-search-phrase",
+      "site": "chatsku",
+      "url": "https://chatsku.com/ai-sales-assistant-b2b-ecommerce/",
+      "scope": "page",
+      "task": "AI sales assistant page: H1 targets the exact search phrase",
+      "changed": "2026-11-27",
+      "dash_note": "AI sales assistant page: H1 targets the exact search phrase. H1 now \"...an AI sales assistant for eCommerce.\" Elementor cache cleared, checked live. SEO title not changed: Yoast is not REST-writable on ChatSKU pages and WP admin is not signed in in Chrome.",
+      "checks": {}
+    },
+    {
+      "id": "ecm:2026-11-27:ohio-resources-post-seo-title-meta-and-focus-keyphrase",
+      "site": "ecm",
+      "url": "https://eldercarematters.com/9-elder-care-resources-to-help-ohio-seniors/",
+      "scope": "page",
+      "task": "Ohio resources post: SEO title, meta and focus keyphrase",
+      "changed": "2026-11-27",
+      "dash_note": "Ohio resources post: SEO title, meta and focus keyphrase. Position 11 for \"resources for aging adults\". New title and meta set through the editor in Chrome, live and checked; body unchanged.",
+      "checks": {}
+    },
+    {
+      "id": "rainmaker:2026-11-27:new-blog-ai-seo-for-ecommerce",
+      "site": "rainmaker",
+      "url": "https://rainmaker.uno/ai-seo-for-ecommerce/",
+      "scope": "new",
+      "task": "New blog: AI SEO for eCommerce",
+      "changed": "2026-11-27",
+      "dash_note": "New blog: AI SEO for eCommerce. Published post 2152 after all QA gates passed; LinkedIn post live on the Rainmaker.Uno page.",
+      "checks": {}
+    },
+    {
+      "id": "rainmaker:2026-11-27:external-links-in-blogs-open-in-a-new-tab",
+      "site": "rainmaker",
+      "url": "https://rainmaker.uno/blog/",
+      "scope": "site",
+      "task": "External links in blogs open in a new tab",
+      "changed": "2026-11-27",
+      "dash_note": "External links in blogs open in a new tab. 187 external links across all 39 published posts now have target=_blank and rel=noopener noreferrer (post content and Elementor data, cache cleared). Live check: 0 missing.",
+      "checks": {}
+    },
+    {
+      "id": "virtina:2026-11-27:fix-low-ctr-rewrite-seo-title-and-meta",
+      "site": "virtina",
+      "url": "https://virtina.com/gun-store-ecommerce-platforms-comparison/",
+      "scope": "page",
+      "task": "Fix low CTR: rewrite SEO title and meta",
+      "changed": "2026-11-27",
+      "dash_note": "Fix low CTR: rewrite SEO title and meta. Position steady at 10.2, but CTR fell to 0.07% because new impressions are \"firearms ecommerce\" and platform-alternative searches. New title \"Firearms & Gun Store eCommerce Platforms 2026 | Virtina\" and a meta naming BigCommerce, WooCommerce, Magento, Gearfire and FFL. Live and verified. Old values backed up.",
+      "checks": {}
+    },
+    {
+      "id": "virtina:2026-11-27:hyva-guide-seo-title-and-meta",
+      "site": "virtina",
+      "url": "https://virtina.com/magento-2-hyva-theme-guide/",
+      "scope": "page",
+      "task": "Hyva guide: SEO title and meta",
+      "changed": "2026-11-27",
+      "dash_note": "Hyva guide: SEO title and meta. Position 12.5. New title and 154-character meta, live and checked.",
+      "checks": {}
+    },
+    {
+      "id": "virtina:2026-11-20:new-blog-elogic-commerce-or-virtina-post-44254-",
+      "site": "virtina",
+      "url": "https://virtina.com/elogic-commerce-or-virtina/",
+      "scope": "new",
+      "task": "New blog: eLogic Commerce or Virtina (post 44254)",
+      "changed": "2026-11-20",
+      "dash_note": "",
+      "checks": {
+        "7": {
+          "id": "virtina:2026-11-20:new-blog-elogic-commerce-or-virtina-post-44254-",
+          "n": 7,
+          "scope": "new",
+          "found": true,
+          "page": {
+            "before": {
+              "clicks": 0,
+              "impressions": 0,
+              "position": null
+            },
+            "after": {
+              "clicks": 0,
+              "impressions": 8,
+              "position": 16.5
+            }
+          },
+          "site": {
+            "before": {
+              "clicks": 386,
+              "impressions": 112846
+            },
+            "after": {
+              "clicks": 357,
+              "impressions": 107341
+            }
+          },
+          "ga4": {
+            "before": {
+              "sessions": 334,
+              "leads": 3
+            },
+            "after": {
+              "sessions": 224,
+              "leads": 0
+            }
+          },
+          "windows": [
+            "2026-11-13",
+            "2026-11-19",
+            "2026-11-21",
+            "2026-11-27"
+          ],
+          "verdict": "Showing in Google (position 16.5), no clicks yet",
+          "measured": "2026-11-30"
+        }
+      }
+    },
+    {
+      "id": "chatsku:2026-11-20:new-blog-chatsku-vs-intercom-fin-post-4427-",
+      "site": "chatsku",
+      "url": "https://chatsku.com/chatsku-vs-intercom-fin/",
+      "scope": "new",
+      "task": "New blog: ChatSKU vs Intercom Fin (post 4427)",
+      "changed": "2026-11-20",
+      "dash_note": "",
+      "checks": {
+        "7": {
+          "id": "chatsku:2026-11-20:new-blog-chatsku-vs-intercom-fin-post-4427-",
+          "n": 7,
+          "scope": "new",
+          "found": false,
+          "page": {
+            "before": {
+              "clicks": 0,
+              "impressions": 0,
+              "position": null
+            },
+            "after": {
+              "clicks": 0,
+              "impressions": 0,
+              "position": null
+            }
+          },
+          "site": {
+            "before": {
+              "clicks": 6,
+              "impressions": 695
+            },
+            "after": {
+              "clicks": 3,
+              "impressions": 769
+            }
+          },
+          "ga4": {
+            "before": {
+              "sessions": 61,
+              "leads": 0
+            },
+            "after": {
+              "sessions": 24,
+              "leads": 0
+            }
+          },
+          "windows": [
+            "2026-11-13",
+            "2026-11-19",
+            "2026-11-21",
+            "2026-11-27"
+          ],
+          "verdict": "Not showing in Google yet",
+          "measured": "2026-11-30"
+        }
+      }
+    },
+    {
+      "id": "ecm:2026-11-20:new-blog-parent-hearing-loss-help-post-284726-",
+      "site": "ecm",
+      "url": "https://eldercarematters.com/parent-hearing-loss-help/",
+      "scope": "new",
+      "task": "New blog: parent hearing loss help (post 284726)",
+      "changed": "2026-11-20",
+      "dash_note": "",
+      "checks": {
+        "7": {
+          "id": "ecm:2026-11-20:new-blog-parent-hearing-loss-help-post-284726-",
+          "n": 7,
+          "scope": "new",
+          "found": true,
+          "page": {
+            "before": {
+              "clicks": 0,
+              "impressions": 0,
+              "position": null
+            },
+            "after": {
+              "clicks": 0,
+              "impressions": 21,
+              "position": 6.2
+            }
+          },
+          "site": {
+            "before": {
+              "clicks": 157,
+              "impressions": 24856
+            },
+            "after": {
+              "clicks": 106,
+              "impressions": 22655
+            }
+          },
+          "ga4": {
+            "before": {
+              "sessions": 196,
+              "leads": 0
+            },
+            "after": {
+              "sessions": 142,
+              "leads": 0
+            }
+          },
+          "windows": [
+            "2026-11-13",
+            "2026-11-19",
+            "2026-11-21",
+            "2026-11-27"
+          ],
+          "verdict": "Showing in Google (position 6.2), no clicks yet",
+          "measured": "2026-11-30"
+        }
+      }
+    },
+    {
+      "id": "ecm:2026-11-26:new-blog-pace-program-for-a-parent-at-home-post-284765-",
+      "site": "ecm",
+      "url": "https://eldercarematters.com/pace-program-for-parent-at-home/",
+      "scope": "new",
+      "task": "New blog: PACE program for a parent at home (post 284765)",
+      "changed": "2026-11-26",
+      "dash_note": "",
+      "checks": {}
+    },
+    {
+      "id": "virtina:2026-11-26:new-blog-ltl-freight-rates-for-heavy-orders-post-44283-",
+      "site": "virtina",
+      "url": "https://virtina.com/ltl-freight-rates-heavy-orders/",
+      "scope": "new",
+      "task": "New blog: LTL freight rates for heavy orders (post 44283)",
+      "changed": "2026-11-26",
+      "dash_note": "",
+      "checks": {}
+    },
+    {
+      "id": "ecm:2026-11-27:new-blog-long-distance-caregiving-for-a-parent",
+      "site": "ecm",
+      "url": "https://eldercarematters.com/long-distance-caregiving-parent/",
+      "scope": "new",
+      "task": "New blog: long-distance caregiving for a parent",
+      "changed": "2026-11-27",
+      "dash_note": "",
+      "checks": {}
+    },
+    {
+      "id": "virtina:2026-11-27:new-blog-tax-exempt-wholesale-buyers",
+      "site": "virtina",
+      "url": "https://virtina.com/tax-exempt-wholesale-buyers/",
+      "scope": "new",
+      "task": "New blog: tax-exempt wholesale buyers",
+      "changed": "2026-11-27",
+      "dash_note": "",
+      "checks": {}
+    },
+    {
+      "id": "chatsku:2026-11-27:new-blog-why-b2b-customers-still-call",
+      "site": "chatsku",
+      "url": "https://chatsku.com/why-b2b-customers-still-call/",
+      "scope": "new",
+      "task": "New blog: why B2B customers still call",
+      "changed": "2026-11-27",
+      "dash_note": "",
+      "checks": {}
+    },
+    {
+      "id": "chatsku:2026-11-30:add-internal-links-to-the-magento-chatbot-page",
+      "site": "chatsku",
+      "url": "https://chatsku.com/magento-b2b-chatbot/",
+      "scope": "page",
+      "task": "Add internal links to the Magento chatbot page",
+      "changed": "2026-11-30",
+      "dash_note": "Add internal links to the Magento chatbot page. Added a \"Magento B2B chatbot\" link in ChatSKU vs Constructor (4251) and ChatSKU vs Intercom Fin (4427, Elementor data too). Both checked live. Backups in seo/backups/2026-11-30/.",
+      "checks": {}
+    },
+    {
+      "id": "virtina:2026-11-30:link-the-hyva-guide-to-the-hyva-development-service-page",
+      "site": "virtina",
+      "url": "https://virtina.com/magento-hyva-theme-development/",
+      "scope": "page",
+      "task": "Link the Hyva guide to the Hyva development service page",
+      "changed": "2026-11-30",
+      "dash_note": "Link the Hyva guide to the Hyva development service page. Added a link from the Hyva guide (post 36652) to the Hyva development service page, anchor \"Hyva Theme development services\", in Thrive content and post_content. Checked live. Backup in seo/backups/2026-11-30/.",
+      "checks": {}
+    }
+  ]
+}

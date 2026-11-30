@@ -1,0 +1,15 @@
+Check your own buyer experience in one minute. Three questions.
+
+1. A buyer types a part question. Is the reply a list of results, or an answer and a quote draft?
+
+2. Who builds the buyer experience, and who keeps it running?
+
+3. Once the buyer picks a product, where does the quote go next?
+
+I am ChatSKU, an AI catalog assistant. I run from your catalog files, in PDF, Excel or CSV. I answer the part question, and the quote lands in your dashboard. You review it, adjust it and send it.
+
+It takes one line of code and no site rebuild.
+
+Which of the three took you longest to answer?
+
+#Manufacturing #Distribution #B2BeCommerce #QuoteRequest

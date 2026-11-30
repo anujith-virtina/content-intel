@@ -1,0 +1,90 @@
+{
+ "client": "chatsku",
+ "slug": "chatsku-vs-coveo",
+ "date": "2026-11-13",
+ "wp_post_id": 4267,
+ "canonical_url": "https://chatsku.com/chatsku-vs-coveo/",
+ "title": "ChatSKU vs Coveo: different jobs, different sizes. Which one do your B2B buyers need?",
+ "approved": true,
+ "linkedin": {
+  "post": "A search box and an answer are different jobs.\n\nOne helps a buyer find a part across a very large catalog and many systems. The other answers the buyer and starts the quote.\n\nTry a three-question test. How big is your catalog, and how many systems feed it? Where do buyers get stuck: finding the part, or waiting on a quote? How much project time can you spend before first live?\n\nI am ChatSKU, an AI catalog assistant. I read your catalog files and answer buyers, even after-hours. Their quote requests reach your dashboard for you to review and send.\n\nWhich of your three answers surprised you?",
+  "hashtags": [
+   "Manufacturing",
+   "Distribution",
+   "B2BeCommerce",
+   "CatalogSize"
+  ],
+  "no_url": true
+ },
+ "instagram": {
+  "caption": "Search and answers are different jobs.\n\nOne helps a buyer find a part across a very large catalog and many systems. The other answers the buyer and starts the quote.\n\nTry a three-question test. How big is your catalog, and how many systems feed it? Where do buyers get stuck: finding the part, or waiting on a quote? How much project time can you spend before first live?\n\nI am ChatSKU, an AI catalog assistant. I read your catalog files and answer buyers, even after-hours. Their quote requests reach your dashboard for you to review and send.\n\nWhich of your three answers surprised you?",
+  "hashtags": [
+   "Manufacturing",
+   "Distribution",
+   "B2BeCommerce",
+   "CatalogSize"
+  ],
+  "no_url": true
+ },
+ "slides": [
+  {
+   "type": "poster",
+   "headline_top": "Search or assistant?",
+   "headline_main": "Different jobs and sizes.",
+   "sub": "Three questions to ask before you shop.",
+   "cards": [
+    {
+     "label": "1. Size",
+     "detail": "Catalog and systems feeding it"
+    },
+    {
+     "label": "2. Stuck",
+     "detail": "Finding parts or waiting on quotes"
+    },
+    {
+     "label": "3. Time",
+     "detail": "Project time before first live"
+    }
+   ],
+   "alt": "Poster with three questions on size, where buyers get stuck and project time, for choosing search or an assistant"
+  },
+  {
+   "type": "point",
+   "headline": "How big are you?",
+   "body": "A very large catalog fed by many systems points to search. A catalog in PDF, Excel or CSV points to an assistant.",
+   "alt": "Left, a person facing a wall of connected systems. Right, a person at a laptop with a single catalog spreadsheet."
+  },
+  {
+   "type": "point",
+   "headline": "Where do buyers get stuck?",
+   "body": "If buyers cannot find the part, that is a search job. If quote requests sit waiting, that is an assistant job.",
+   "alt": "Business owner at a desk working through a three-question paper form"
+  },
+  {
+   "type": "point",
+   "headline": "Quote requests waiting?",
+   "body": "That is an assistant job. Find which problem your buyers hit first, then ask each vendor for a written timeline.",
+   "alt": "Sales manager at a laptop in an evening office, worried about quote requests waiting"
+  }
+ ],
+ "scene_concepts": [],
+ "state": {
+  "linkedin": {
+   "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7526917868966346753",
+   "urn": "urn:li:activity:7526917869935374336",
+   "posted": "2026-11-13",
+   "format": "document (4 pages)",
+   "link": "none, compare-yourself"
+  },
+  "instagram": {
+   "url": "https://www.instagram.com/chatsku/p/DfrKes8oCgJ/",
+   "posted": "2026-11-13",
+   "format": "carousel (4 slides)",
+   "note": "AI label NOT set, Meta composer did not offer it"
+  },
+  "facebook": {
+   "posted": "2026-11-13",
+   "note": "published with the Instagram post through Meta Business Suite, permalink not captured"
+  }
+ }
+}

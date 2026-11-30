@@ -1,0 +1,255 @@
+{
+ "client": "chatsku",
+ "geo": "US",
+ "timeframe": "today 12-m",
+ "date": "2026-11-12",
+ "seeds": [
+  {
+   "seed": "rfq software",
+   "top": [
+    {
+     "query": "rfq management software",
+     "value": 100
+    }
+   ],
+   "rising": [],
+   "momentum": {
+    "recent4w": 7.5,
+    "prior8w": 0.0,
+    "change_pct": null
+   },
+   "error": null
+  },
+  {
+   "seed": "request for quote",
+   "top": [
+    {
+     "query": "request for quote template",
+     "value": 100
+    },
+    {
+     "query": "rfq request for quote",
+     "value": 72
+    },
+    {
+     "query": "fishing",
+     "value": 20
+    },
+    {
+     "query": "walmart near me",
+     "value": 15
+    },
+    {
+     "query": "swimming",
+     "value": 11
+    },
+    {
+     "query": "museums",
+     "value": 10
+    }
+   ],
+   "rising": [
+    {
+     "query": "walmart near me",
+     "value": 43550
+    },
+    {
+     "query": "museums",
+     "value": 27750
+    },
+    {
+     "query": "fishing",
+     "value": 150
+    }
+   ],
+   "momentum": {
+    "recent4w": 32.0,
+    "prior8w": 27.6,
+    "change_pct": 15.8
+   },
+   "error": null
+  },
+  {
+   "seed": "b2b ordering",
+   "top": [
+    {
+     "query": "b2b ordering platform",
+     "value": 100
+    }
+   ],
+   "rising": [],
+   "momentum": {
+    "recent4w": 13.8,
+    "prior8w": 0.0,
+    "change_pct": null
+   },
+   "error": null
+  },
+  {
+   "seed": "product catalog software",
+   "top": [
+    {
+     "query": "product catalog management software",
+     "value": 100
+    }
+   ],
+   "rising": [],
+   "momentum": {
+    "recent4w": 17.8,
+    "prior8w": 0.0,
+    "change_pct": null
+   },
+   "error": null
+  },
+  {
+   "seed": "ai catalog chatbot",
+   "top": [],
+   "rising": [],
+   "momentum": {
+    "recent4w": 0.0,
+    "prior8w": 0.0,
+    "change_pct": null
+   },
+   "error": null
+  },
+  {
+   "seed": "b2b quote software",
+   "top": [],
+   "rising": [],
+   "momentum": {
+    "recent4w": 4.8,
+    "prior8w": 0.0,
+    "change_pct": null
+   },
+   "error": null
+  },
+  {
+   "seed": "quote request form",
+   "top": [],
+   "rising": [],
+   "momentum": {
+    "recent4w": 7.8,
+    "prior8w": 8.5,
+    "change_pct": -8.8
+   },
+   "error": null
+  },
+  {
+   "seed": "b2b ecommerce chatbot",
+   "top": [],
+   "rising": [],
+   "momentum": {
+    "recent4w": 0.0,
+    "prior8w": 0.0,
+    "change_pct": null
+   },
+   "error": null
+  },
+  {
+   "seed": "ai product search",
+   "top": [
+    {
+     "query": "ai news",
+     "value": 100
+    },
+    {
+     "query": "google ai news",
+     "value": 27
+    },
+    {
+     "query": "ai news today",
+     "value": 26
+    },
+    {
+     "query": "events",
+     "value": 21
+    },
+    {
+     "query": "coffee",
+     "value": 17
+    },
+    {
+     "query": "careers",
+     "value": 14
+    },
+    {
+     "query": "books",
+     "value": 13
+    },
+    {
+     "query": "calendar",
+     "value": 12
+    }
+   ],
+   "rising": [
+    {
+     "query": "walmart near me",
+     "value": 47500
+    },
+    {
+     "query": "research dossier for target company",
+     "value": 19600
+    },
+    {
+     "query": "best time to visit maldives",
+     "value": 15000
+    },
+    {
+     "query": "which of the following tasks is a good candidate for research mode? reformatting a pdf file conducting comprehensive market analysis brainstorming product codenames redlining legal documents",
+     "value": 11800
+    },
+    {
+     "query": "best laptop for work",
+     "value": 11100
+    },
+    {
+     "query": "how to bake a cake",
+     "value": 10850
+    },
+    {
+     "query": "how to change default search engine",
+     "value": 10700
+    },
+    {
+     "query": "what data can claude access through connectors? only data you have permission to access all data in the connected service only data created in the last 30 days only docs that have been individually shared with anthropic",
+     "value": 10600
+    }
+   ],
+   "momentum": {
+    "recent4w": 13.2,
+    "prior8w": 13.2,
+    "change_pct": 0.0
+   },
+   "error": null
+  },
+  {
+   "seed": "catalog chatbot",
+   "top": [],
+   "rising": [],
+   "momentum": {
+    "recent4w": 0.0,
+    "prior8w": 0.0,
+    "change_pct": null
+   },
+   "error": null
+  },
+  {
+   "seed": "b2b sales chatbot",
+   "top": [],
+   "rising": [],
+   "momentum": null,
+   "error": null
+  },
+  {
+   "seed": "pdf catalog to website",
+   "top": [],
+   "rising": [],
+   "momentum": {
+    "recent4w": 0.0,
+    "prior8w": 3.8,
+    "change_pct": -100.0
+   },
+   "error": null
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "client": "virtina",
+ "slug": "leaving-magento-what-moves-breaks",
+ "date": "2026-11-06",
+ "wp_post_id": 43876,
+ "canonical_url": "https://virtina.com/leaving-magento-what-moves-breaks/",
+ "title": "Magento to WooCommerce migration: what moves, what breaks, and when to stay",
+ "approved": false,
+ "linkedin": {
+  "post": "The products moved.\nThe customers can't log in.\n\nPicture launch morning. The new store is live and the catalog looks perfect.\n\nThis is an illustrative scene, not a client result.\n\nA buyer types her password. Nothing happens.\n\nShe clicks an old bookmark. Page not found.\n\nThe data moved. The doors didn't.\n\nThree facts that surprise most owners:\n\n1️⃣ WordPress 6.8 moved to bcrypt.\nThat change does not cover password hashes imported from another system.\n\n2️⃣ Avoid redirect chains.\nGoogle suggests no more than 3 hops.\n\n3️⃣ Don't send many old URLs to the homepage.\nGoogle asks for a page that matches each old one.\n\nTry this today.\n\nList your ten top landing pages.\n\nCheck that each one has a mapped destination on the new store.\n\nThen count your yes answers on the eight tests in the article.\n\nIf your best customer can't log in tomorrow, who finds out first?",
+  "hashtags": [
+   "ecommerce",
+   "magento",
+   "woocommerce",
+   "replatforming"
+  ],
+  "first_comment": "The full object-by-object map of what moves, what is rebuilt and when to stay: https://virtina.com/leaving-magento-what-moves-breaks/"
+ },
+ "instagram": {
+  "caption": "🚨 The products moved. Your customers can't log in.\n\nLaunch morning. The catalog looks perfect, and then a loyal buyer types her password and gets nothing.\n\nHere are 4 things that break on day one of a Magento move:\n\n1️⃣ The password lock\nThe new store can't read old password hashes. Customers log in through a plugin or a reset email.\n\n2️⃣ The old links die\nProduct URLs change unless you map them. Google asks for server-side redirects, kept at least a year.\n\n3️⃣ The card vanished\nSaved cards depend on your processor. Ask before launch, or buyers type a card again.\n\n4️⃣ The quote has no home\nCompany accounts and negotiable quotes need extensions. Cost them before you commit.\n\nBonus fact: keep redirect chains to 3 hops or fewer, and don't send many old links to the homepage.\n\n💡 Try this today: list your ten top landing pages and check each has a mapped destination.\n\n👉 Read the full article to see what moves, what breaks and when to stay:\nhttps://virtina.com/leaving-magento-what-moves-breaks/",
+  "hashtags": [
+   "ecommerce",
+   "magento",
+   "woocommerce",
+   "ecommercemigration",
+   "b2becommerce",
+   "ecommercetips"
+  ]
+ },
+ "slides": [
+  {
+   "type": "poster",
+   "headline_top": "The Products Moved.",
+   "headline_main": "Customers Can't Log In.",
+   "sub": "What breaks on day one of a Magento move",
+   "cards": [
+    {
+     "label": "Passwords",
+     "detail": "Old hashes can't be read"
+    },
+    {
+     "label": "Old links",
+     "detail": "URLs change unless mapped"
+    },
+    {
+     "label": "Saved cards",
+     "detail": "Depends on the processor"
+    },
+    {
+     "label": "Company accounts",
+     "detail": "Not in core WooCommerce"
+    }
+   ],
+   "alt": "Store owner on launch morning looking at a new storefront while a customer login screen shows an error on the laptop."
+  },
+  {
+   "type": "point",
+   "headline": "The Password Lock",
+   "body": "WordPress cannot read Magento password hashes. A plugin can check them at login, or you send customers a reset email.",
+   "alt": "Customer at a desk typing a password into a store login page that rejects it on screen."
+  },
+  {
+   "type": "point",
+   "headline": "The Old Links Die",
+   "body": "Product URLs change unless you map them. Google asks for server-side 301 or 308 redirects. Keep them in place for at least a year.",
+   "alt": "Marketer reviewing a spreadsheet of old and new product URLs beside a browser showing a page not found error."
+  },
+  {
+   "type": "point",
+   "headline": "The Card Vanished",
+   "body": "Saved cards depend on your payment processor and gateway. Ask before launch. If the answer is no, buyers re-enter a card at their next order.",
+   "alt": "Buyer at checkout holding a company card and entering the number by hand because no saved card appears."
+  },
+  {
+   "type": "point",
+   "headline": "The Quote Has No Home",
+   "body": "Company accounts, shared catalogs and negotiable quotes are not in core WooCommerce documentation. They need extensions, so cost them before you commit.",
+   "alt": "Sales manager and buyer reviewing a printed quote with a checklist of yes answers on a table in an office."
+  }
+ ],
+ "state": {
+  "linkedin": {
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7524339404203737088/",
+   "posted": "2026-11-06",
+   "format": "document carousel (5 slides)",
+   "first_comment": "posted"
+  },
+  "instagram": {
+   "url": "https://www.instagram.com/p/DfY3tltIa-_/",
+   "posted": "2026-11-06",
+   "format": "carousel (5 slides), AI label on"
+  }
+ }
+}

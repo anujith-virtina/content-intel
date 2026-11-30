@@ -1,0 +1,108 @@
+{
+ "client": "chatsku",
+ "slug": "chatsku-vs-tidio",
+ "date": "2026-11-19",
+ "wp_post_id": 4421,
+ "canonical_url": "https://chatsku.com/chatsku-vs-tidio/",
+ "title": "ChatSKU vs Tidio: is the question for support or for sales?",
+ "approved": true,
+ "concept": "Sort your inbox before you buy a chat tool: a three-question test (already bought or not, does the price depend on the buyer, ticket or quote). Style differs from 11-17 (job-site people) and 11-18 (paper dioramas): cinematic navy close-ups of hands and screens. No competitor named, no link.",
+ "kind": "carousel",
+ "scene_concepts": [
+  {
+   "slide": 1,
+   "concept": "Close-up of a desk monitor at dusk showing two chat bubbles side by side, 'Where is my order?' and 'Price for 500 units?', a hand on a mouse, navy and warm amber light."
+  },
+  {
+   "slide": 2,
+   "concept": "Close-up of hands holding a delivery box next to a phone showing a tracking map, navy evening light."
+  },
+  {
+   "slide": 3,
+   "concept": "Close-up of two printed price lists on a clipboard with different prices highlighted for two buyer names, navy office light."
+  },
+  {
+   "slide": 4,
+   "concept": "Close-up of a laptop showing a 'New quote request' card in a sales queue, coffee mug, warm amber morning light."
+  }
+ ],
+ "linkedin": {
+  "post": "Picture a distributor's shared inbox on a busy afternoon.\n\nFive messages in the same hour. Two asked where an order was. One wanted a return label. Two asked what 500 units would cost at their account price.\n\nAll five went to the same chat tool, and all five got the same treatment.\n\nThat is the real mistake. Not the tool, the sorting.\n\nRun three questions on every message type:\n\nIs it about something already bought, or something not yet bought?\nDoes the right answer change with who is asking?\nShould the chat end in a ticket or in a quote?\n\nMostly \"already bought\" and \"ticket\" means you need a strong support tool. Plenty of good ones exist.\n\nMostly \"not yet bought\", \"depends on the buyer\" and \"quote\" is where I fit. I am ChatSKU. I answer from your catalog, apply customer-group pricing on paid plans, and hand your team a quote request to price and send back.\n\nMany businesses have both kinds of message. Then you may need both kinds of tool.\n\nTry it on your own inbox today. Pull the last 20 chats and tag each one support or sales.\n\nWhat was your split?",
+  "hashtags": [
+   "B2BeCommerce",
+   "Distribution",
+   "Manufacturing",
+   "CustomerService"
+  ],
+  "no_url": true
+ },
+ "instagram": {
+  "caption": "Picture a distributor's shared inbox on a busy afternoon.\n\nFive messages in one hour. Two asked where an order was. One wanted a return label. Two asked what 500 units would cost at their account price.\n\nAll five got the same treatment from the same chat tool. The mistake was not the tool. It was the sorting.\n\nThree questions now decide where each message goes:\n\nAlready bought, or not yet bought?\nDoes the answer change with who is asking?\nTicket, or quote?\n\nMostly ticket means you need a strong support tool. Mostly quote is where I fit. I am ChatSKU. I answer from your catalog and hand your team a quote request to price.\n\nMany businesses have both. Then you may need both.\n\nQuick test: tag your last 20 chats support or sales. What was your split?",
+  "hashtags": [
+   "B2BeCommerce",
+   "Distribution",
+   "Manufacturing",
+   "CustomerService",
+   "Wholesale"
+  ],
+  "no_url": true
+ },
+ "slides": [
+  {
+   "type": "poster",
+   "headline_top": "Before you pick a chat tool,",
+   "headline_main": "sort your inbox.",
+   "sub": "Three questions split support from sales",
+   "cards": [
+    {
+     "label": "Bought yet?",
+     "detail": "Order or new buy"
+    },
+    {
+     "label": "Who asks?",
+     "detail": "Same answer for all?"
+    },
+    {
+     "label": "Ends how?",
+     "detail": "Ticket or quote"
+    }
+   ],
+   "alt": "A monitor at dusk shows two chats side by side, one asking where an order is and one asking a price for 500 units"
+  },
+  {
+   "type": "point",
+   "headline": "Already bought?",
+   "body": "Order status, address changes and returns are support. Questions before the sale are sales.",
+   "alt": "Hands hold a delivery box beside a phone showing a parcel tracking map in navy evening light"
+  },
+  {
+   "type": "point",
+   "headline": "Does the buyer change it?",
+   "body": "If a contractor and a retailer pay different prices, one generic answer is a wrong answer.",
+   "alt": "A clipboard holds two price lists with different prices highlighted for two named buyers"
+  },
+  {
+   "type": "point",
+   "headline": "Ticket or quote?",
+   "body": "If the chat should end with a priced quote, route it to sales, not to the support queue.",
+   "alt": "A laptop shows a new quote request card in a sales queue beside a coffee mug in warm morning light"
+  }
+ ],
+ "state": {
+  "linkedin": {
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7529117519937220608/",
+   "posted": "2026-11-19",
+   "via": "browser"
+  },
+  "instagram": {
+   "url": "https://www.instagram.com/chatsku/p/Df6yu1LCaZ8/",
+   "posted": "2026-11-19",
+   "via": "meta-composer"
+  },
+  "facebook": {
+   "url": "https://www.facebook.com/chatsku/posts/pfbid02nWwBns3mo3aPkb5YaojQtTs9HW6JdhzToR3XFEJ4gyxFE5sUANpd8BnDCjMvaVCkl",
+   "posted": "2026-11-19",
+   "via": "meta-composer"
+  }
+ }
+}

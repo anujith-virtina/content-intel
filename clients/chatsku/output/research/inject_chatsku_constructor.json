@@ -1,0 +1,22 @@
+{
+ "folder": "C:\\content-intel\\clients\\chatsku\\output\\images-chatsku-vs-constructor",
+ "slug": "chatsku-vs-constructor",
+ "alts": {
+  "featured": "A buyer sentence about a brass valve splits into ranked search results on one side and a quote draft in chat on the other",
+  "body1": "One side needs product data, clickstream and an integration project, the other a PDF, Excel or ERP export and one line of code",
+  "body2": "Search flow from buyer to results, cart and your quote process beside a chat flow from buyer to a quote draft with Review",
+  "body3": "Facets with pressure rating and material filters beside a chat asking the pressure rating and showing a 50-unit quote draft"
+ },
+ "slots": {
+  "body1": "What does each one need from you to start?",
+  "body2": "What happens when a buyer asks for a quote?",
+  "body3": "What does a real buyer question look like in each one?"
+ },
+ "featured_ratio": 1.95,
+ "logo": false,
+ "body_ratio": [
+  860,
+  452
+ ],
+ "img_style": "width:100%;height:auto;border-radius:8px;display:block;"
+}

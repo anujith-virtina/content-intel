@@ -1,0 +1,30 @@
+{
+ "site": "rainmaker",
+ "window": {
+  "current": "Oct 29 - Nov 25, 2026",
+  "previous": "Oct 1 - Oct 28, 2026"
+ },
+ "totals": {
+  "clicks": 0,
+  "clicks_prev": 0,
+  "impressions": 571,
+  "impressions_prev": 0,
+  "ctr": 0.0,
+  "ctr_prev": null,
+  "position": 22.6,
+  "position_prev": null
+ },
+ "ga4": null,
+ "pages": [],
+ "keywords": [],
+ "ai": null,
+ "sources": {
+  "onsite (GSC)": true,
+  "Ahrefs": false
+ },
+ "notes": [
+  "New site in Search Console: 571 impressions and 0 clicks in its first month, average position 22.6. onsite has no page or keyword rows for it yet.",
+  "GA4 is not connected for this site in onsite, so there is no bounce rate.",
+  "Content creation starts once its WordPress login is added."
+ ]
+}

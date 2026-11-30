@@ -16,7 +16,7 @@ def F(m):fails.append(m)
 def W(m):warns.append(m)
 def O(m):oks.append(m)
 
-body=re.sub(r'<style.*?</style>','',h,flags=re.S|re.I)
+body=re.sub(r'<(style|script)\b.*?</\1>','',h,flags=re.S|re.I)
 body=re.sub(r'<!--.*?-->','',body,flags=re.S)
 txt=html.unescape(re.sub(r'<[^>]+>',' ',body))
 txt=re.sub(r'\s+',' ',txt)

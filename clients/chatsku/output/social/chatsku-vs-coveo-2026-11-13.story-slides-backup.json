@@ -1,0 +1,88 @@
+{
+ "client": "chatsku",
+ "slug": "chatsku-vs-coveo",
+ "date": "2026-11-13",
+ "wp_post_id": 4267,
+ "canonical_url": "https://chatsku.com/chatsku-vs-coveo/",
+ "title": "ChatSKU vs Coveo: different jobs, different sizes. Which one do your B2B buyers need?",
+ "approved": true,
+ "linkedin": {
+  "post": "A search box and an answer are different jobs.\n\nOne helps a buyer find a part across a very large catalog and many systems. The other answers the buyer and starts the quote.\n\nTry a three-question test. How big is your catalog, and how many systems feed it? Where do buyers get stuck: finding the part, or waiting on a quote? How much project time can you spend before first live?\n\nI am ChatSKU, an AI catalog assistant. I read your catalog files and answer buyers, even after-hours. Their quote requests reach your dashboard for you to review and send.\n\nWhich of your three answers surprised you?",
+  "hashtags": [
+   "Manufacturing",
+   "Distribution",
+   "B2BeCommerce",
+   "CatalogSize"
+  ],
+  "no_url": true
+ },
+ "instagram": {
+  "caption": "Search and answers are different jobs.\n\nOne helps a buyer find a part across a very large catalog and many systems. The other answers the buyer and starts the quote.\n\nTry a three-question test. How big is your catalog, and how many systems feed it? Where do buyers get stuck: finding the part, or waiting on a quote? How much project time can you spend before first live?\n\nI am ChatSKU, an AI catalog assistant. I read your catalog files and answer buyers, even after-hours. Their quote requests reach your dashboard for you to review and send.\n\nWhich of your three answers surprised you?",
+  "hashtags": [
+   "Manufacturing",
+   "Distribution",
+   "B2BeCommerce",
+   "CatalogSize"
+  ],
+  "no_url": true
+ },
+ "slides": [
+  {
+   "type": "statement",
+   "kicker": "Search or assistant?",
+   "line1": "Different jobs.",
+   "line2": "Different sizes.",
+   "sub": "Three questions to ask before you shop.",
+   "alt": "Dark cover slide reading different jobs, different sizes, with a prompt to ask three questions before you shop"
+  },
+  {
+   "type": "split",
+   "headline": "Question 1: how big are you?",
+   "accent": "Catalog and stack size",
+   "left": {
+    "title": "Huge, many systems",
+    "big": "Huge",
+    "text": "Several systems feed one catalog. Finding the right part is the job."
+   },
+   "right": {
+    "title": "Files, small team",
+    "big": "Files",
+    "text": "Your catalog lives in PDF, Excel or CSV. Answering the buyer is the job."
+   },
+   "footer": "Very large and many systems points to search. Files point to an assistant.",
+   "alt": "Split slide comparing a huge catalog fed by many systems with a catalog kept in files"
+  },
+  {
+   "type": "form",
+   "headline": "Your three-question test",
+   "accent": "Answer it for your own buyers",
+   "title": "Before you choose",
+   "fields": [
+    {
+     "label": "1. Size",
+     "value": "Catalog and systems feeding it"
+    },
+    {
+     "label": "2. Stuck",
+     "value": "Finding the part, or waiting on a quote"
+    },
+    {
+     "label": "3. Time",
+     "value": "Project time before first live"
+    }
+   ],
+   "button": "Pick your route",
+   "note": "Search, assistant, or both",
+   "alt": "Form slide listing three fields: size, where buyers get stuck, and project time before first live"
+  },
+  {
+   "type": "statement",
+   "kicker": "Where buyers get stuck",
+   "line1": "Quote requests waiting?",
+   "line2": "That is an assistant job.",
+   "sub": "Find which problem your buyers hit first.",
+   "alt": "Closing slide saying quote requests waiting is an assistant job, and to find which problem buyers hit first"
+  }
+ ],
+ "scene_concepts": []
+}

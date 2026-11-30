@@ -1,0 +1,102 @@
+{
+ "site": "ecm",
+ "window": {
+  "current": "Oct 29 - Nov 25, 2026 (GSC) / Oct 30 - Nov 26 (GA4)",
+  "previous": "Oct 1 - Oct 28, 2026"
+ },
+ "totals": {
+  "clicks": 574,
+  "clicks_prev": 584,
+  "impressions": 108900,
+  "impressions_prev": 84800,
+  "ctr": 0.53,
+  "ctr_prev": 0.69,
+  "position": 23.6,
+  "position_prev": 21.3
+ },
+ "ga4": {
+  "sessions": 9300,
+  "sessions_prev": 2200,
+  "engagement_rate": 25.0,
+  "engagement_rate_prev": 37.6
+ },
+ "pages": [
+  {
+   "url": "https://eldercarematters.com/senior-transportation-options/",
+   "clicks": 31,
+   "clicks_prev": 28,
+   "impressions": 2100,
+   "impressions_prev": 1296
+  },
+  {
+   "url": "https://eldercarematters.com/",
+   "clicks": 21,
+   "clicks_prev": 9,
+   "impressions": 2400,
+   "impressions_prev": 1206
+  },
+  {
+   "url": "https://eldercarematters.com/listing/anthony-j-cavallo-esq-cpa-222539/",
+   "clicks": 12,
+   "clicks_prev": 22,
+   "impressions": 237,
+   "impressions_prev": 293,
+   "fix": "Provider-name search lost ranking. Check the listing still has full details (phone, address, services) and is linked from its city and category pages. Falls inside the Google November 2026 core update (Nov 10-24, shown in onsite)."
+  },
+  {
+   "url": "https://eldercarematters.com/listing/attorney-joanne-leifheit-llc-2/",
+   "clicks": 10,
+   "clicks_prev": 24,
+   "impressions": 61,
+   "impressions_prev": 91,
+   "fix": "Provider-name search lost ranking. Same listing checks as above. Falls inside the Google November 2026 core update (Nov 10-24, shown in onsite)."
+  },
+  {
+   "url": "https://eldercarematters.com/listing/michael-e-benoist-jr-attorney-at-law/",
+   "clicks": 2,
+   "clicks_prev": 10,
+   "impressions": 30,
+   "impressions_prev": 52,
+   "fix": "\"michael benoist\" dropped out of ranking on Nov 3 (was position 9). Check the listing is complete and indexed."
+  },
+  {
+   "url": "https://eldercarematters.com/listing/andrew-c-friedmann-attorney-counselor-at-law/",
+   "clicks": 6,
+   "clicks_prev": 11,
+   "impressions": 60,
+   "impressions_prev": 103,
+   "fix": "Provider-name search lost ranking. Same listing checks. Falls inside the Google November 2026 core update (Nov 10-24, shown in onsite)."
+  },
+  {
+   "url": "https://eldercarematters.com/newsletter-signup/",
+   "clicks": 4,
+   "clicks_prev": 11,
+   "impressions": 141,
+   "impressions_prev": 201,
+   "fix": "Low-value page. No action unless signups matter."
+  }
+ ],
+ "keywords": [],
+ "ai": {
+  "ai_overview": [],
+  "citations": [
+   {
+    "query": "AI assistants (GA4)",
+    "feature": "Visits from AI answers",
+    "result": "22 sessions, up 267% (ChatGPT 19, Claude 1, Gemini 1, Perplexity 1). Pages: home 7, /answers/, /elder-care-directory/, /elder-care-locator/",
+    "checked": "2026-11-27 onsite"
+   }
+  ],
+  "paa": []
+ },
+ "sources": {
+  "onsite (GSC + GA4)": true,
+  "Ahrefs": false,
+  "Google SERP check": false
+ },
+ "notes": [
+  "Sessions jumped 320% (2.2K to 9.3K) but 82% are Direct, engagement fell to 25% and engagement time fell 60%. This looks like bot or untagged traffic, not real readers, and it is what pushes bounce to 75%.",
+  "Most falling pages are provider listings whose name searches lost ranking. Falls inside the Google November 2026 core update (Nov 10-24, shown in onsite).",
+  "About 2.9K keywords stopped ranking (vs about 2.0K before)."
+ ]
+}

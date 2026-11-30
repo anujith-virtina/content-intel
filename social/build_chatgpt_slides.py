@@ -99,7 +99,8 @@ def build(pack_path, scenes):
         d.text((44, 1032), brand['site'], font=font('Poppins-Medium.ttf', 28), fill=WHITE, anchor='lm')
         img.alpha_composite(logo, (W - 44 - logo.width, 1032 - logo.height // 2))
         # counter
-        d.text((W - 36, 34), '%d / %d' % (i, n), font=font('Poppins-Medium.ttf', 26), fill=WHITE, anchor='ra')
+        if n > 1:   # no page counter on a single-image post
+            d.text((W - 36, 34), '%d / %d' % (i, n), font=font('Poppins-Medium.ttf', 26), fill=WHITE, anchor='ra')
         mx = 64
         if s['type'] == 'poster':
             f1, l1 = fit(d, s['headline_top'], 'Poppins-ExtraBold.ttf', range(54, 40, -2), W - 2 * mx, 2)
@@ -122,7 +123,7 @@ def build(pack_path, scenes):
             d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=brand['badge'], outline=brand['badge_outline'], width=3)
             d.text((cx, cy), str(k), font=font('Poppins-ExtraBold.ttf', 40), fill=WHITE, anchor='mm')
         p = os.path.join(out, 'slide-%02d.jpg' % i)
-        img.convert('RGB').save(p, quality=92)
+        img.convert('RGB').save(p, quality=92, subsampling=0)   # image quality floor: q90+, 4:4:4
         paths.append(p)
     ims = [Image.open(p).convert('RGB') for p in paths]
     pdf = os.path.join(out, '%s-chatgpt.pdf' % pack['slug'])

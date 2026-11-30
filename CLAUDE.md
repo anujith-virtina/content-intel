@@ -126,6 +126,8 @@ Standing instruction from the user (2026-11-19): every blog is written for searc
 - the 10 stop gates in §17: any failure means `NOT READY FOR PUBLICATION` with the exact blockers
 - human approval before anything goes live
 
+**Conversational voice (user, 2026-11-26), all clients:** every blog reads like a knowledgeable person talking to one reader, not generated text. `reference/conversational-voice.md` defines it (answer first, "you", contractions, specifics, labelled hypotheticals, no AI-tell words, no em dashes). Tell every researcher, analyzer, creator, publisher and `impelhub` call to read it with the master manual. Client hard limits (ECM YMYL) still win.
+
 ## Per-client mandatory rules
 
 When working on any client task, before delegating to sub-agents, read `clients/{client-slug}/MUST-FOLLOW-RULES.md` if it exists. Instruct every sub-agent to read this file as their first action.
@@ -163,6 +165,18 @@ Standing instruction from the user (2026-10-13): **every blog post that is publi
 Each client has its own `MUST-FOLLOW-RULES.md` and `reference/` files. Sub-agents read those files before any task.
 
 **ImpelHub has a dedicated end-to-end agent.** Use the `impelhub` agent for ANY impelhub.com work (new post, restyle, fix, audit) instead of the generic researcher/analyzer/creator/publisher chain. It owns the full pipeline and enforces the verified design system in `clients/impelhub/reference/BLOG-DESIGN-SYSTEM.md`. Never mix credentials across clients — all three are separate WordPress installations.
+
+**SEO research agent (user, 2026-11-27).** `/seo-run` (`.claude/commands/seo-run.md`, config `seo/config.json`) covers virtina.com, chatsku.com, eldercarematters.com, rainmaker.uno, eldercareguild.com and tribelistings.com for SEO, AIO, GEO and AEO. It does five things:
+- Collects data from onsite.so through Chrome.
+- Diagnoses and recovers dropped keywords, writing fix files for approval.
+- Applies on-page fixes to live pages itself (backed up first) and logs every task as done or not done.
+- Researches NEW keywords every run, writes a blog draft for the best one (never a duplicate, always per the master manual), and tracks it until it ranks top 10, reporting progress to the user.
+- Checks AI Overviews, People Also Ask and AI citations.
+- Replaces the report Google Doc with a dashboard every day.
+
+Windows task `ContentIntelSEO` (`scripts/seo_run.ps1`) runs it DAILY at 7:00. The bounce limit is 70% (100 minus GA4 engagement rate). eldercareguild and tribelistings are ON HOLD until their WordPress logins arrive. rainmaker.uno is full mode (WP application password in .env as `RAINMAKER_WP_*`, added 2026-11-27).
+
+**Impact monitor (user, 2026-11-30).** `/seo-monitor` (`.claude/commands/seo-monitor.md`, `scripts/monitor.py`, `scripts/monitor_collect.js`) measures every finished SEO task at +7, +14 and +28 days: page clicks, impressions and position before vs after (lift vs the whole site), new-URL indexing and first traffic, and site Google sessions and leads (GA4 key events). It runs inside every `/seo-run` (step 0b) and posts `Impact +Nd` rows to the dashboard.
 
 **Reddit has a dedicated agent.** Use `reddit-strategist` for any Reddit work (find subreddits and their rules, find threads worth answering, draft disclosed replies, mod mail, appeals, tracker). It only prepares. A human posts from their own real account. The orchestrator never posts, votes, logs in, creates accounts, or helps evade a ban or restriction on Reddit, and never automates Reddit activity. Account details live in `clients/{client}/reddit/account-profile.md`.
 

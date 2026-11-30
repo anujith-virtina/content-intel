@@ -1,0 +1,84 @@
+{
+ "site": "chatsku",
+ "window": {
+  "current": "Oct 29 - Nov 25, 2026 (GSC) / Oct 30 - Nov 26 (GA4)",
+  "previous": "Oct 1 - Oct 28, 2026"
+ },
+ "totals": {
+  "clicks": 23,
+  "clicks_prev": 27,
+  "impressions": 2600,
+  "impressions_prev": 2100,
+  "ctr": 0.89,
+  "ctr_prev": 1.26,
+  "position": 14.3,
+  "position_prev": 15.3
+ },
+ "ga4": {
+  "sessions": 637,
+  "sessions_prev": 667,
+  "engagement_rate": 36.9,
+  "engagement_rate_prev": 39.0
+ },
+ "pages": [
+  {
+   "url": "https://chatsku.com/",
+   "clicks": 14,
+   "clicks_prev": 22,
+   "impressions": 191,
+   "impressions_prev": 217,
+   "fix": "The brand query \"chatsku\" lost its #1 ranking on Nov 17 (onsite Lost rankings) and brand clicks fell 32%. Check the home page title and Organization schema, and whether an ImpelHub page or a directory listing now outranks it for the brand name."
+  },
+  {
+   "url": "https://chatsku.com/b2b-quote-response-time/",
+   "clicks": 4,
+   "clicks_prev": 0,
+   "impressions": 192,
+   "impressions_prev": 315,
+   "fix": "Impressions down 39%. Check whether newer ChatSKU posts now compete for the same quote-speed queries, and link them to this page."
+  },
+  {
+   "url": "https://chatsku.com/minimum-order-quantity-b2b/",
+   "clicks": 2,
+   "clicks_prev": 1,
+   "impressions": 413,
+   "impressions_prev": 124
+  },
+  {
+   "url": "https://chatsku.com/best-b2b-platforms-for-catalog-chatbot/",
+   "clicks": 0,
+   "clicks_prev": null,
+   "impressions": 241,
+   "impressions_prev": 0
+  },
+  {
+   "url": "https://chatsku.com/magento-b2b-chatbot/",
+   "clicks": 0,
+   "clicks_prev": null,
+   "impressions": 163,
+   "impressions_prev": 163
+  }
+ ],
+ "keywords": [],
+ "ai": {
+  "ai_overview": [],
+  "citations": [
+   {
+    "query": "AI assistants (GA4)",
+    "feature": "Visits from AI answers",
+    "result": "4 sessions, 0.6% of all (all ChatGPT). Pages: /demo/ 2, /ai-sales-assistant-b2b-ecommerce/ 1",
+    "checked": "2026-11-27 onsite"
+   }
+  ],
+  "paa": []
+ },
+ "sources": {
+  "onsite (GSC + GA4)": true,
+  "Ahrefs": false,
+  "Google SERP check": false
+ },
+ "notes": [
+  "Impressions grew 21% and position improved from 15.3 to 14.3, but almost every non-brand query still gets 0 clicks: the pages sit on page 2. Moving the closest ones into the top 10 is the main job.",
+  "Bounce rate 63.1% (was 61.0%). Under the 70% limit."
+ ]
+}

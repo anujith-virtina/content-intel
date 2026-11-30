@@ -1,0 +1,70 @@
+{
+ "client": "eldercarematters",
+ "slug": "when-a-parent-dies-checklist-social",
+ "date": "2026-11-19",
+ "wp_post_id": 284716,
+ "canonical_url": "https://eldercarematters.com/when-a-parent-dies-checklist/",
+ "title": "What to Do When a Parent Dies: A Checklist for the First Hours, Days and Weeks",
+ "approved": true,
+ "kind": "per-channel",
+ "concept": "First post under the per-channel rule (2026-11-19). Instagram: 4-slide maroon-band carousel walking the timeline (first hours, first days, first weeks). Facebook: one 4:5 documentary photo with no text band, copy on the two money worries (funeral prices, debts) and a community question.",
+ "instagram": {
+  "kind": "carousel",
+  "caption": "Your parent has died, and everyone is asking what to do next.\n\nYou do not have to do it all today.\n\nFirst hours: call the hospice if your parent was in hospice care, then a funeral home.\n\nFirst days: order certified death certificates and ask the funeral home for its price list.\n\nFirst weeks: check that Social Security was told, then ask an elder law attorney about the estate.\n\nThe rest can wait. Save this for someone who may need it.\n\nhttps://eldercarematters.com/when-a-parent-dies-checklist/",
+  "hashtags": [
+   "ElderCare",
+   "FamilyCaregivers",
+   "SeniorCare",
+   "Grief",
+   "LosingAParent"
+  ]
+ },
+ "facebook": {
+  "kind": "single",
+  "post": "When a parent dies, the money questions often come first. Can we afford the funeral? Are we now responsible for the debts?\n\nTwo calm answers from our new checklist.\n\nFuneral homes must give you prices by phone and a written, itemized price list. You can choose only the items you want, and you do not have to take a package.\n\nDebts are generally paid from the estate, not from your own money. There are exceptions, such as cosigners, so ask an elder law attorney before you pay anything.\n\nThe full checklist walks through the first hours, days and weeks.\n\nWhat felt hardest when this happened in your family?\n\nhttps://eldercarematters.com/when-a-parent-dies-checklist/",
+  "hashtags": [
+   "ElderCare",
+   "FamilyCaregivers",
+   "SeniorCare",
+   "EstatePlanning"
+  ],
+  "alt": "Two adult sisters hold each other in a warm hug in the doorway of a family home in soft afternoon light"
+ },
+ "slides": [
+  {
+   "headline": "Lost a parent? Start here.",
+   "body": "What to do in the first hours, days and weeks.",
+   "alt": "A man in his fifties sits on his family's porch steps at golden hour holding his phone and looking into the distance"
+  },
+  {
+   "headline": "First hours",
+   "body": "Call the hospice if your parent was in its care. Then call a funeral home.",
+   "alt": "A woman stands at a kitchen counter in morning light making a phone call and writing a short note"
+  },
+  {
+   "headline": "First days",
+   "body": "Order certified death certificates. Ask the funeral home for its price list.",
+   "alt": "A brother and sister sort envelopes and a paper folder together at a dining table in warm afternoon light"
+  },
+  {
+   "headline": "First weeks",
+   "body": "Check that Social Security was told. Ask an elder law attorney about the estate.",
+   "alt": "A brother and sister walk arm in arm along an autumn park path"
+  }
+ ],
+ "state": {
+  "instagram": {
+   "url": "https://www.instagram.com/eldercarematters/p/Df66oE8J0uP/",
+   "posted": "2026-11-19 4:26 PM IST",
+   "kind": "4-slide carousel",
+   "note": "no AI-label switch in Business Suite composer; #LosingAParent dropped by hashtag autocomplete"
+  },
+  "facebook": {
+   "url": "https://www.facebook.com/eldercarematters/posts/pfbid0UDjxYmBtFpGekTt5FhJiMsGMumJaQ47J4N1FWdF9VWYPV8YCUrqmFFhgNC81hshbl",
+   "posted": "2026-11-19 4:27 PM IST",
+   "kind": "single 4:5 photo"
+  },
+  "via": "Meta Business Suite, separate posts per channel",
+  "removed": "2026-11-19: user rejected the topic; blog 284716 set back to draft, IG post deleted, FB post moved to trash (auto-deletes in 30 days)"
+ }
+}

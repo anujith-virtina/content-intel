@@ -1,0 +1,487 @@
+{
+  "keywords": [
+    {
+      "keyword": "zoovu alternatives",
+      "source": "onsite rank tracking",
+      "kind": "short",
+      "intent": "comparison",
+      "target_url": "https://chatsku.com/chatsku-vs-zoovu/",
+      "status": "fixing",
+      "baseline_position": 9.0,
+      "history": [
+        {
+          "date": "2026-11-27",
+          "position": 9.0
+        }
+      ],
+      "actions": [
+        {
+          "date": "2026-11-27",
+          "what": "42 impressions (new), 0 clicks. Baseline recorded. Next: read rank position, check the SERP, write an on-page fix for approval."
+        },
+        {
+          "date": "2026-11-27",
+          "what": "Title and meta rewritten to target the keyword."
+        }
+      ]
+    },
+    {
+      "keyword": "magento chatbot",
+      "source": "onsite rank tracking",
+      "kind": "short",
+      "intent": "commercial",
+      "target_url": "https://chatsku.com/magento-b2b-chatbot/",
+      "status": "tracking",
+      "baseline_position": 44.3,
+      "history": [
+        {
+          "date": "2026-11-27",
+          "position": 44.3
+        }
+      ],
+      "actions": [
+        {
+          "date": "2026-11-27",
+          "what": "42 impressions, plus \"chatbot magento 2\" 44 impressions, 0 clicks. Baseline recorded. Next: read rank position, check the SERP, write an on-page fix for approval."
+        }
+      ]
+    },
+    {
+      "keyword": "minimum order quantity",
+      "source": "onsite rank tracking",
+      "kind": "short",
+      "intent": "informational",
+      "target_url": "https://chatsku.com/minimum-order-quantity-b2b/",
+      "status": "fixing",
+      "baseline_position": 37.2,
+      "history": [
+        {
+          "date": "2026-11-27",
+          "position": 37.2
+        }
+      ],
+      "actions": [
+        {
+          "date": "2026-11-27",
+          "what": "30 impressions (+131%), page impressions up 233%. Baseline recorded. Next: read rank position, check the SERP, write an on-page fix for approval."
+        },
+        {
+          "date": "2026-11-27",
+          "what": "Title and meta rewritten around \"MOQ meaning\"."
+        }
+      ]
+    },
+    {
+      "keyword": "ai sales assistant for ecommerce",
+      "source": "onsite rank tracking",
+      "kind": "long",
+      "intent": "commercial",
+      "target_url": "https://chatsku.com/ai-sales-assistant-b2b-ecommerce/",
+      "status": "tracking",
+      "baseline_position": 12.2,
+      "history": [
+        {
+          "date": "2026-11-27",
+          "position": 12.2
+        }
+      ],
+      "actions": [
+        {
+          "date": "2026-11-27",
+          "what": "35 impressions (up from 1). Baseline recorded. Next: read rank position, check the SERP, write an on-page fix for approval."
+        }
+      ]
+    }
+  ],
+  "recoveries": [
+    {
+      "keyword": "chatsku (brand name)",
+      "page": "https://chatsku.com/",
+      "detected": "2026-11-27",
+      "from_position": 1.0,
+      "to_position": null,
+      "cause": "Brand search lost its #1 position on Nov 17; brand clicks down 32% (19 to 13). Cause not confirmed yet.",
+      "fix": "Check the home page title and Organization schema, and what now outranks chatsku.com for \"chatsku\" (ImpelHub page, directory listing or social profile).",
+      "status": "open",
+      "history": []
+    },
+    {
+      "keyword": "b2b quote response time",
+      "page": "https://chatsku.com/b2b-quote-response-time/",
+      "detected": "2026-11-27",
+      "from_position": null,
+      "to_position": null,
+      "cause": "Impressions down 39% (315 to 192). Possible overlap with newer ChatSKU posts.",
+      "fix": "Check overlap with newer posts, add internal links to this page, refresh the intro answer.",
+      "status": "open",
+      "history": []
+    }
+  ],
+  "content": [],
+  "tasks": [
+    {
+      "date": "2026-11-27",
+      "task": "Push \"zoovu alternatives\" (position 9) up: title and meta",
+      "page": "https://chatsku.com/chatsku-vs-zoovu/",
+      "result": "New title \"ChatSKU vs Zoovu: Zoovu Alternative for B2B | ChatSKU\" and a meta that leads with \"Zoovu alternative\". Live and verified. Old values backed up.",
+      "status": "done"
+    },
+    {
+      "date": "2026-11-27",
+      "task": "Push MOQ searches (positions 15-44) up: title and meta",
+      "page": "https://chatsku.com/minimum-order-quantity-b2b/",
+      "result": "\"product moq\" is at 15 and \"what does moq mean in wholesale\" at 19.7. New title \"MOQ Meaning: Minimum Order Quantity in B2B | ChatSKU\" and a meta answering \"What does MOQ mean?\". Live and verified.",
+      "status": "done"
+    },
+    {
+      "date": "2026-11-27",
+      "task": "Check why the brand search \"chatsku\" lost #1",
+      "page": "https://chatsku.com/",
+      "result": "Home page is fine: status 200, indexable, correct canonical, Organization schema with LinkedIn, YouTube and Wikidata. Google blocked the live search check with a CAPTCHA, so what now outranks chatsku.com is not known yet.",
+      "status": "in progress"
+    },
+    {
+      "date": "2026-11-30",
+      "task": "Add internal links to the Magento chatbot page",
+      "page": "https://chatsku.com/magento-b2b-chatbot/",
+      "result": "Added a \"Magento B2B chatbot\" link in ChatSKU vs Constructor (4251) and ChatSKU vs Intercom Fin (4427, Elementor data too). Both checked live. Backups in seo/backups/2026-11-30/.",
+      "status": "done",
+      "changed": "2026-11-30"
+    },
+    {
+      "date": "2026-11-27",
+      "task": "AI sales assistant page: H1 targets the exact search phrase",
+      "page": "https://chatsku.com/ai-sales-assistant-b2b-ecommerce/",
+      "result": "H1 now \"...an AI sales assistant for eCommerce.\" Elementor cache cleared, checked live. SEO title not changed: Yoast is not REST-writable on ChatSKU pages and WP admin is not signed in in Chrome.",
+      "status": "done"
+    },
+    {
+      "date": "2026-11-27",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "Supporting content",
+      "task": "Manual #1: Approve one canonical description and the fixed tagline",
+      "status": "not done",
+      "result": "Due Day 0, priority Urgent. Every profile and page must use the same words. This also separates ChatSKU from Chatonbo and Chatsi.",
+      "owner": "Me",
+      "page": "https://chatsku.com/about-us/"
+    },
+    {
+      "date": "2026-11-27",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "Supporting content",
+      "task": "Manual #2: Submit Capterra, GetApp and Software Advice profiles",
+      "status": "not done",
+      "result": "Due Day 0, priority Urgent. No listing exists today. G2 owns all three, so they carry most of the review layer AI answers use.",
+      "owner": "Me",
+      "page": "https://www.capterra.com/vendors/sign-up"
+    },
+    {
+      "date": "2026-11-27",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "Supporting content",
+      "task": "Manual #3a: Create G2 profile",
+      "status": "done",
+      "result": "Already done (G2 profile created). Due Day 0 to 1, priority Urgent. Review and comparison sites own the Algolia-alternatives results.",
+      "owner": "Agent",
+      "page": "https://www.g2.com/search?query=chatsku"
+    },
+    {
+      "date": "2026-11-27",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "Supporting content",
+      "task": "Manual #3b: Create SourceForge, TrustRadius, AlternativeTo and Crozdesk profiles",
+      "status": "not done",
+      "result": "Due Day 0 to 1, priority Urgent. Review and comparison sites own the Algolia-alternatives results.",
+      "owner": "Me",
+      "page": "https://sourceforge.net/software/vendors/"
+    },
+    {
+      "date": "2026-11-27",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "Supporting content",
+      "task": "Manual #4: Create Crunchbase and Product Hunt profiles",
+      "status": "not done",
+      "result": "Due Week 1, priority Normal. Free listings that give independent proof of what ChatSKU is.",
+      "owner": "Me",
+      "page": "https://www.crunchbase.com/add-new"
+    },
+    {
+      "date": "2026-11-27",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "Supporting content",
+      "task": "Manual #5: Upgrade the SaaSHub listing (screenshots, pricing, description)",
+      "status": "not done",
+      "result": "Due Day 0, priority High. It is the only page AI found for ChatSKU, and it is thin.",
+      "owner": "Me",
+      "page": "https://www.saashub.com/chatsku"
+    },
+    {
+      "date": "2026-11-30",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "Supporting content",
+      "task": "Manual #6: Add About page and Organization schema with sameAs links on chatsku.com",
+      "status": "needs you",
+      "result": "Checked 2026-11-30: the About page exists (/about-us/) and the home page has Organization schema with sameAs LinkedIn, YouTube and Wikidata. Missing: the SaaSHub listing (saashub.com/chatsku) and the G2 profile (its URL is not public yet, so send it). Add both in Yoast > Settings > Site representation > Other profiles. wp-admin is not signed in in Chrome, so this needs you or a sign-in.",
+      "changed": "2026-11-30",
+      "owner": "Agent",
+      "page": "https://chatsku.com/about-us/"
+    },
+    {
+      "date": "2026-11-27",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "New page",
+      "task": "Manual #7: Publish page 1: Find the right part by describing the problem",
+      "status": "done",
+      "result": "Due Day 2, priority High. No catalog chatbot vendor owns this angle yet. Progress 30 Nov: drafted (clients/chatsku/output/drafts/describe-the-problem-find-the-part-2026-11-30.md), framed as \"how to test symptom search\", since ChatSKU pages do not document symptom search. Next: images and publish. LIVE 30 Nov as post 4522.",
+      "owner": "Agent",
+      "page": "https://chatsku.com/describe-the-problem-find-the-part/"
+    },
+    {
+      "date": "2026-11-27",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "New page",
+      "task": "Manual #8: Publish page 2: ChatSKU vs Algolia for distributors",
+      "status": "done",
+      "result": "Due Day 3, priority High. Vendors that publish vs pages get cited by AI. ChatSKU has none. Progress 30 Nov: already exists: https://chatsku.com/chatsku-vs-algolia/ (published earlier). The new Algolia-alternatives page (#9) links to it.",
+      "owner": "Agent",
+      "page": "https://chatsku.com/chatsku-vs-algolia/"
+    },
+    {
+      "date": "2026-11-27",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "New page",
+      "task": "Manual #9: Publish page 3: Best Algolia alternatives for industrial distributors",
+      "status": "done",
+      "result": "LIVE 30 Nov as post 4521.",
+      "owner": "Agent",
+      "page": "https://chatsku.com/algolia-alternatives-industrial-distributors/"
+    },
+    {
+      "date": "2026-11-27",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "New page",
+      "task": "Manual #10: Add a ChatSKU page on virtina.com linking to chatsku.com",
+      "status": "not done",
+      "result": "Due Week 1, priority High. Virtina's domain has been live since 2011, so it adds trust for a new name.",
+      "owner": "Agent",
+      "page": "https://virtina.com/"
+    },
+    {
+      "date": "2026-11-27",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "Supporting content",
+      "task": "Manual #11: Request 5 to 10 real reviews from trial users",
+      "status": "not done",
+      "result": "Due Week 1, priority High. There are no independent reviews. Real reviews only, never written or bought.",
+      "owner": "Me",
+      "page": "https://www.g2.com/search?query=chatsku"
+    },
+    {
+      "date": "2026-11-27",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "Supporting content",
+      "task": "Manual #12: Offer free catalog setup to 5 to 10 Connective Manufacturing members, then ask for honest reviews",
+      "status": "not done",
+      "result": "Due Week 1 to 2, priority High. A fast route to real reviews. Setup must never depend on a good review.",
+      "owner": "Me",
+      "page": "https://chatsku.com/"
+    },
+    {
+      "date": "2026-11-27",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "Supporting content",
+      "task": "Manual #13: Offer free pilots to Virtina network and benchmark contacts, then ask for a review or approved quote",
+      "status": "not done",
+      "result": "Due Week 1 to 2, priority High. Warm contacts are the quickest source of real proof.",
+      "owner": "Me",
+      "page": "https://chatsku.com/"
+    },
+    {
+      "date": "2026-11-27",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "Supporting content",
+      "task": "Manual #14: Get one customer to agree to a named case study",
+      "status": "not done",
+      "result": "Due Week 1, priority Normal. AI shortlists favor vendors with named customers. Needs the customer's sign-off on numbers.",
+      "owner": "Me",
+      "page": "https://chatsku.com/"
+    },
+    {
+      "date": "2026-11-27",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "Supporting content",
+      "task": "Manual #15: Send trade press pitch (MDM, Digital Commerce 360, Distribution Strategy)",
+      "status": "not done",
+      "result": "Due Week 1, priority Normal. ChatSKU has zero trade press coverage. Lead with original data, not the product.",
+      "owner": "Me",
+      "page": "https://chatsku.com/"
+    },
+    {
+      "date": "2026-11-27",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "Supporting content",
+      "task": "Manual #16: Email authors of best AI chatbot for B2B and Algolia alternatives lists",
+      "status": "not done",
+      "result": "Due Week 1, priority Normal. Getting named on lists that already rank puts ChatSKU in front of AI.",
+      "owner": "Me",
+      "page": "https://chatsku.com/chatsku-vs-algolia/"
+    },
+    {
+      "date": "2026-11-27",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "New page",
+      "task": "Manual #17: Publish Agent Scan results as research (scan 100 distributor sites)",
+      "status": "not done",
+      "result": "Due Week 2 to 4, priority High. Original data is what press and AI cite. Publish only real measured numbers.",
+      "owner": "Agent",
+      "page": "https://chatsku.com/"
+    },
+    {
+      "date": "2026-11-27",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "Supporting content",
+      "task": "Manual #18: Release the chatbot benchmark results and pitch the press",
+      "status": "not done",
+      "result": "Due Week 2 to 4, priority High. Gives the trade press a reason to cover ChatSKU.",
+      "owner": "Me",
+      "page": "https://chatsku.com/"
+    },
+    {
+      "date": "2026-11-27",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "New page",
+      "task": "Manual #19: Publish one describe-the-problem page per industry (HVAC, electrical, industrial MRO)",
+      "status": "not done",
+      "result": "Due Week 2 to 4, priority Normal. Builds on page 1 for each target buyer.",
+      "owner": "Agent",
+      "page": "https://chatsku.com/wp-admin/post.php?post=4522&action=edit"
+    },
+    {
+      "date": "2026-11-27",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "Supporting content",
+      "task": "Manual #20: Add FAQ blocks that answer the five buyer prompts",
+      "status": "not done",
+      "result": "Due Week 2 to 4, priority Normal. Matches the exact questions buyers ask AI.",
+      "owner": "Agent",
+      "page": "https://chatsku.com/"
+    },
+    {
+      "date": "2026-11-27",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "Supporting content",
+      "task": "Manual #21: Ask comparison page authors to name ChatSKU",
+      "status": "not done",
+      "result": "Due Week 2 to 4, priority Normal. Comparison pages that already rank drive the shortlists.",
+      "owner": "Me",
+      "page": "https://chatsku.com/chatsku-vs-algolia/"
+    },
+    {
+      "date": "2026-11-27",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "Supporting content",
+      "task": "Manual #22: Pitch distribution and B2B ecommerce podcasts",
+      "status": "not done",
+      "result": "Due Week 2 to 4, priority Normal. Episode pages and transcripts get indexed.",
+      "owner": "Me",
+      "page": "https://chatsku.com/"
+    },
+    {
+      "date": "2026-11-27",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "Supporting content",
+      "task": "Manual #23: Answer Reddit and Quora threads honestly (say you are the founder)",
+      "status": "not done",
+      "result": "Due Ongoing, 1 hour a week, priority Normal. Adds independent mentions of ChatSKU.",
+      "owner": "Me",
+      "page": "https://www.reddit.com/r/B2Becommerce/"
+    },
+    {
+      "date": "2026-11-27",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "Supporting content",
+      "task": "Manual #24: Turn each data finding into a LinkedIn article",
+      "status": "not done",
+      "result": "Due Ongoing, priority Normal. Articles get indexed and spread the findings.",
+      "owner": "Me",
+      "page": "https://www.linkedin.com/"
+    },
+    {
+      "date": "2026-11-27",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "Supporting content",
+      "task": "Manual #25: Re-run the 5 buyer prompts in Claude and ChatGPT and log results",
+      "status": "not done",
+      "result": "Due Every Friday, from Week 2, priority High. Shows whether any of this is working.",
+      "owner": "Agent",
+      "page": "https://chatgpt.com/"
+    },
+    {
+      "date": "2026-11-27",
+      "manual": true,
+      "source": "chatsku_task_list sheet",
+      "type": "Supporting content",
+      "task": "Manual #26: Track ChatSKU mentions and citations in Ahrefs Brand Radar",
+      "status": "not done",
+      "result": "Due Week 2, priority Normal. Measures progress over time. Success is ChatSKU named on at least one category prompt.",
+      "owner": "Agent",
+      "page": "https://app.ahrefs.com/brand-radar"
+    },
+    {
+      "date": "2026-11-30",
+      "monitor": false,
+      "impact_of": "chatsku:2026-11-20:new-blog-chatsku-vs-intercom-fin-post-4427-",
+      "type": "New blog",
+      "task": "Impact +7d: New blog: ChatSKU vs Intercom Fin (post 4427)",
+      "page": "https://chatsku.com/chatsku-vs-intercom-fin/",
+      "status": "needs you",
+      "result": "Not showing in Google yet. First 7 days: 0 clicks, 0 impressions. Next step: Not in Google after a week: check onsite Indexing for the URL, the sitemap and internal links to it, then request indexing. WP check 2026-11-30: published, index/follow, correct canonical, listed in post-sitemap.xml, so it is waiting on Google to index it. Request indexing in Search Console (needs your access).",
+      "pos_before": "",
+      "pos_after": null
+    },
+    {
+      "date": "2026-11-30",
+      "task": "New blog: Find the right part by describing the problem",
+      "type": "New blog",
+      "keyword": "find the right part by describing the problem",
+      "status": "done",
+      "page": "https://chatsku.com/describe-the-problem-find-the-part/",
+      "result": "LIVE 30 Nov (post 4522). Published with 4 new on-topic images (featured + 3 in body), ChatSKU design, quick answer box, FAQ accordion, Article/Breadcrumb/FAQ schema, Yoast title and meta."
+    },
+    {
+      "date": "2026-11-30",
+      "task": "New blog: Algolia alternatives for industrial distributors",
+      "type": "New blog",
+      "keyword": "algolia alternatives for industrial distributors",
+      "status": "done",
+      "page": "https://chatsku.com/algolia-alternatives-industrial-distributors/",
+      "result": "LIVE 30 Nov (post 4521). Published with 4 new on-topic images (featured + 3 in body; table image checked against the article), ChatSKU design, comparison table, FAQ accordion, Article/Breadcrumb/FAQ schema, Yoast title and meta. ChatSKU pricing checked against the live pricing page."
+    }
+  ]
+}

@@ -81,14 +81,14 @@ Font family on TOC links: `metropolis,arial` (set via `!important`).
 | Type | Width | Height | Format | Max file size |
 |---|---|---|---|---|
 | Featured | 1309 px | 500 px | JPEG q82 | 200 KB |
-| Body | 670 px | 352 px | JPEG q82 | 200 KB |
+| Body | 860 px | 452 px | JPEG q94 4:4:4, crop only, never resize or upscale | no size cap (clarity first) |
 
 - Resize method: scale-to-cover + center-crop (Pillow `LANCZOS`)
 - All body images must be the same dimensions — never mix sizes
 - Wrapped in `<span style="display:block;margin:20px 0;">`
-- `width="670" height="352"` attributes set explicitly on `<img>`
+- `width="860" height="452"` attributes set explicitly on `<img>`
 - `data-init-width`, `data-init-height`, `data-width`, `data-height` also set
-- `style="aspect-ratio: auto 670 / 352;max-width:100%;"` on `<img>`
+- `style="aspect-ratio: auto 860 / 452;max-width:100%;"` on `<img>`
 - `loading="lazy"` on all body images
 - `data-id` set to the WordPress media ID
 
