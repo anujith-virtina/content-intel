@@ -482,6 +482,30 @@
       "status": "done",
       "page": "https://chatsku.com/algolia-alternatives-industrial-distributors/",
       "result": "LIVE 30 Nov (post 4521). Published with 4 new on-topic images (featured + 3 in body; table image checked against the article), ChatSKU design, comparison table, FAQ accordion, Article/Breadcrumb/FAQ schema, Yoast title and meta. ChatSKU pricing checked against the live pricing page."
+    },
+    {
+      "date": "2026-11-30",
+      "task": "Social: LinkedIn + Instagram post for \"Find the right part by describing the problem\"",
+      "type": "Supporting content",
+      "status": "not done",
+      "page": "https://chatsku.com/describe-the-problem-find-the-part/",
+      "result": ""
+    },
+    {
+      "date": "2026-11-30",
+      "task": "Social: LinkedIn + Instagram post for \"Algolia alternatives for industrial distributors\"",
+      "type": "Supporting content",
+      "status": "not done",
+      "page": "https://chatsku.com/algolia-alternatives-industrial-distributors/",
+      "result": ""
+    },
+    {
+      "date": "2026-11-30",
+      "task": "Saved today's work to GitHub (branch work-2026-11-30)",
+      "type": "Supporting content",
+      "status": "done",
+      "page": "https://github.com/anujith-virtina/content-intel/tree/work-2026-11-30",
+      "result": ""
     }
   ]
 }
