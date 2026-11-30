@@ -485,26 +485,18 @@
     },
     {
       "date": "2026-11-30",
-      "task": "Social: LinkedIn + Instagram post for the new BLOG POST \"Find the right part by describing the problem\"",
-      "type": "Supporting content",
-      "status": "not done",
-      "page": "https://chatsku.com/describe-the-problem-find-the-part/",
-      "result": ""
-    },
-    {
-      "date": "2026-11-30",
-      "task": "Social: LinkedIn + Instagram post for the new BLOG POST \"Algolia alternatives for industrial distributors\"",
-      "type": "Supporting content",
-      "status": "not done",
-      "page": "https://chatsku.com/algolia-alternatives-industrial-distributors/",
-      "result": ""
-    },
-    {
-      "date": "2026-11-30",
       "task": "Saved today's work to GitHub (branch work-2026-11-30)",
       "type": "Supporting content",
       "status": "done",
       "page": "https://github.com/anujith-virtina/content-intel/tree/work-2026-11-30",
+      "result": ""
+    },
+    {
+      "date": "2026-11-30",
+      "task": "Social: ONE post on ALL platforms (LinkedIn, Instagram, Facebook) for the new ChatSKU blog posts. First job after the restart",
+      "type": "Supporting content",
+      "status": "not done",
+      "page": "https://chatsku.com/describe-the-problem-find-the-part/",
       "result": ""
     }
   ]
